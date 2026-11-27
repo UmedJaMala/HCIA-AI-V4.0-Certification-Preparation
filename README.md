@@ -75,16 +75,7 @@ HCIA-AI/
 │   ├── 03_Code_Mastery_Guide/                                   (Code writing guide & printable answer sheets)
 │   │   ├── 01_HCIA-AI_V4.0_Code_Writing_Fill_in_the_Blank_Mastery_Guide.pdf (50 code & matrix drills)
 │   │   └── 02_HCIA-AI_V4.0_Student_Answer_Sheets_Printable.pdf   (10-page printable bubble answer sheets)
-│   └── Individual_Modules_100Q/                                 (Modules 01 to 09, 100 questions each)
-│       ├── Module_01_AI_Overview_100Q.pdf
-│       ├── Module_02_Machine_Learning_100Q.pdf
-│       ├── Module_03_Deep_Learning_and_Foundation_Models_100Q.pdf
-│       ├── Module_04_AI_Development_Framework_100Q.pdf
-│       ├── Module_05_AI_Business_Process_and_Prompt_Engineering_100Q.pdf
-│       ├── Module_06_Cutting_Edge_AI_Applications_100Q.pdf
-│       ├── Module_07_Comprehensive_Final_Mock_Exam_100Q.pdf
-│       ├── Module_08_Practice_Exam_Set_1_100Q.pdf
-│       └── Module_09_Practice_Exam_Set_2_100Q.pdf
+│   └── Individual_Modules_100Q/                                 (Modules 01–09 PDFs, 100 questions each)
 │
 ├── 05_Hands_on_Labs/                                            <- Phase 5: Hands-on Experiments & Labs
 │   ├── 01_Linear_Regression.ipynb
@@ -187,6 +178,9 @@ Contains categorized practice questions, 50 high-yield code syntax drills, print
 ### Modular Chapter Practice Exams (`Individual_Modules_100Q/`)
 All modular practice exams are housed in the dedicated subfolder [`04_AI_Generated_Summaries_Archive/Individual_Modules_100Q/`](./04_AI_Generated_Summaries_Archive/Individual_Modules_100Q/). Each PDF is strictly 20 pages (100 questions):
 
+<details>
+<summary><b>Expand all 9 Modular Practice Exam PDFs (100Q each)</b></summary>
+
 | Module / Domain | Weight | Questions | Direct Download (PDF) | Repository View |
 | :--- | :---: | :---: | :---: | :---: |
 | **Module 01: AI Overview** | 10% | 100 Q | <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/04_AI_Generated_Summaries_Archive/Individual_Modules_100Q/Module_01_AI_Overview_100Q.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> | <a href="./04_AI_Generated_Summaries_Archive/Individual_Modules_100Q/Module_01_AI_Overview_100Q.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a> |
@@ -198,6 +192,8 @@ All modular practice exams are housed in the dedicated subfolder [`04_AI_Generat
 | **Module 07: Comprehensive Final Mock Exam** | Mock | 100 Q | <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/04_AI_Generated_Summaries_Archive/Individual_Modules_100Q/Module_07_Comprehensive_Final_Mock_Exam_100Q.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> | <a href="./04_AI_Generated_Summaries_Archive/Individual_Modules_100Q/Module_07_Comprehensive_Final_Mock_Exam_100Q.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a> |
 | **Module 08: Practice Exam Set 1** | Mock | 100 Q | <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/04_AI_Generated_Summaries_Archive/Individual_Modules_100Q/Module_08_Practice_Exam_Set_1_100Q.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> | <a href="./04_AI_Generated_Summaries_Archive/Individual_Modules_100Q/Module_08_Practice_Exam_Set_1_100Q.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a> |
 | **Module 09: Practice Exam Set 2** | Mock | 100 Q | <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/04_AI_Generated_Summaries_Archive/Individual_Modules_100Q/Module_09_Practice_Exam_Set_2_100Q.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> | <a href="./04_AI_Generated_Summaries_Archive/Individual_Modules_100Q/Module_09_Practice_Exam_Set_2_100Q.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a> |
+
+</details>
 
 ---
 
