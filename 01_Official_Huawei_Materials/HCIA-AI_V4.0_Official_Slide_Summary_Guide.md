@@ -1,12 +1,12 @@
 # 📘 HUAWEI HCIA-AI V4.0 (H13-311_V4.0) • OFFICIAL SLIDE SUMMARY GUIDE
-### Master Technical Courseware Synthesis · Single Source of Truth: 473 Slides & Official Lab Guide
-**Curated Strictly from `02_HCIA-AI_V4.0_Training_Material.pdf` & `08_HCIA-AI_V4.0_Official_Lab_Guide.pdf`**
+### Master Technical Courseware Synthesis · v2.1 (Dec 2026) · 473 Slides & Official Lab Guide
+**Curated from `02_HCIA-AI_V4.0_Training_Material.pdf` & `08_HCIA-AI_V4.0_Official_Lab_Guide.pdf`**
 
 ---
 
-## 🎯 Exam Syllabus Overview & Domain Weights (H13-311_V4.0)
+## 🎯 Exam Syllabus Overview & Module Weights (H13-311_V4.0)
 
-| Chapter | Domain Title | Official Exam Weight | Slide Range | Primary Technologies & Pearson VUE Focus |
+| Chapter | Module Title | Official Exam Weight | Slide Range | Primary Technologies & Pearson VUE Focus |
 | :---: | :--- | :---: | :---: | :--- |
 | **01** | **AI Overview** | **10%** | Slides 1–94 | AI History, 3 Elements, DeepSeek Architecture & Influence, Ethics/Governance |
 | **02** | **Machine Learning Overview** | **20%** | Slides 95–189 | ML Process, Dirty Data, Supervised/Unsupervised/RL, Decision Trees, KNN, Metrics |
@@ -74,8 +74,9 @@
 * **K-Nearest Neighbors (KNN):** Non-parametric algorithm. Small $K$ yields complex, overfitted boundaries; very large $K$ creates overly smooth underfitted boundaries.
 * **K-Means Clustering:** Iterative centroid assignment minimizing Within-Cluster Sum of Squares (WCSS). WCSS monotonically decreases as $K$ increases.
 
-### 2.6 Performance Evaluation Metrics (Slides 141–146)
-$$\text{Accuracy} = \frac{TP + TN}{TP + TN + FP + FN}, \quad \text{Precision} = \frac{TP}{TP + FP}, \quad \text{Recall} = \frac{TP}{TP + FN}$$
+### 2.6 Performance Evaluation Metrics (Slides 140–146)
+$$\text{Accuracy} = \frac{TP + TN}{P + N}, \quad \text{Precision} = \frac{TP}{TP + FP}, \quad \text{Recall} = \frac{TP}{P} = \frac{TP}{TP + FN}, \quad F_1 = \frac{2 \times \text{Precision} \times \text{Recall}}{\text{Precision} + \text{Recall}}$$
+*(where $P = TP + FN$ is total real positive cases, and $N = FP + TN$ is total real negative cases — Official Slides 140–142)*
 * **Accuracy Paradox:** On severely imbalanced datasets (e.g., 99.8% normal vs 0.2% fraud), a naive model predicting 100% normal scores 99.8% accuracy but 0% recall, rendering it useless.
 
 ---

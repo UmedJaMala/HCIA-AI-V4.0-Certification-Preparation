@@ -1,14 +1,9 @@
-# ⚠️ AI-Generated Summaries & Question Banks Archive
+# Question Banks, Code Drills & Study Guides (`04_AI_Generated_Summaries_Archive/`)
 
-> [!WARNING]
-> **CRITICAL NOTICE FOR HCIA-AI V4.0 CANDIDATES**
+> [!NOTE]
+> **HCIA-AI V4.0 Preparation Archive · v2.1 (Dec 2026)**
 >
-> The materials archived in this directory (`04_AI_Generated_Summaries_Archive/`) were synthesized using external AI models and legacy dumps.
+> All active question banks (`01` Self-Test 900Q, `03` Solved 900Q, and modular `Module_01`–`Module_09`), the Code Mastery Guide, printable OMR Answer Sheets, and comprehensive Study Guides in this directory align directly with the official HCIA-AI V4.0 syllabus (`02_HCIA-AI_V4.0_Training_Material.pdf`, 473 slides).
 >
-> **Known Issues in These Archived Files:**
-> 1. **Legacy Syllabus Contamination**: Contains questions and summaries discussing HCIA-AI V3.0/V3.5 topics (Ascend 310/910 DaVinci Core units [Cube/Vector/Scalar], CANN ATC and TBE compilers, Atlas 900, and MindSpore architecture). **These topics are NOT in the official HCIA-AI V4.0 Pearson VUE syllabus.**
-> 2. **AI Generalizations & Hallucinated Wording**: Certain definitions and slide citations in these summaries do not match Huawei's official Pearson VUE wording verbatim.
->
-> ### Primary Study Rule:
-> **Students must prioritize the official materials in `01_Official_Huawei_Materials/` (`02_HCIA-AI_V4.0_Training_Material.pdf`) as the single Source of Truth.**
-> For authentic exam preparation, practice strictly with `02_Verified_Exam_Recalls/` and the `[Verified Official & Recalled Questions Only]` mode in `03_Interactive_Exam_Simulator/take_exam.py`.
+> ### Primary Study Rule
+> Prioritize [`01_Official_Huawei_Materials/`](../01_Official_Huawei_Materials/) and [`02_Verified_Exam_Recalls/`](../02_Verified_Exam_Recalls/) for primary courseware wording, and practice interactively via [`03_Interactive_Exam_Simulator/take_exam.py`](../03_Interactive_Exam_Simulator/take_exam.py).
