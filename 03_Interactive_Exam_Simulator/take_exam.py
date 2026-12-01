@@ -4,7 +4,7 @@
 ================================================================================
 🎓 HUAWEI HCIA-AI V4.0 (H13-311_V4.0) • OFFICIAL INTERACTIVE EXAM SIMULATOR
 Authentic Pearson VUE Testing Environment • 60 Questions • 1000 Points • 90 Minutes
-Single Source of Truth: 01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf
+Single Source of Truth: 01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf
 Official Practice Suite • v2.1 (Dec 2026)
 ================================================================================
 """
@@ -224,7 +224,7 @@ def run_exam_session(questions, mode_title, time_limit_minutes=90):
             # Wrap reference lines
             for chunk in ref_text.split(' | '):
                 cprint(f"│ • {chunk}", Colors.CYAN)
-            cprint("│ File: 01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf               │", Colors.DIM)
+            cprint("│ File: 01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf               │", Colors.DIM)
             cprint("└────────────────────────────────────────────────────────────────────────────────────────┘", Colors.YELLOW)
             print()
             
@@ -533,7 +533,7 @@ def review_missed_questions(incorrect_list):
             cprint("├────────────────────────────────────────────────────────────────────────────────────────┤", Colors.CYAN)
             for chunk in item['official_ref'].split(' | '):
                 cprint(f"│ {chunk}", Colors.YELLOW)
-            cprint("│ Source File: 01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf        │", Colors.DIM)
+            cprint("│ Source File: 01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf        │", Colors.DIM)
             cprint("└────────────────────────────────────────────────────────────────────────────────────────┘", Colors.CYAN)
             
         if item.get('explanation'):
@@ -592,7 +592,7 @@ def main():
         cprint("==========================================================================================", Colors.CYAN)
         cprint("🎓  HUAWEI CERTIFIED ICT ASSOCIATE (HCIA-AI V4.0) • EXAM SIMULATOR", Colors.BOLD)
         cprint("    Authentic Pearson VUE Computer-Based Testing Environment • v2.1 (Dec 2026)", Colors.CYAN)
-        cprint("    Single Source of Truth: 01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf", Colors.DIM)
+        cprint("    Single Source of Truth: 01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf", Colors.DIM)
         cprint("==========================================================================================", Colors.CYAN)
         print()
         cprint("Select Examination Mode:", Colors.BOLD)

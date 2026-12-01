@@ -2,9 +2,9 @@
 ### Complete 41Q & 60Q Official Reference · v2.1 (Dec 2026) · Slide Citations & Exam Distinctions
 
 > **EXAM REFERENCE SCOPE (v2.1 • Dec 2026):**
-> This document is synchronized with **`01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf` (473 slides)** and authentic candidate exam recalls.
+> This document is synchronized with **`01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf` (473 slides)** and authentic candidate exam recalls.
 > - **41Q vs 60Q Relationship:** Questions 1 through 41 represent the high-frequency 41-question recall set. Questions 42 through 60 cover the remaining Pearson VUE scenario items of the 60-question exam simulation.
-> - **Verification Scope:** Answer keys and multi-select options are cross-checked against the 473 official course slides (`02_HCIA-AI_V4.0_Training_Material.pdf`).
+> - **Verification Scope:** Answer keys and multi-select options are cross-checked against the 473 official course slides (`HCIA-AI_V4.0_Training_Material.pdf`).
 
 ---
 
@@ -23,7 +23,7 @@
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 1: AI Overview — Slide 14 & Slide 401**
 - **Verbatim Slide Content:**
   > *"Slide 14 ('Three Elements for AI Development'): 'Algorithms: The brain of AI and the command center of AI systems.' | Slide 401 ('Large Models Have Better Capabilities'): 'Better learning capability: Large models have more parameters and a more complex structure, which allows them to fit data better and learn more effectively.'"*
@@ -46,7 +46,7 @@
 ### ✅ Official Verified Answer: `B`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 1: AI Overview — Slide 44**
 - **Verbatim Slide Content:**
   > *"Slide 44 ('Large Model and Small Model'): 'Small models are light and highly efficient. They are suitable when resources are limited and only one task needs to be performed, for example, a watch that is only used to check the time. Large models feature higher processing capabilities... but cannot completely replace small models.'"*
@@ -71,7 +71,7 @@
 ### ✅ Official Verified Answer: `ABCD`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 2: Machine Learning Overview — Slide 124**
 - **Verbatim Slide Content:**
   > *"Slide 124 ('Dirty Data'): 'Raw data usually contains data quality problems: Incompleteness (missing values), Noise (incorrect records or abnormal points), Inconsistency (conflicting records). Common types include: Missing values, Duplicate data, Values with logical errors, and Values with formatting errors.'"*
@@ -94,7 +94,7 @@
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 2: Machine Learning Overview — Slide 102 & Slide 103**
 - **Verbatim Slide Content:**
   > *"Slide 102 ('When to Use Machine Learning (1)'): 'Machine learning provides solutions to complex problems, or those involving a large amount of data whose distribution function cannot be determined.'"*
@@ -117,7 +117,7 @@
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 2: Machine Learning Overview — Slide 119**
 - **Verbatim Slide Content:**
   > *"Slide 119 ('Machine Learning Basic Concept - Dataset'): 'Items or attributes that reflect the presentation or nature of a sample in a particular aspect are called features.'"*
@@ -142,7 +142,7 @@
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 2: Machine Learning Overview — Slide 150**
 - **Verbatim Slide Content:**
   > *"Slide 150 ('Hyperparameter Tuning Methods - Grid Search'): 'In practice, the hyperparameter space is discretized into a grid, and an exhaustive search is performed over all combinations.'"*
@@ -165,7 +165,7 @@
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 2: Machine Learning Overview — Slide 105**
 - **Verbatim Slide Content:**
   > *"Slide 105 ('Main Problems Solved by Machine Learning'): 'Classification predicts discrete category labels. Regression predicts continuous numerical output values.'"*
@@ -188,7 +188,7 @@
 ### ✅ Official Verified Answer: `B`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 2: Machine Learning Overview — Slide 121 & Slide 194**
 - **Verbatim Slide Content:**
   > *"Slide 121 ('Data Preprocessing - Dimensionality Reduction'): 'Dimensionality reduction aims to reduce feature redundancy, avoid the curse of dimensionality, and save computational storage. It does not inherently guarantee improved model accuracy, and improper reduction can cause loss of informative variance.'"*
@@ -213,7 +213,7 @@
 ### ✅ Official Verified Answer: `D`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 2: Machine Learning Overview — Slide 165 & Slide 167**
 - **Verbatim Slide Content:**
   > *"Slide 167 ('Key to Decision Tree Construction'): 'Information Gain (ID3), Gain Ratio (C4.5), Gini Impurity Index (CART).' | Slide 165: 'Determine the splitting criterion for internal nodes.'"*
@@ -238,7 +238,7 @@
 ### ✅ Official Verified Answer: `C`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 2: Machine Learning Overview — Slide 107**
 - **Verbatim Slide Content:**
   > *"Slide 107 ('Reinforcement Learning'): 'In reinforcement learning, the agent learns through trial-and-error interaction with the environment, receiving reward or punishment feedback to maximize cumulative reward.'"*
@@ -263,7 +263,7 @@
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 2: Machine Learning Overview — Slide 118**
 - **Verbatim Slide Content:**
   > *"Slide 118 ('Machine Learning Process'): '1. Data Preparation & Cleansing, 2. Feature Engineering, 3. Model Training & Selection, 4. Model Evaluation & Tuning.'"*
@@ -288,7 +288,7 @@
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 2: Machine Learning Overview — Slide 187**
 - **Verbatim Slide Content:**
   > *"Slide 187 ('Chapter 2 Quiz, Question 2'): 'True or False: Gradient descent is the only method of machine learning. Answer: False.'"*
@@ -313,7 +313,7 @@
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 2: Machine Learning Overview — Slide 141 & Slide 142**
 - **Verbatim Slide Content:**
   > *"Slide 141-142 ('Performance Evaluation - Confusion Matrix & Metrics'): 'In fraud detection, capturing the positive (fraud) cases is paramount. Recall = TP / (TP + FN). Accuracy is deceptive on highly skewed datasets.'"*
@@ -336,7 +336,7 @@
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 3: Deep Learning and Foundation Models — Slide 292**
 - **Verbatim Slide Content:**
   > *"Slide 292 ('Example of Self-Attention'): 'Input vectors are multiplied by projection weight matrices W_Q, W_K, and W_V to generate Query (Q), Key (K), and Value (V) representations.'"*
@@ -361,7 +361,7 @@
 ### ✅ Official Verified Answer: `C`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 3: Deep Learning and Foundation Models — Slide 196 & Slide 219**
 - **Verbatim Slide Content:**
   > *"Slide 219 ('ReLU Activation Function'): 'ReLU(x) = max(0, x). For input 10 -> 10; for input -2 -> 0; for input 6 -> 6. Resulting vector: [10, 0, 6].'"*
@@ -386,7 +386,7 @@
 ### ✅ Official Verified Answer: `C`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 3: Deep Learning and Foundation Models — Slide 210**
 - **Verbatim Slide Content:**
   > *"Slide 210 ('Feedforward Neural Network'): 'Neurons are arranged by layer. All signals flow strictly in one direction from input to output. There are no feedback connections between neurons.'"*
@@ -411,7 +411,7 @@
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 3: Deep Learning and Foundation Models — Slide 218**
 - **Verbatim Slide Content:**
   > *"Slide 218 ('Tanh Function'): 'The Tanh output range is (-1, 1), and its output is zero-centered, which accelerates gradient descent compared to Sigmoid whose output range is (0, 1).'"*
@@ -436,7 +436,7 @@
 ### ✅ Official Verified Answer: `ABC`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 3: Deep Learning and Foundation Models — Slide 219**
 - **Verbatim Slide Content:**
   > *"Slide 219 ('ReLU Function Advantages'): '1. Simple computation (thresholding at zero). 2. For positive inputs (x > 0), the gradient is constant 1, mitigating vanishing gradients. 3. Introduces representation sparsity.'"*
@@ -461,7 +461,7 @@
 ### ✅ Official Verified Answer: `B`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 3: Deep Learning and Foundation Models — Slide 210**
 - **Verbatim Slide Content:**
   > *"Slide 210 ('Feedforward Neural Network Architecture'): 'Feedforward neural networks are characterized by layered organization where connections only exist between adjacent layers and information propagates unidirectionally.'"*
@@ -486,7 +486,7 @@
 ### ✅ Official Verified Answer: `ABC`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 2 & 3: Overfitting Mitigation — Slide 159 & Slide 253**
 - **Verbatim Slide Content:**
   > *"Slide 159 ('Preventing Overfitting') & Slide 253 ('Dropout'): 'Methods to prevent overfitting include: 1. Regularization (L1/L2 weight decay), 2. Dropout, 3. Data augmentation, 4. Early stopping.'"*
@@ -509,7 +509,7 @@
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 3: Deep Learning and Foundation Models — Slide 256**
 - **Verbatim Slide Content:**
   > *"Slide 256 ('Convolutional Layer'): 'Parameter sharing: In a convolutional layer, the same kernel weights are shared across all receptive fields of the input map, greatly reducing parameters.'"*
@@ -532,7 +532,7 @@
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 3: Deep Learning and Foundation Models — Slide 271**
 - **Verbatim Slide Content:**
   > *"Slide 271 ('Forget Gate of LSTM'): 'The forget gate f_t uses a sigmoid activation to decide what percentage of information from the previous cell state C_{t-1} should be forgotten or retained.'"*
@@ -557,7 +557,7 @@
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 3: Deep Learning and Foundation Models — Slide 256 & Slide 262**
 - **Verbatim Slide Content:**
   > *"Slide 262 ('Pooling Layer'): 'Pooling operations (Max Pooling, Average Pooling) downsample feature maps and confer translation invariance to small spatial shifts.'"*
@@ -582,7 +582,7 @@
 ### ✅ Official Verified Answer: `B`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 3: Deep Learning and Foundation Models — Slide 234**
 - **Verbatim Slide Content:**
   > *"Slide 234 ('Vanishing and Exploding Gradients'): 'The derivative of the Sigmoid function satisfies sigma'(x) <= 0.25. When propagating back across many layers, continuous multiplication of values <= 0.25 drives gradients to 0.'"*
@@ -607,7 +607,7 @@
 ### ✅ Official Verified Answer: `ABC`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 3: Deep Learning and Foundation Models — Slide 205 & Slide 206**
 - **Verbatim Slide Content:**
   > *"Slide 206 ('The Importance of Multi-layer Perceptrons'): 'Single-layer perceptrons can only classify linearly separable data and fail on XOR. MLPs with non-linear activation functions overcome linear limitations and act as universal approximators.'"*
@@ -632,7 +632,7 @@
 ### ✅ Official Verified Answer: `B`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 3: Deep Learning and Foundation Models — Slide 294**
 - **Verbatim Slide Content:**
   > *"Slide 294 ('State of Foundation Models'): 'BERT (Bidirectional Encoder Representations from Transformers) adopts the Encoder-only architecture.'"*
@@ -657,7 +657,7 @@
 ### ✅ Official Verified Answer: `ABC`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 2: Machine Learning Overview — Slide 121 & General ML**
 - **Verbatim Slide Content:**
   > *"Slide 121 ('Data Preprocessing'): 'Imbalanced data strategies include: 1. Resampling: SMOTE oversampling of minority class, random undersampling of majority class. 2. Algorithmic level: Cost-sensitive loss weighting / Focal Loss.'"*
@@ -682,7 +682,7 @@
 ### ✅ Official Verified Answer: `AB`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 3: Deep Learning and Foundation Models — Slide 256 & Slide 265**
 - **Verbatim Slide Content:**
   > *"Slide 256 ('Convolutional Layer') & Slide 265 ('Recurrent Neural Network'): 'CNNs share filter weights spatially across images. RNNs share recurrent transition matrices W temporally across time steps.'"*
@@ -707,7 +707,7 @@
 ### ✅ Official Verified Answer: `ABC`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 2 & 3: Machine Learning Regularization — Slide 159 & Slide 235**
 - **Verbatim Slide Content:**
   > *"Slide 159 ('Preventing Overfitting - Regularization'): 'L1 regularization (Lasso) drives non-essential weights to exactly 0 (sparsity/feature selection). L2 regularization (Ridge/Weight decay) shrinks weights toward 0 without making them strictly 0.'"*
@@ -730,7 +730,7 @@
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 3: Deep Learning and Foundation Models — Slide 253**
 - **Verbatim Slide Content:**
   > *"Slide 253 ('Dropout'): 'Dropout randomly zeroes out a fraction of neurons during training with probability p. The weights of the deactivated neurons are not updated during that iteration.'"*
@@ -755,7 +755,7 @@
 ### ✅ Official Verified Answer: `ABC`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 4: AI Development Framework — Slide 342**
 - **Verbatim Slide Content:**
   > *"Slide 342 ('torchvision transforms'): 'Common image data augmentation methods: Random horizontal flip, Random rotation, Color jitter / Brightness adjustment, Random cropping, and Gaussian noise injection.'"*
@@ -780,7 +780,7 @@
 ### ✅ Official Verified Answer: `C`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 4: AI Development Framework — Slide 329**
 - **Verbatim Slide Content:**
   > *"Slide 329 ('Model File - Checkpoint (.ckpt)'): 'Uses Protocol Buffers format. Stores all parameter values on the network. Used to resume training after interruption or for fine-tuning.'"*
@@ -805,7 +805,7 @@
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 4: AI Development Framework — Slide 324**
 - **Verbatim Slide Content:**
   > *"Slide 324 ('Tensor Attributes - Shape'): 'Array [[[1, 2], [3, 4]], [[5, 6], [7, 8]], [[9, 10], [11, 12]]] contains 3 matrices of 2 rows and 2 columns -> Shape: [3, 2, 2].'"*
@@ -830,7 +830,7 @@
 ### ✅ Official Verified Answer: `ABD`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 4: AI Development Framework — Slide 345, Slide 346, Slide 350**
 - **Verbatim Slide Content:**
   > *"Slide 345 ('Model Construction') & Slide 346: 'In PyTorch: Inherit from nn.Module, implement the forward() method, and utilize built-in loss functions such as nn.CrossEntropyLoss(). PyTorch autograd automatically computes gradients.'"*
@@ -855,7 +855,7 @@
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 4: AI Development Framework — Slide 324**
 - **Verbatim Slide Content:**
   > *"Slide 324 ('Tensor Attributes - Shape'): 'Array [[[0, 1], [2, 3]], [[4, 5], [6, 7]]] contains 2 matrices of 2 rows and 2 columns -> Shape: [2, 2, 2].'"*
@@ -880,7 +880,7 @@
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 4: AI Development Framework — Slide 317 & Slide 335**
 - **Verbatim Slide Content:**
   > *"Slide 317 ('PyTorch Characteristics'): 'PyTorch natively uses dynamic computational graphs (define-by-run), allowing immediate line-by-line execution and Pythonic debugging.'"*
@@ -903,7 +903,7 @@
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 4: AI Development Framework — Slide 339**
 - **Verbatim Slide Content:**
   > *"Slide 339 ('Computational Graphs in TensorFlow and PyTorch'): 'Modern frameworks support seamless interoperability: PyTorch can trace or compile dynamic graphs into static graphs (TorchScript/torch.compile), while TensorFlow supports eager execution alongside tf.function.'"*
@@ -926,7 +926,7 @@
 ### ✅ Official Verified Answer: `B`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 2: Machine Learning Overview — Slide 118 & Slide 121**
 - **Verbatim Slide Content:**
   > *"Slide 121 ('Importance of Data Processing'): 'Data preprocessing is an essential prerequisite. Feeding raw uncleaned dirty data directly into deep learning models will cause runtime errors or model convergence failure.'"*
@@ -951,7 +951,7 @@
 ### ✅ Official Verified Answer: `ABC`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 4: AI Development Framework — Slide 306 & Slide 312**
 - **Verbatim Slide Content:**
   > *"Slide 306 ('Foreword'): notes deep learning framework success in speech recognition and synthesis; dedicated audio libraries across PyTorch (torchaudio), MindSpore, and TensorFlow implement this pipeline."*
@@ -976,7 +976,7 @@
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 4: AI Development Framework — Slide 345 & Slide 355**
 - **Verbatim Slide Content:**
   > *"Slide 345 ('Model Construction'): 'nn.Linear(in_features, out_features) is the standard PyTorch API used to construct a fully connected (dense) linear layer.'"*
@@ -999,7 +999,7 @@
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 2: Machine Learning Overview — Slide 147 & Slide 148**
 - **Verbatim Slide Content:**
   > *"Slide 147 ('Hyperparameters'): 'Hyperparameters (such as learning rate, batch size, number of hidden layers) are configured prior to model training and dictate the training procedure.'"*
@@ -1029,7 +1029,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 4: AI Development Framework — Slide 347 & Slide 348**
 - **Verbatim Slide Content:**
   > *"Slide 347 ('Two-dimensional Convolution Layer'): 'Formula: Output spatial size = floor((Input_size - Kernel_size + 2 * Padding) / Stride) + 1. For input 100 with kernel 3, padding 1, stride 1: (100 - 3 + 2)/1 + 1 = 100. Output shape is [8, 16, 100, 100].'"*
@@ -1052,7 +1052,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 3: Deep Learning and Foundation Models — Slide 159, Slide 249, Slide 253**
 - **Verbatim Slide Content:**
   > *"Slide 249 ('Overfitting'): 'When training loss decreases while validation loss starts increasing, the model is overfitting. Solutions: Increase Dropout probability, add L2 weight regularization (weight decay), or add more training data.'"*
@@ -1077,7 +1077,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 4: AI Development Framework — Slide 324**
 - **Verbatim Slide Content:**
   > *"Slide 324 ('Tensor Attributes'): 'A 0-dimensional tensor represents a single scalar value (e.g. torch.tensor(3.14), ndim=0).'"*
@@ -1100,7 +1100,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
 ### ✅ Official Verified Answer: `B`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 2: Machine Learning Overview — Slide 141 & Slide 142**
 - **Verbatim Slide Content:**
   > *"Slide 141 ('Performance Evaluation'): 'In extreme class imbalance (99.8% vs 0.2%), a naive majority-class predictor achieves 99.8% accuracy but completely fails to detect fraud (0% recall), making it useless.'"*
@@ -1125,7 +1125,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 2: Machine Learning Overview — Slide 177**
 - **Verbatim Slide Content:**
   > *"Slide 177 ('k-Nearest Neighbors'): 'As K increases toward the dataset size N, the model smooths decision boundaries excessively, eventually predicting the majority class everywhere, leading to severe underfitting.'"*
@@ -1148,7 +1148,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 3: Deep Learning and Foundation Models — Slide 234 & Slide 235**
 - **Verbatim Slide Content:**
   > *"Slide 234 ('Vanishing and Exploding Gradients'): 'When gradients become excessively large, weights diverge to infinity, yielding NaN losses. Remedies include Gradient Clipping and reducing the learning rate.'"*
@@ -1173,7 +1173,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 4: AI Development Framework — Slide 346**
 - **Verbatim Slide Content:**
   > *"Slide 346 ('Forward and Backward Computation'): 'Before executing loss.backward(), you must execute optimizer.zero_grad() to clear past accumulated gradients.'"*
@@ -1196,7 +1196,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 4: AI Development Framework — Slide 337 & Slide 339**
 - **Verbatim Slide Content:**
   > *"Slide 339 ('Computational Graphs'): 'John uses PyTorch dynamic graphs for rapid interactive development and prototyping, and compiles the finalized model to static TorchScript for production inference.'"*
@@ -1221,7 +1221,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 2: Machine Learning Overview — Slide 155**
 - **Verbatim Slide Content:**
   > *"Slide 155 ('Machine Learning Clustering - K-Means'): 'As the number of clusters K increases, the Within-Cluster Sum of Squares (WCSS / Inertia) monotonically decreases, reaching 0 when K equals the number of samples.'"*
@@ -1244,7 +1244,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 2: Machine Learning Overview — Slide 121 & Slide 125**
 - **Verbatim Slide Content:**
   > *"Slide 125 ('Data Conversion - Normalization'): 'Disparate feature scales (e.g. 0-1 vs 10,000-1,000,000) distort gradient descent trajectories. Min-Max normalization or Standardization ensures balanced optimization and fast convergence.'"*
@@ -1269,7 +1269,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
 ### ✅ Official Verified Answer: `ABC`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 3: Deep Learning and Foundation Models — Slide 288 & Slide 292**
 - **Verbatim Slide Content:**
   > *"Slide 288 ('Attention Computation') & Slide 292: 'Self-attention processes all tokens in parallel and is permutation-invariant. Positional encodings (PE) must be added to input embeddings to inject positional and sequential order.'"*
@@ -1294,7 +1294,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
 ### ✅ Official Verified Answer: `ABC`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 3: Deep Learning and Foundation Models — Slide 292 & Slide 293**
 - **Verbatim Slide Content:**
   > *"Slide 292 ('Self-Attention Advantages'): 'Advantages over RNNs: 1. Full parallelization during training. 2. Constant O(1) path length between any two tokens regardless of sequence distance. 3. Stronger capture of long-range dependencies.'"*
@@ -1317,7 +1317,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 4: AI Development Framework — Slide 329**
 - **Verbatim Slide Content:**
   > *"Slide 329 ('Model File - Checkpoint (.ckpt)'): 'Checkpoints store model weights and optimizer states, allowing training to resume seamlessly from the saved epoch following a cluster disruption.'"*
@@ -1342,7 +1342,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
 ### ✅ Official Verified Answer: `ABCD`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Official Course Outline & Full-Stack Overview — Slide 306 & Exam Outline**
 - **Verbatim Slide Content:**
   > *"Official Huawei Full-Stack Architecture: 1. Ascend AI Processors (Ascend 310/910), 2. CANN (Compute Architecture for Neural Networks), 3. MindSpore AI framework, 4. Application Enablement (ModelArts, MindStudio)."*
@@ -1367,7 +1367,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
 ### ✅ Official Verified Answer: `ABC`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 5: AI Business Process Overview — Slide 415 & Slide 418**
 - **Verbatim Slide Content:**
   > *"Slide 418 ('RLHF Training Procedure'): 'Three core stages: Step 1: Supervised Fine-Tuning (SFT) on prompt-response pairs. Step 2: Training a Reward Model (RM) using human preference rankings. Step 3: PPO reinforcement learning policy optimization against the reward model.'"*
@@ -1392,7 +1392,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
 ### ✅ Official Verified Answer: `A`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 5: AI Business Process Overview — Slide 409 & Slide 412**
 - **Verbatim Slide Content:**
   > *"Slide 412 ('LoRA: Low-Rank Adaptation of Large Language Models'): 'LoRA freezes the pre-trained model weights W_0 and injects trainable rank decomposition matrices A and B (delta W = B * A), drastically reducing memory and compute.'"*
@@ -1415,7 +1415,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
 ### ✅ Official Verified Answer: `B`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 3: Deep Learning and Foundation Models — Slide 206**
 - **Verbatim Slide Content:**
   > *"Slide 206 ('The Importance of Multi-layer Perceptrons'): 'A single-layer perceptron without hidden layers cannot solve the XOR problem because XOR is not linearly separable.'"*
@@ -1440,7 +1440,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
 ### ✅ Official Verified Answer: `ABC`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 3: Deep Learning and Foundation Models — Slide 258 & Slide 261**
 - **Verbatim Slide Content:**
   > *"Slide 258 ('CNN Architecture - ResNet'): 'Residual skip connections H(x) = F(x) + x enable identity mapping, allowing gradients to propagate directly through shortcut connections, successfully training networks exceeding 100 or 1000 layers.'"*
@@ -1465,7 +1465,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
 ### ✅ Official Verified Answer: `ABCD`
 
 ### 📖 Official Huawei Slide Reference (Source of Truth)
-- **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
+- **Target File:** `01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Official Recalled Exam - AI for Science — Chapter 6 & Verified Recall**
 - **Verbatim Slide Content:**
   > *"Authentic Pearson VUE Recalled Question: Huawei's Pangu-Weather model employs a 3D Earth-Specific Transformer (3DEST), achieves 10,000x faster forecast speed than traditional NWP, was published in Nature, and predicts atmospheric parameters across multiple pressure levels."*
