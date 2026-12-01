@@ -47,12 +47,13 @@ The entire repository is structured strictly according to the **Recommended Stud
 ```text
 HCIA-AI/
 │
-├── 01_Official_Huawei_Materials/                                <- Phase 1: Untouched Official Curriculum
+├── 01_Official_Huawei_Materials/                                <- Phase 1: Official Huawei Curriculum & Mock Exam
 │   ├── 01_HCIA-AI_V4.0_Exam_Outline.pdf                         (Official syllabus & module weights)
 │   ├── 02_HCIA-AI_V4.0_Training_Material.pdf                    (Official 473-slide comprehensive curriculum)
+│   ├── 03_HCIA-AI_V4.0_Official_Mock_Exam_66_Questions_and_Answers.pdf (Official 66Q Huawei mock assessment & key)
 │   ├── 08_HCIA-AI_V4.0_Official_Lab_Guide.pdf                   (Official Huawei lab manual)
-│   ├── HCIA-AI_V4.0_Official_Slide_Summary_Guide.md             (Executive 6-chapter summary with slide citations)
-│   └── HCIA-AI_V4.0_Official_Slide_Summary_Guide.pdf            (Printable slide summary guide)
+│   ├── HCIA-AI_V4.0_Official_Slide_Summary_Guide.md             (Executive 6-chapter slide index with citations)
+│   └── HCIA-AI_V4.0_Official_Slide_Summary_Guide.pdf            (Printable 3-page slide index guide)
 │
 ├── 02_Verified_Exam_Recalls/                                    <- Phase 2: Authentic Recalls & Slide Solutions
 │   ├── 05_HCIA-AI_V4.0_Real_Exam_Recalled_Questions_and_Verified_Answers_60Q.pdf (60Q real exam simulation)
@@ -67,10 +68,8 @@ HCIA-AI/
 ├── 04_AI_Generated_Summaries_Archive/                           <- Phase 4: Practice Banks, Code Drills & Archive
 │   ├── 01_HCIA-AI_V4.0_Master_Question_Bank_Questions_Only_900Q.pdf (Unsolved for self-assessment)
 │   ├── 03_HCIA-AI_V4.0_Master_Question_Bank_Solved_Direct_Answers_900Q.pdf (Direct answers for rapid review)
-│   ├── 03_HCIA-AI_V4.0_Comprehensive_Exam_Focus_Study_Guide.pdf (Topic notes, formulas & archived concepts)
-│   ├── 04_HCIA-AI_V4.0_Onsite_Masterclass_Core_Concepts_and_Exam_Tips.pdf (Instructor tips & conceptual traps)
-│   ├── 07_HCIA-AI_V4.0_High_Yield_Exam_Focus_Summary.pdf        (24-hour final sprint review)
-│   ├── 09_HCIA-AI_V4.0_Mock_Exam_66_Questions_and_Answers.pdf    (Legacy mock questions)
+│   ├── 03_HCIA-AI_V4.0_Comprehensive_Exam_Focus_Study_Guide.pdf (7-page full guide, STIX math & visual reference matrices)
+│   ├── 04_HCIA-AI_V4.0_Onsite_Masterclass_Core_Concepts_and_Exam_Tips.pdf (3-page instructor lecture notes & exam traps)
 │   ├── 03_Code_Mastery_Guide/                                   (Code writing guide & printable answer sheets)
 │   │   ├── 01_HCIA-AI_V4.0_Code_Writing_Fill_in_the_Blank_Mastery_Guide.pdf (50 code & matrix drills)
 │   │   └── 02_HCIA-AI_V4.0_Student_Answer_Sheets_Printable.pdf   (10-page printable bubble answer sheets)
@@ -125,6 +124,7 @@ Contains untouched, authorized Huawei curriculum files representing the primary 
 | :--- | :--- | :---: | :---: |
 | **01_HCIA-AI_V4.0_Exam_Outline** | Official Huawei certification syllabus, module percentages, and detailed test item topics. | <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/01_Official_Huawei_Materials/01_HCIA-AI_V4.0_Exam_Outline.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> | <a href="./01_Official_Huawei_Materials/01_HCIA-AI_V4.0_Exam_Outline.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a> |
 | **02_HCIA-AI_V4.0_Training_Material** | Complete 473-slide official training deck covering all 6 syllabus modules. Primary reference for all exam questions. | <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> | <a href="./01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a> |
+| **03_HCIA-AI_V4.0_Official_Mock_Exam_66Q** | Official Huawei 66-question mock exam (13 pages) with balanced layout and complete answer strips (Passing Score: 600/1000). | <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/01_Official_Huawei_Materials/03_HCIA-AI_V4.0_Official_Mock_Exam_66_Questions_and_Answers.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> | <a href="./01_Official_Huawei_Materials/03_HCIA-AI_V4.0_Official_Mock_Exam_66_Questions_and_Answers.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a> |
 | **08_HCIA-AI_V4.0_Official_Lab_Guide** | Official step-by-step laboratory experiment guide for Machine Learning and Deep Learning. | <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/01_Official_Huawei_Materials/08_HCIA-AI_V4.0_Official_Lab_Guide.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> | <a href="./01_Official_Huawei_Materials/08_HCIA-AI_V4.0_Official_Lab_Guide.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a> |
 | **HCIA-AI_V4.0_Official_Slide_Summary_Guide (PDF)** | Printable executive summary of all 6 official chapters with slide citations. | <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/01_Official_Huawei_Materials/HCIA-AI_V4.0_Official_Slide_Summary_Guide.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> | <a href="./01_Official_Huawei_Materials/HCIA-AI_V4.0_Official_Slide_Summary_Guide.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a> |
 | **HCIA-AI_V4.0_Official_Slide_Summary_Guide (MD)** | Markdown edition of the 6-chapter summary guide for instant browsing in GitHub. | <a href="./01_Official_Huawei_Materials/HCIA-AI_V4.0_Official_Slide_Summary_Guide.md"><img src="https://img.shields.io/badge/View_Guide-Markdown-10B981?style=flat" alt="View Guide" /></a> | <a href="./01_Official_Huawei_Materials/HCIA-AI_V4.0_Official_Slide_Summary_Guide.md"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a> |
@@ -162,15 +162,11 @@ Contains categorized practice questions, 50 high-yield code syntax drills, print
 | **01_Code_Writing_Mastery_Guide** | 50 exam-format fill-in-the-blank and matrix math items covering PyTorch workflows, CNN dimension tracing, Transformer attention, Scikit-Learn, and NumPy array operations. | <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/04_AI_Generated_Summaries_Archive/03_Code_Mastery_Guide/01_HCIA-AI_V4.0_Code_Writing_Fill_in_the_Blank_Mastery_Guide.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> | <a href="./04_AI_Generated_Summaries_Archive/03_Code_Mastery_Guide/01_HCIA-AI_V4.0_Code_Writing_Fill_in_the_Blank_Mastery_Guide.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a> |
 | **02_Student_Answer_Sheets_Printable** | 10-page printable bubble answer sheets adapted for all 9 modules with self-grading checkboxes `[✓/✗]` matching Single Choice, True/False, Multiple Select, and Fill-in blanks. | <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/04_AI_Generated_Summaries_Archive/03_Code_Mastery_Guide/02_HCIA-AI_V4.0_Student_Answer_Sheets_Printable.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> | <a href="./04_AI_Generated_Summaries_Archive/03_Code_Mastery_Guide/02_HCIA-AI_V4.0_Student_Answer_Sheets_Printable.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a> |
 
-### Study Guides & High-Yield Summaries
+### Study Guides & Instructor Notes
 - `STUDY-GUIDE` &nbsp; **03_HCIA-AI_V4.0_Comprehensive_Exam_Focus_Study_Guide.pdf** &nbsp; <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/04_AI_Generated_Summaries_Archive/03_HCIA-AI_V4.0_Comprehensive_Exam_Focus_Study_Guide.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> <a href="./04_AI_Generated_Summaries_Archive/03_HCIA-AI_V4.0_Comprehensive_Exam_Focus_Study_Guide.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a>  
-  *Comprehensive 6-page V4.0 technical breakdown: official classification metrics, activations, backpropagation, PyTorch workflows, LoRA, RLHF, and AI4Science.*
+  *Comprehensive 7-page V4.0 study & rapid-review guide: official Slides 140–142 Confusion Matrix & formulas, STIX math cards, CNN 4-stage shape tracing, PyTorch workflows, LoRA, RLHF, AI4Science, and quick-reference decision matrices.*
 - `MASTERCLASS` &nbsp; **04_HCIA-AI_V4.0_Onsite_Masterclass_Core_Concepts_and_Exam_Tips.pdf** &nbsp; <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/04_AI_Generated_Summaries_Archive/04_HCIA-AI_V4.0_Onsite_Masterclass_Core_Concepts_and_Exam_Tips.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> <a href="./04_AI_Generated_Summaries_Archive/04_HCIA-AI_V4.0_Onsite_Masterclass_Core_Concepts_and_Exam_Tips.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a>  
   *3-page instructor masterclass covering standalone runtimes (`llama.cpp`), pre/post evaluation traps, MAE vs MSE, INT8 vs FP32, and Pearson VUE time-management strategies.*
-- `RAPID-REVIEW` &nbsp; **07_HCIA-AI_V4.0_High_Yield_Exam_Focus_Summary.pdf** &nbsp; <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/04_AI_Generated_Summaries_Archive/07_HCIA-AI_V4.0_High_Yield_Exam_Focus_Summary.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> <a href="./04_AI_Generated_Summaries_Archive/07_HCIA-AI_V4.0_High_Yield_Exam_Focus_Summary.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a>  
-  *4-page executive summary with clear STIX math cards, 2×2 Confusion Matrix, official Slide 140–142 evaluation formulas, CNN tracing, and rapid exam reference tables.*
-- `LEGACY-MOCK` &nbsp; **09_HCIA-AI_V4.0_Mock_Exam_66_Questions_and_Answers.pdf** &nbsp; <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/04_AI_Generated_Summaries_Archive/09_HCIA-AI_V4.0_Mock_Exam_66_Questions_and_Answers.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> <a href="./04_AI_Generated_Summaries_Archive/09_HCIA-AI_V4.0_Mock_Exam_66_Questions_and_Answers.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a>  
-  *Legacy 66-question practice pool for historical reference.*
 
 ### Modular Chapter Practice Exams (`Individual_Modules_100Q/`)
 All modular practice exams are housed in the dedicated subfolder [`04_AI_Generated_Summaries_Archive/Individual_Modules_100Q/`](./04_AI_Generated_Summaries_Archive/Individual_Modules_100Q/). Each PDF is strictly 20 pages (100 questions):
@@ -241,8 +237,8 @@ python app.py
 
 ${\color{#10B981}\textsf{\textbf{TIP}}}$ &nbsp;**Structured Preparation Sequence:** Progress methodically from fundamental AI theory through code syntax to timed mock exams.
 
-1. **Phase 1: Official Courseware Study (`01_Official_Huawei_Materials/`)**  
-   Read through the [02_Training_Material](./01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf) (473 slides) and review the [HCIA-AI_V4.0_Official_Slide_Summary_Guide (PDF)](./01_Official_Huawei_Materials/HCIA-AI_V4.0_Official_Slide_Summary_Guide.pdf) and [01_Exam_Outline](./01_Official_Huawei_Materials/01_HCIA-AI_V4.0_Exam_Outline.pdf).
+1. **Phase 1: Official Courseware & Mock Assessment (`01_Official_Huawei_Materials/`)**  
+   Read through the [02_Training_Material](./01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf) (473 slides) and [01_Exam_Outline](./01_Official_Huawei_Materials/01_HCIA-AI_V4.0_Exam_Outline.pdf), use the [HCIA-AI_V4.0_Official_Slide_Summary_Guide (PDF)](./01_Official_Huawei_Materials/HCIA-AI_V4.0_Official_Slide_Summary_Guide.pdf) as a chapter-slide index, and test baseline readiness with the [03_Official_Mock_Exam_66Q](./01_Official_Huawei_Materials/03_HCIA-AI_V4.0_Official_Mock_Exam_66_Questions_and_Answers.pdf).
 
 2. **Phase 2: Master Authentic Recalls & Slide Solutions (`02_Verified_Exam_Recalls/`)**  
    Study [41Q_60Q_OFFICIAL_SLIDE_SOLUTIONS.md](./02_Verified_Exam_Recalls/41Q_60Q_OFFICIAL_SLIDE_SOLUTIONS.md) or the [41Q_60Q_OFFICIAL_SLIDE_SOLUTIONS (PDF)](./02_Verified_Exam_Recalls/41Q_60Q_OFFICIAL_SLIDE_SOLUTIONS.pdf) to memorize verbatim slide phrasings, tricky word traps, and derivations for [05_Real_Exam_Recalled_Questions_60Q](./02_Verified_Exam_Recalls/05_HCIA-AI_V4.0_Real_Exam_Recalled_Questions_and_Verified_Answers_60Q.pdf).
@@ -254,7 +250,7 @@ ${\color{#10B981}\textsf{\textbf{TIP}}}$ &nbsp;**Structured Preparation Sequence
    Print the [02_Student_Answer_Sheets](./04_AI_Generated_Summaries_Archive/03_Code_Mastery_Guide/02_HCIA-AI_V4.0_Student_Answer_Sheets_Printable.pdf) and solve practice modules. Work through the [01_Code_Writing_Mastery_Guide](./04_AI_Generated_Summaries_Archive/03_Code_Mastery_Guide/01_HCIA-AI_V4.0_Code_Writing_Fill_in_the_Blank_Mastery_Guide.pdf) and run the notebooks in [05_Hands_on_Labs/](./05_Hands_on_Labs/).
 
 5. **Phase 5: Final Rapid Review (24 Hours Prior to Exam)**  
-   Review the [03_Master_Solved_Direct_Answers_Edition](./04_AI_Generated_Summaries_Archive/03_HCIA-AI_V4.0_Master_Question_Bank_Solved_Direct_Answers_900Q.pdf) and the [07_High_Yield_Exam_Focus_Summary](./04_AI_Generated_Summaries_Archive/07_HCIA-AI_V4.0_High_Yield_Exam_Focus_Summary.pdf) 24 hours prior to the official exam session.
+   Review the [03_Master_Solved_Direct_Answers_Edition](./04_AI_Generated_Summaries_Archive/03_HCIA-AI_V4.0_Master_Question_Bank_Solved_Direct_Answers_900Q.pdf), the quick-reference visual matrices in [03_Comprehensive_Study_Guide](./04_AI_Generated_Summaries_Archive/03_HCIA-AI_V4.0_Comprehensive_Exam_Focus_Study_Guide.pdf), and instructor alerts in [04_Onsite_Masterclass](./04_AI_Generated_Summaries_Archive/04_HCIA-AI_V4.0_Onsite_Masterclass_Core_Concepts_and_Exam_Tips.pdf) 24 hours prior to the official exam session.
 
 ---
 
