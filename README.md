@@ -68,7 +68,7 @@ HCIA-AI/
 ├── 04_AI_Generated_Summaries_Archive/                           <- Phase 4: Practice Banks, Code Drills & Archive
 │   ├── 01_HCIA-AI_V4.0_Master_Question_Bank_Questions_Only_900Q.pdf (Unsolved for self-assessment)
 │   ├── 03_HCIA-AI_V4.0_Master_Question_Bank_Solved_Direct_Answers_900Q.pdf (Direct answers for rapid review)
-│   ├── 03_HCIA-AI_V4.0_Comprehensive_Exam_Focus_Study_Guide.pdf (7-page full guide, STIX math & visual reference matrices)
+│   ├── 03_HCIA-AI_V4.0_Comprehensive_Exam_Focus_Study_Guide.pdf (6-page full guide, STIX math & visual reference matrices)
 │   ├── 04_HCIA-AI_V4.0_Onsite_Masterclass_Core_Concepts_and_Exam_Tips.pdf (3-page instructor lecture notes & exam traps)
 │   ├── 03_Code_Mastery_Guide/                                   (Code writing guide & printable answer sheets)
 │   │   ├── 01_HCIA-AI_V4.0_Code_Writing_Fill_in_the_Blank_Mastery_Guide.pdf (50 code & matrix drills)
@@ -163,7 +163,7 @@ Contains categorized practice questions, 50 high-yield code syntax drills, print
 
 ### Study Guides & Instructor Notes
 - `STUDY-GUIDE` &nbsp; **03_HCIA-AI_V4.0_Comprehensive_Exam_Focus_Study_Guide.pdf** &nbsp; <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/04_AI_Generated_Summaries_Archive/03_HCIA-AI_V4.0_Comprehensive_Exam_Focus_Study_Guide.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> <a href="./04_AI_Generated_Summaries_Archive/03_HCIA-AI_V4.0_Comprehensive_Exam_Focus_Study_Guide.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a>  
-  *Comprehensive 7-page V4.0 study & rapid-review guide with Table of Contents, official Slides 140–142 Confusion Matrix & formulas, STIX math cards, CNN 4-stage shape tracing, PyTorch API & 5-step pipeline table, LoRA, RLHF, AI4Science, and quick-reference decision matrices.*
+  *Comprehensive 6-page V4.0 study & rapid-review guide with sidebar PDF bookmarks, official Slides 140–142 Confusion Matrix & formulas, STIX math cards, CNN 4-stage shape tracing, PyTorch API & 5-step pipeline table, LoRA/Prefix Tuning, RLHF, Module 6 applications, and quick-reference decision matrices.*
 - `MASTERCLASS` &nbsp; **04_HCIA-AI_V4.0_Onsite_Masterclass_Core_Concepts_and_Exam_Tips.pdf** &nbsp; <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/04_AI_Generated_Summaries_Archive/04_HCIA-AI_V4.0_Onsite_Masterclass_Core_Concepts_and_Exam_Tips.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> <a href="./04_AI_Generated_Summaries_Archive/04_HCIA-AI_V4.0_Onsite_Masterclass_Core_Concepts_and_Exam_Tips.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a>  
   *3-page instructor masterclass covering standalone runtimes (`llama.cpp`), pre/post evaluation traps, MAE vs MSE, INT8 vs FP32, and Pearson VUE time-management strategies.*
 
