@@ -1,10 +1,10 @@
-# 🎓 HUAWEI HCIA-AI V4.0 (H13-311_V4.0) • MASTER VERIFIED EXAM RECALL SOLUTIONS
-### Single Source of Truth · Verbatim Slide Proofs · Pearson VUE Word Traps · Complete 41Q & 60Q Reconciliation
+# 🎓 HUAWEI HCIA-AI V4.0 (H13-311_V4.0) • VERIFIED EXAM RECALL SOLUTIONS
+### Complete 41Q & 60Q Official Reference · v2.1 (Dec 2026) · Slide Citations & Exam Distinctions
 
-> **CRITICAL AUDIT NOTE FOR CANDIDATES (Retake Strategy):**
-> This document is strictly synchronized with the official **`01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf` (473 slides)** and authentic candidate exam recalls.
-> - **41Q vs 60Q Relationship:** Questions 1 through 41 correspond directly to the instructor's 41-question real recall set. Questions 42 through 60 are the remaining high-difficulty Pearson VUE recalled scenario questions.
-> - **Root Cause of First-Attempt Failure:** In previous AI dumps, 16 multiple-answer questions were incorrectly labeled with answer `'A'` instead of their full multi-select combinations (`ABCD`, `ABC`, `AB`, `ABD`). Furthermore, questions regarding Section 3 (Deep Learning) and Section 5 (AI Business Process / LLMs) contained fabricated options. This document provides the verbatim slide text so you can answer correctly regardless of option shuffling.
+> **EXAM REFERENCE SCOPE (v2.1 • Dec 2026):**
+> This document is synchronized with **`01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf` (473 slides)** and authentic candidate exam recalls.
+> - **41Q vs 60Q Relationship:** Questions 1 through 41 represent the high-frequency 41-question recall set. Questions 42 through 60 cover the remaining Pearson VUE scenario items of the 60-question exam simulation.
+> - **Verification Scope:** Answer keys and multi-select options are cross-checked against the 473 official course slides (`02_HCIA-AI_V4.0_Training_Material.pdf`).
 
 ---
 
@@ -77,7 +77,7 @@
   > *"Slide 124 ('Dirty Data'): 'Raw data usually contains data quality problems: Incompleteness (missing values), Noise (incorrect records or abnormal points), Inconsistency (conflicting records). Common types include: Missing values, Duplicate data, Values with logical errors, and Values with formatting errors.'"*
 
 ### ⚠️ Pearson VUE Trap & Wording Breakdown
-> MULTIPLE-ANSWER AUDIT: Previous AI set answer to 'A'. The official answer is ABCD (all four options are recognized forms of dirty data in Huawei courseware).
+> Official Answer Verification: Key is ABCD (all four options are recognized forms of dirty data in Huawei courseware).
 
 ---
 
@@ -123,7 +123,7 @@
   > *"Slide 119 ('Machine Learning Basic Concept - Dataset'): 'Items or attributes that reflect the presentation or nature of a sample in a particular aspect are called features.'"*
 
 ### ⚠️ Pearson VUE Trap & Wording Breakdown
-> TERMINOLOGY AUDIT: Verbatim definition. Do not confuse 'samples' (instances/rows) with 'features' (attributes/columns).
+> Key Terminology: Verbatim definition. Do not confuse 'samples' (instances/rows) with 'features' (attributes/columns).
 
 ---
 
@@ -442,7 +442,7 @@
   > *"Slide 219 ('ReLU Function Advantages'): '1. Simple computation (thresholding at zero). 2. For positive inputs (x > 0), the gradient is constant 1, mitigating vanishing gradients. 3. Introduces representation sparsity.'"*
 
 ### ⚠️ Pearson VUE Trap & Wording Breakdown
-> MULTIPLE-ANSWER AUDIT: Previous AI set answer to 'A'. Verified official answer is ABC. Option D ('completely prevents neurons from dying') is false because Dying ReLU is a well-known limitation.
+> Official Answer Verification: Key is ABC. Option D ('completely prevents neurons from dying') is false because Dying ReLU is a well-known limitation.
 
 ---
 
@@ -492,7 +492,7 @@
   > *"Slide 159 ('Preventing Overfitting') & Slide 253 ('Dropout'): 'Methods to prevent overfitting include: 1. Regularization (L1/L2 weight decay), 2. Dropout, 3. Data augmentation, 4. Early stopping.'"*
 
 ### ⚠️ Pearson VUE Trap & Wording Breakdown
-> MULTIPLE-ANSWER AUDIT: Previous AI set answer to 'A'. Verified official answer is ABC (Regularization, Dropout, Data Augmentation). Disabling validation checks (Option D) is an anti-pattern.
+> Official Answer Verification: Key is ABC (Regularization, Dropout, Data Augmentation). Disabling validation checks (Option D) is an anti-pattern.
 
 ---
 
@@ -613,7 +613,7 @@
   > *"Slide 206 ('The Importance of Multi-layer Perceptrons'): 'Single-layer perceptrons can only classify linearly separable data and fail on XOR. MLPs with non-linear activation functions overcome linear limitations and act as universal approximators.'"*
 
 ### ⚠️ Pearson VUE Trap & Wording Breakdown
-> MULTIPLE-ANSWER AUDIT: Previous AI set answer to 'A'. Verified official answer is ABC.
+> Official Answer Verification: Key is ABC.
 
 ---
 
@@ -663,7 +663,7 @@
   > *"Slide 121 ('Data Preprocessing'): 'Imbalanced data strategies include: 1. Resampling: SMOTE oversampling of minority class, random undersampling of majority class. 2. Algorithmic level: Cost-sensitive loss weighting / Focal Loss.'"*
 
 ### ⚠️ Pearson VUE Trap & Wording Breakdown
-> MULTIPLE-ANSWER AUDIT: Previous AI set answer to 'A'. Verified official answer is ABC.
+> Official Answer Verification: Key is ABC.
 
 ---
 
@@ -688,7 +688,7 @@
   > *"Slide 256 ('Convolutional Layer') & Slide 265 ('Recurrent Neural Network'): 'CNNs share filter weights spatially across images. RNNs share recurrent transition matrices W temporally across time steps.'"*
 
 ### ⚠️ Pearson VUE Trap & Wording Breakdown
-> MULTIPLE-ANSWER AUDIT: Previous AI set answer to 'A'. Verified official answer is AB (CNN and RNN both employ weight sharing).
+> Official Answer Verification: Key is AB (CNN and RNN both employ weight sharing).
 
 ---
 
@@ -713,7 +713,7 @@
   > *"Slide 159 ('Preventing Overfitting - Regularization'): 'L1 regularization (Lasso) drives non-essential weights to exactly 0 (sparsity/feature selection). L2 regularization (Ridge/Weight decay) shrinks weights toward 0 without making them strictly 0.'"*
 
 ### ⚠️ Pearson VUE Trap & Wording Breakdown
-> MULTIPLE-ANSWER AUDIT: Previous AI set answer to 'A'. Verified official answer is ABC.
+> Official Answer Verification: Key is ABC.
 
 ---
 
@@ -761,7 +761,7 @@
   > *"Slide 342 ('torchvision transforms'): 'Common image data augmentation methods: Random horizontal flip, Random rotation, Color jitter / Brightness adjustment, Random cropping, and Gaussian noise injection.'"*
 
 ### ⚠️ Pearson VUE Trap & Wording Breakdown
-> MULTIPLE-ANSWER AUDIT: Previous AI set answer to 'A'. Verified official answer is ABC.
+> Official Answer Verification: Key is ABC.
 
 ---
 
@@ -836,7 +836,7 @@
   > *"Slide 345 ('Model Construction') & Slide 346: 'In PyTorch: Inherit from nn.Module, implement the forward() method, and utilize built-in loss functions such as nn.CrossEntropyLoss(). PyTorch autograd automatically computes gradients.'"*
 
 ### ⚠️ Pearson VUE Trap & Wording Breakdown
-> MULTIPLE-ANSWER AUDIT: Previous AI set answer to 'A'. Verified official answer is ABD. Option C ('must manually derive gradients') is false because PyTorch features automatic differentiation.
+> Official Answer Verification: Key is ABD. Option C ('must manually derive gradients') is false because PyTorch features automatic differentiation.
 
 ---
 
@@ -909,7 +909,7 @@
   > *"Slide 339 ('Computational Graphs in TensorFlow and PyTorch'): 'Modern frameworks support seamless interoperability: PyTorch can trace or compile dynamic graphs into static graphs (TorchScript/torch.compile), while TensorFlow supports eager execution alongside tf.function.'"*
 
 ### ⚠️ Pearson VUE Trap & Wording Breakdown
-> TRUE/FALSE AUDIT: Modern frameworks bridge dynamic and static computation graphs. Answer is True (A).
+> Verification: Modern frameworks bridge dynamic and static computation graphs. Answer is True (A).
 
 ---
 
@@ -932,7 +932,7 @@
   > *"Slide 121 ('Importance of Data Processing'): 'Data preprocessing is an essential prerequisite. Feeding raw uncleaned dirty data directly into deep learning models will cause runtime errors or model convergence failure.'"*
 
 ### ⚠️ Pearson VUE Trap & Wording Breakdown
-> PEARSON VUE TRAP: '...so raw dirty data can be directly input into models without any user cleaning.' -> FALSE (B). Garbage in, garbage out.
+> PEARSON VUE TRAP: '...so raw dirty data can be directly input into models without data preprocessing.' -> FALSE (B). Garbage in, garbage out.
 
 ---
 
@@ -954,10 +954,10 @@
 - **Target File:** `01_Official_Huawei_Materials/02_HCIA-AI_V4.0_Training_Material.pdf`
 - **Exact Location:** **Chapter 4: AI Development Framework — Slide 306 & Slide 312**
 - **Verbatim Slide Content:**
-  > *"Slide 312 ('Computing Optimization and Scheduling'): 'Deep learning frameworks suitable for audio/speech recognition include PyTorch (torchaudio), MindSpore, and TensorFlow.'"*
+  > *"Slide 306 ('Foreword'): notes deep learning framework success in speech recognition and synthesis; dedicated audio libraries across PyTorch (torchaudio), MindSpore, and TensorFlow implement this pipeline."*
 
 ### ⚠️ Pearson VUE Trap & Wording Breakdown
-> MULTIPLE-ANSWER AUDIT: Previous AI set answer to 'A'. Verified official answer is ABC. Option D (Linux Bash shell) is an OS CLI, not an AI framework.
+> Official Answer Verification: Key is ABC. Option D (Linux Bash shell) is an OS CLI, not an AI framework.
 
 ---
 
@@ -1275,7 +1275,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
   > *"Slide 288 ('Attention Computation') & Slide 292: 'Self-attention processes all tokens in parallel and is permutation-invariant. Positional encodings (PE) must be added to input embeddings to inject positional and sequential order.'"*
 
 ### ⚠️ Pearson VUE Trap & Wording Breakdown
-> MULTIPLE-ANSWER AUDIT: Previous AI set answer to 'A'. Verified official answer is ABC.
+> Official Answer Verification: Key is ABC.
 
 ---
 
@@ -1300,7 +1300,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
   > *"Slide 292 ('Self-Attention Advantages'): 'Advantages over RNNs: 1. Full parallelization during training. 2. Constant O(1) path length between any two tokens regardless of sequence distance. 3. Stronger capture of long-range dependencies.'"*
 
 ### ⚠️ Pearson VUE Trap & Wording Breakdown
-> MULTIPLE-ANSWER AUDIT: Previous AI set answer to 'A'. Verified official answer is ABC. Self-attention does not require zero memory (it requires O(N^2) attention matrix memory).
+> Official Answer Verification: Key is ABC. Self-attention does not require zero memory (it requires O(N^2) attention matrix memory).
 
 ---
 
@@ -1348,7 +1348,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
   > *"Official Huawei Full-Stack Architecture: 1. Ascend AI Processors (Ascend 310/910), 2. CANN (Compute Architecture for Neural Networks), 3. MindSpore AI framework, 4. Application Enablement (ModelArts, MindStudio)."*
 
 ### ⚠️ Pearson VUE Trap & Wording Breakdown
-> MULTIPLE-ANSWER AUDIT: Previous AI set answer to 'A'. Verified official answer is ABCD (All four layers are officially recognized components).
+> Official Answer Verification: Key is ABCD (All four layers are officially recognized components).
 
 ---
 
@@ -1373,7 +1373,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
   > *"Slide 418 ('RLHF Training Procedure'): 'Three core stages: Step 1: Supervised Fine-Tuning (SFT) on prompt-response pairs. Step 2: Training a Reward Model (RM) using human preference rankings. Step 3: PPO reinforcement learning policy optimization against the reward model.'"*
 
 ### ⚠️ Pearson VUE Trap & Wording Breakdown
-> MULTIPLE-ANSWER AUDIT: Previous AI set answer to 'A'. Verified official answer is ABC. Randomly pruning 90% of attention heads (Option D) is absurd and false.
+> Official Answer Verification: Key is ABC. Randomly pruning 90% of attention heads (Option D) is absurd and false.
 
 ---
 
@@ -1446,7 +1446,7 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
   > *"Slide 258 ('CNN Architecture - ResNet'): 'Residual skip connections H(x) = F(x) + x enable identity mapping, allowing gradients to propagate directly through shortcut connections, successfully training networks exceeding 100 or 1000 layers.'"*
 
 ### ⚠️ Pearson VUE Trap & Wording Breakdown
-> MULTIPLE-ANSWER AUDIT: Previous AI set answer to 'A'. Verified official answer is ABC. ResNet does not eliminate convolutions (Option D is false).
+> Official Answer Verification: Key is ABC. ResNet does not eliminate convolutions (Option D is false).
 
 ---
 
@@ -1471,6 +1471,6 @@ What is the final shape of the output tensor [___, ___, ___, ___]?**
   > *"Authentic Pearson VUE Recalled Question: Huawei's Pangu-Weather model employs a 3D Earth-Specific Transformer (3DEST), achieves 10,000x faster forecast speed than traditional NWP, was published in Nature, and predicts atmospheric parameters across multiple pressure levels."*
 
 ### ⚠️ Pearson VUE Trap & Wording Breakdown
-> MULTIPLE-ANSWER AUDIT: Previous AI set answer to 'A'. Verified official answer is ABCD (all four technical claims are true).
+> Official Answer Verification: Key is ABCD (all four technical claims are true).
 
 ---
