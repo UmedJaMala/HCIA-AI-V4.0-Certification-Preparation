@@ -10,8 +10,6 @@ echo ========================================================
 set "PY_CMD=python"
 if exist "%USERPROFILE%\miniconda3\envs\hcia_ai\python.exe" (
     set "PY_CMD=%USERPROFILE%\miniconda3\envs\hcia_ai\python.exe"
-) else if exist "C:\Users\HC\miniconda3\envs\hcia_ai\python.exe" (
-    set "PY_CMD=C:\Users\HC\miniconda3\envs\hcia_ai\python.exe"
 )
 
 :: Check if required libraries exist, install if missing

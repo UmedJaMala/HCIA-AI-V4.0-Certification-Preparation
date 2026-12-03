@@ -1,12 +1,11 @@
 # ==============================================================================
-# Huawei HCIA-AI V4.0 Certification Repository - .gitignore
-# Ensures high performance, lightweight cloning, and clean repository state
+# Huawei HCIA-AI V4.0 Certification Preparation Suite - .gitignore
 # ==============================================================================
 
-# Unlocked legacy files (Keep local only)
+# Unlocked local PDF copies
 *_unlocked.pdf
 
-# Large media files (Recordings, Video dumps)
+# Large media recordings
 *.mp4
 *.m4a
 *.mp3
@@ -15,7 +14,7 @@
 *.avi
 *.mkv
 
-# Pre-trained deep learning weights & model checkpoints (>50MB)
+# Deep learning checkpoints & cached datasets (>50MB)
 *.pth
 *.pt
 *.ckpt
@@ -23,27 +22,28 @@
 *.onnx
 *.bin
 *.model
+*.pkl
 
-# Heavy raw image datasets & archives (>100MB)
-flower_photos_train/
-flower_photos_test/
-flower_photos/
+# Raw image & binary datasets (auto-downloaded by lab scripts)
+**/flower_photos_train/
+**/flower_photos_test/
+**/flower_photos/
 *.gz
 *.tar
 *.zip
 
-# Browser HTML dumps and cached meeting assets
-meetings/
-*_files/
-*.html.download
+# Generated simulator score reports & lab outputs
+HCIA_AI_Exam_Report_*.txt
+**/HCIA_AI_Exam_Report_*.txt
+tennis.pdf
 
-# Python bytecode and Jupyter checkpoints
+# Python bytecode & Jupyter checkpoints
 __pycache__/
 *.py[cod]
 *$py.class
 .ipynb_checkpoints/
 
-# Operating system and temporary files
+# Operating system & temporary files
 Thumbs.db
 ehthumbs.db
 Desktop.ini

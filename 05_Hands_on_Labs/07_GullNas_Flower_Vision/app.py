@@ -83,7 +83,7 @@ if os.path.exists(MODEL_PATH):
     model.load_state_dict(torch.load(MODEL_PATH, map_location=DEVICE))
     print(f"[*] High-accuracy ResNet-50 weights successfully loaded from {MODEL_PATH} on {DEVICE}")
 else:
-    print(f"[!] Warning: Model file {MODEL_PATH} not found!")
+    print(f"[!] Model checkpoint '{MODEL_PATH}' not found locally. Run 'python train_resnet50.py' first to download the dataset and train weights.")
 
 model.eval()
 

@@ -1,0 +1,5 @@
+# Treat study guide HTML sheets, lab notebooks (with embedded base64 plots), and UI templates
+# as documentation/vendored so GitHub language statistics accurately show Python as primary language
+*.html linguist-documentation
+*.ipynb linguist-documentation
+05_Hands_on_Labs/07_GullNas_Flower_Vision/templates/*.html linguist-vendored
