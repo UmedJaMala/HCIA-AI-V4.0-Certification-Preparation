@@ -235,19 +235,6 @@ python app.py              # Launches GullNas Vision Web UI at http://127.0.0.1:
 Senior B.Sc. Electrical Engineering Student · Salahaddin University – Erbil  
 Curator & Maintainer · Universal Handle: [`@UmedJaMala`](https://github.com/UmedJaMala)
 
-| Credential Field | Official Record |
-| :--- | :--- |
-| **Certification** | Huawei Certified ICT Associate – Artificial Intelligence (`HCIA-AI`) |
-| **Certificate No.** | `010102001405810462171409` |
-| **Valid Through** | `Dec 02, 2029` |
-| **Official Verification** | [Verify Authenticity on Huawei Talent Portal](https://e.huawei.com/en/talent/#/cert/certificate-verification) |
-
-<p align="left">
-  <a href="./assets/Huawei_HCIA_AI_Certificate_Umed_Jamal.jpg">
-    <img src="./assets/Huawei_HCIA_AI_Certificate_Umed_Jamal.jpg" width="640" alt="Official Huawei HCIA-AI Certificate — Umed Jamal (010102001405810462171409)" />
-  </a>
-</p>
-
 <p align="left">
   <a href="https://github.com/UmedJaMala" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/UmedJaMala" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
