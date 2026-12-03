@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>HCIA-AI V4.0 — 23 True/False Traps & 30 Multiple-Choice Master Lists</title>
+<style>
+  @page { size: A4; margin: 9mm; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    color: #111827;
+    background: #fff;
+    font-size: 9pt;
+    line-height: 1.38;
+    margin: 0;
+    padding: 12px 16px;
+    max-width: 960px;
+    margin-inline: auto;
+  }
+  .top {
+    border-bottom: 3px solid #c7000b;
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .top h1 { margin: 0; font-size: 14.5pt; }
+  .top span { background: #c7000b; color: #fff; padding: 3px 9px; border-radius: 4px; font-weight: 700; font-size: 9pt; }
+  h2 {
+    background: #111827;
+    color: #fff;
+    padding: 5px 10px;
+    border-left: 5px solid #c7000b;
+    border-radius: 3px;
+    font-size: 11pt;
+    margin: 12px 0 6px;
+  }
+  table { width: 100%; border-collapse: collapse; margin-bottom: 10px; font-size: 8.6pt; }
+  th, td { border: 1px solid #d1d5db; padding: 4px 6px; text-align: left; vertical-align: top; }
+  th { background: #f3f4f6; font-weight: 700; }
+  .f { color: #dc2626; font-weight: 700; }
+  .t { color: #15803d; font-weight: 700; }
+  code { background: #f3f4f6; color: #b91c1c; padding: 0 3px; border-radius: 2px; font-family: Consolas, monospace; font-size: 8.4pt; }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <h1>HCIA-AI V4.0 (H13-311) • 23 True/False Traps &amp; 30 Multiple-Choice Lists</h1>
+  <span>Exam Day Rapid Shield</span>
+</div>
+
+<h2>PART 1: 23 Official Huawei True/False Exam Traps (All Verified Against Slides)</h2>
+<table>
+  <tr><th>#</th><th>Trap Statement on Exam</th><th>Ans</th><th>Official Huawei Correction &amp; Slide Proof</th></tr>
+  <tr><td>1</td><td>"Transformer uses encoder-decoder architecture, so it has features similar to Seq2Seq."</td><td class="f">FALSE</td><td>Rejects RNN/CNN, supports parallelism, avoids single fixed vector <code>c</code> (M3 Quiz Slide 110).</td></tr>
+  <tr><td>2</td><td>"Foundation models outperform and replace small models."</td><td class="f">FALSE</td><td>Small models remain essential for resource-constrained, single-task devices (M1 Slide 43).</td></tr>
+  <tr><td>3</td><td>"In Dropout, parameters of disabled neurons will not participate in the next round."</td><td class="f">FALSE</td><td>They are not updated in the <strong>current</strong> round, but are <strong>restored in the next round</strong> (M3 Slide 62).</td></tr>
+  <tr><td>4</td><td>"Early stopping stops training only after training error has converged to minimum."</td><td class="f">FALSE</td><td>Stops before validation/test error increases, <strong>even if training has NOT converged</strong> (M3 Slide 61).</td></tr>
+  <tr><td>5</td><td>"In Federated Learning, computing nodes share raw training data."</td><td class="f">FALSE</td><td>Nodes share <strong>ONLY gradients, NOT raw data</strong> (M1 Slide 76).</td></tr>
+  <tr><td>6</td><td>"Knowledge graph is an application of Computer Vision (CV)."</td><td class="f">FALSE</td><td>Belongs to <strong>NLP &amp; Recommendation</strong>; CV quiz answer is <code>BCD</code> (M1 Slide 88).</td></tr>
+  <tr><td>7</td><td>"In Behaviorism, intelligence depends on knowledge, representation, and inference."</td><td class="f">FALSE</td><td>Depends on <strong>perception and action</strong>; representation/inference are NOT involved (M1 Slide 12).</td></tr>
+  <tr><td>8</td><td>"Polynomial regression is a non-linear regression model."</td><td class="f">FALSE</td><td>It is a <strong>type of linear regression</strong> because weights <code>w</code> are linear (M2 Slide 64).</td></tr>
+  <tr><td>9</td><td>"Logistic regression is a regression model used for continuous regression tasks."</td><td class="f">FALSE</td><td>It is a <strong>binary classification model</strong> using Sigmoid + threshold (M2 Slide 66).</td></tr>
+  <tr><td>10</td><td>"Grid search is feasible and widely used for deep neural networks."</td><td class="f">FALSE</td><td>Feasible for general ML with few hyperparameters, <strong>NOT neural networks</strong> (M2 Slide 56).</td></tr>
+  <tr><td>11</td><td>"An ideal model can perfectly fit training rules and generalize to unseen data simultaneously."</td><td class="f">FALSE</td><td><strong>Impossible</strong> for a model to complete both tasks at the same time (M2 Slide 43).</td></tr>
+  <tr><td>12</td><td>"Gradient descent is the only method of machine learning."</td><td class="f">FALSE</td><td>Official M2 Quiz Q2 (Slide 93): <strong>False</strong>.</td></tr>
+  <tr><td>13</td><td>"In k-NN, a small k causes underfitting while a large k causes overfitting."</td><td class="f">FALSE</td><td><strong>Large <code>k</code> &rarr; underfitting</strong> (rough/smooth); <strong>Small <code>k</code> &rarr; overfitting</strong> (refined) (M2 Slide 83).</td></tr>
+  <tr><td>14</td><td>"Data dimensionality reduction aims to reduce data volume and improve model accuracy."</td><td class="f">FALSE</td><td>Simplifies attributes to <strong>avoid curse of dimensionality</strong>; <em>standardization</em> improves accuracy (M2 Slide 27).</td></tr>
+  <tr><td>15</td><td>"A single-layer perceptron can solve the non-linear XOR problem."</td><td class="f">FALSE</td><td>Requires a <strong>two-layer perceptron</strong> (<code>NAND + OR &rarr; AND</code>) (M3 Slides 9&ndash;11).</td></tr>
+  <tr><td>16</td><td>"Multi-layer networks can solve nonlinear problems without nonlinear activation functions."</td><td class="f">FALSE</td><td>Without nonlinear activations, stacked linear layers collapse into a single linear classifier (M3 Slide 16).</td></tr>
+  <tr><td>17</td><td>"L2 regularization directly reduces unimportant parameter values to 0."</td><td class="f">FALSE</td><td><strong><code>L1</code> reduces directly to <code>0</code></strong>; <strong><code>L2</code> only shrinks close to <code>0</code></strong> (M3 Slide 59).</td></tr>
+  <tr><td>18</td><td>"Dropout remains highly effective when training data is insufficient."</td><td class="f">FALSE</td><td>Dropout is <strong>less effective when training data is insufficient</strong> (M3 Slide 62).</td></tr>
+  <tr><td>19</td><td>"GPT-1 uses fixed sine and cosine positional encoding like standard Transformer."</td><td class="f">FALSE</td><td><code>GPT-1</code> uses <strong>random initialization</strong> and learns positional embeddings during training (M3 Slide 103).</td></tr>
+  <tr><td>20</td><td>"In PyTorch nn.Module, you must manually define both forward() and backward()."</td><td class="f">FALSE</td><td>You only define <code>__init__</code> and <code>forward</code>; <code>autograd</code> generates <code>backward</code> automatically (M4 Slide 42).</td></tr>
+  <tr><td>21</td><td>"Model inference updates weight parameters and requires higher hardware than training."</td><td class="f">FALSE</td><td>Inference does <strong>NOT update weights</strong> &rarr; <strong>lower hardware requirements</strong> (M4 Slide 66).</td></tr>
+  <tr><td>22</td><td>"Currently, Computer Vision (CV) and NLP tasks require manual feature engineering."</td><td class="f">FALSE</td><td>Optional for Recommendation; <strong>CV and NLP do NOT require it</strong> (M5 Slide 11).</td></tr>
+  <tr><td>23</td><td>"In Tensor Parallelism, column-wise weight partitioning requires splitting input data X."</td><td class="f">FALSE</td><td><strong>Column-wise does NOT split <code>X</code></strong>; Row-wise splits <code>X</code> (M5 Slide 27).</td></tr>
+</table>
+
+<h2>PART 2: 30 Official Huawei Multiple-Choice Lists (What to Select vs. What to Reject)</h2>
+<table>
+  <tr><th>#</th><th>Exam Topic</th><th>SELECT ALL OF THESE (Official Keys)</th><th>REJECT (Common Distractor Trap)</th></tr>
+  <tr><td>1</td><td><strong>CV Applications</strong> (M1 Quiz)</td><td><strong><code>Semantic segmentation</code>, <code>Intelligent driving</code>, <code>Video analysis</code></strong> (<code>BCD</code>)</td><td><code>Knowledge graph</code> (NLP/Rec)</td></tr>
+  <tr><td>2</td><td><strong>3 AI Schools</strong> (M1)</td><td><strong><code>Symbolism</code> (Logicism), <code>Connectionism</code> (Bionicsism), <code>Behaviorism</code> (Cyberneticsism)</strong></td><td>Any made-up school</td></tr>
+  <tr><td>3</td><td><strong>3 AI Elements</strong> (M1)</td><td><strong><code>Data</code> (fuel), <code>Algorithms</code> (brain), <code>Computing power</code> (engine)</strong></td><td><code>Tensors</code> / <code>Applications</code></td></tr>
+  <tr><td>4</td><td><strong>What Makes Model "Large"</strong></td><td><strong><code>Large-scale data</code>, <code>Large-scale model</code>, <code>Large-scale compute</code></strong></td><td><code>Single-task rules</code></td></tr>
+  <tr><td>5</td><td><strong>Emergence Tasks</strong> (M1)</td><td><strong><code>In-Context Learning (ICL)</code>, <code>Chain-of-Thought (CoT)</code></strong></td><td><code>Standard zero-shot</code></td></tr>
+  <tr><td>6</td><td><strong>DeepSeek Innovations</strong> (M1)</td><td><strong><code>MoE</code>, <code>Multi-Head Latent Attention (MLA)</code>, <code>Loss-free load balancing</code>, <code>Multi-Token Prediction</code></strong></td><td><code>Closed-source training</code></td></tr>
+  <tr><td>7</td><td><strong>Developer Privacy</strong> (M1)</td><td><strong><code>Confidential computing</code>, <code>Model privacy (anonymization/differential privacy/encryption/obfuscation/fingerprint)</code>, <code>Federated learning</code>, <code>Adversarial learning</code></strong></td><td><code>Sharing raw user data</code></td></tr>
+  <tr><td>8</td><td><strong>Dirty Data Types</strong> (M2)</td><td><strong><code>Incompleteness (missing)</code>, <code>Noise (abnormal/errors)</code>, <code>Inconsistency (duplicates/format/logic)</code></strong> (<code>ABCD</code>)</td><td>None (select all 4 in Q3!)</td></tr>
+  <tr><td>9</td><td><strong>Feature Selection Needs</strong></td><td><strong><code>Simplifies models</code>, <code>Shortens training time</code>, <code>Avoids curse of dimensionality</code>, <code>Improves generalization / avoids overfitting</code></strong></td><td><code>Increases feature noise</code></td></tr>
+  <tr><td>10</td><td><strong>Filter Feature Selection</strong></td><td><strong><code>Pearson correlation</code>, <code>Chi-square coefficient</code>, <code>Mutual information</code></strong></td><td><code>RFE</code> (Wrapper), <code>LASSO</code> (Embedded)</td></tr>
+  <tr><td>11</td><td><strong>Hyperparameter Search</strong></td><td><strong><code>Grid search</code>, <code>Random search</code>, <code>Heuristic intelligent search</code>, <code>Bayesian search</code></strong></td><td><code>Gradient descent</code> (for parameters!)</td></tr>
+  <tr><td>12</td><td><strong>Hyperparameters List</strong></td><td><strong><code>&lambda; (Lasso/Ridge)</code>, <code>lr / batch_size / iterations / neurons</code>, <code>C &amp; &sigma; (SVM)</code>, <code>k (k-NN &amp; k-fold)</code>, <code>tree count (RF)</code></strong></td><td><code>ANN weights</code>, <code>SVM support vectors</code>, <code>regression coefficients</code> (Parameters!)</td></tr>
+  <tr><td>13</td><td><strong>Decision Tree Algorithms</strong></td><td><strong><code>ID3</code> (Info Gain), <code>C4.5</code> (Gain Ratio), <code>CART</code> (Gini)</strong></td><td><code>Sigmoid Log-Loss Residual</code></td></tr>
+  <tr><td>14</td><td><strong>SVM Kernels</strong> (M2)</td><td><strong><code>Linear</code>, <code>Polynomial</code>, <code>Gaussian</code> (most used), <code>Sigmoid</code></strong></td><td><code>Step kernel</code></td></tr>
+  <tr><td>15</td><td><strong>Both Classif. &amp; Regress.</strong></td><td><strong><code>SVM</code>, <code>Neural network</code>, <code>Decision tree</code>, <code>Random forest</code>, <code>GBDT</code>, <code>k-NN</code></strong></td><td><code>Logistic regression</code>, <code>Naive Bayes</code> (Classif. only)</td></tr>
+  <tr><td>16</td><td><strong>CNN Components</strong> (M3 Quiz)</td><td><strong><code>Activation function</code>, <code>Convolution kernel</code>, <code>Pooling</code>, <code>Fully-connected layer</code></strong> (<code>ABCD</code>)</td><td>Do NOT omit any of the 4!</td></tr>
+  <tr><td>17</td><td><strong>5 Pooling Functions</strong> (M3)</td><td><strong><code>Invariance</code>, <code>Reduce size/params/compute</code>, <code>Fixed-length output</code>, <code>Increase scale</code>, <code>Prevent overfitting</code></strong></td><td><code>Increase spatial resolution</code></td></tr>
+  <tr><td>18</td><td><strong>Weight Sharing Nets</strong></td><td><strong><code>CNN</code> (spatially) and <code>RNN</code> (temporally)</strong> (<code>AB</code>)</td><td><code>Traditional MLP / FNN</code></td></tr>
+  <tr><td>19</td><td><strong>ReLU Advantages</strong> (M3)</td><td><strong><code>Constant derivative 1 for x&gt;0 (no vanishing grad)</code>, <code>Fast thresholding max(0,x)</code>, <code>Sparsity (0 for x&lt;0)</code></strong> (<code>ABC</code>)</td><td><code>Completely prevents dying neurons</code></td></tr>
+  <tr><td>20</td><td><strong>3 Optimizer Goals</strong> (M3)</td><td><strong><code>Accelerate convergence</code>, <code>Prevent/overshoot local extrema</code>, <code>Simplify manual lr setting</code></strong></td><td><code>Increase parameter count</code></td></tr>
+  <tr><td>21</td><td><strong>Same Learning Rate Opts</strong></td><td><strong><code>SGD</code>, <code>MBGD</code>, <code>Momentum</code></strong> (<code>ABC</code>)</td><td><code>AdaGrad</code>, <code>RMSProp</code>, <code>Adam</code></td></tr>
+  <tr><td>22</td><td><strong>Reduce Overfitting</strong> (M3)</td><td><strong><code>L1/L2 Regularization</code>, <code>Dropout</code>, <code>Data augmentation</code>, <code>Early stopping</code>, <code>Reduce complexity</code></strong></td><td><code>Train indefinitely without validation</code></td></tr>
+  <tr><td>23</td><td><strong>3 Attention Advantages</strong></td><td><strong><code>Fewer parameters</code>, <code>Higher speed (parallelism)</code>, <code>Better result (long-range memory)</code></strong> (<code>ABC</code>)</td><td><code>Zero memory / Boolean gates only</code></td></tr>
+  <tr><td>24</td><td><strong>ResNet Advantages</strong> (M3/4)</td><td><strong><code>Skip connections H(x)=F(x)+x</code>, <code>Direct gradient flow</code>, <code>Trains 100+ layers without degradation</code></strong> (<code>ABC</code>)</td><td><code>Eliminates convolutional kernels</code></td></tr>
+  <tr><td>25</td><td><strong>PyTorch Hardware</strong> (M4 Quiz)</td><td><strong><code>CPU</code>, <code>GPU</code></strong> (and <code>NPU</code>) (<code>AB</code>)</td><td><code>CUDA</code>, <code>TensorFlow</code> (software!)</td></tr>
+  <tr><td>26</td><td><strong>Custom Dataset Methods</strong></td><td><strong><code>__init__</code>, <code>__len__</code>, <code>__getitem__</code></strong> (<code>ABC</code>)</td><td><code>backward()</code></td></tr>
+  <tr><td>27</td><td><strong>4 Recommendation Types</strong></td><td><strong><code>Collaborative filtering</code>, <code>Content-based</code>, <code>Knowledge-based</code>, <code>Hybrid</code></strong> (<code>ABCD</code>)</td><td>None</td></tr>
+  <tr><td>28</td><td><strong>3 RLHF Stages</strong> (M5)</td><td><strong><code>Step 1: SFT</code>, <code>Step 2: Reward Model (RM)</code>, <code>Step 3: RL (PPO)</code></strong> (<code>ABC</code>)</td><td><code>Randomly pruning 90% heads</code></td></tr>
+  <tr><td>29</td><td><strong>Zero-Shot-CoT Pros</strong> (M5 Quiz)</td><td><strong><code>No manual examples</code>, <code>Better scalability</code>, <code>High generalization</code></strong> (<code>BCD</code>) (+ <code>Reduced bias</code>)</td><td><code>Better effect than Few-Shot-CoT in most cases</code> (<code>A</code>)</td></tr>
+  <tr><td>30</td><td><strong>KG in Recommendation &amp; AI4Science</strong></td><td><strong>KG:</strong> <code>Data sparseness</code>, <code>Cold start</code>, <code>Diversity</code> (<code>ABC</code>) | <strong>AI4Science:</strong> <code>Life</code>, <code>Materials</code>, <code>Fluids</code>, <code>Electromagnetism</code> (<code>ABCD</code>)</td><td>None</td></tr>
+</table>
+
+</body>
+</html>

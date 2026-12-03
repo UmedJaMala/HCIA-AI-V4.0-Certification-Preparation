@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>HCIA-AI V4.0 (H13-311) — Activation Functions &amp; Mechanisms</title>
+<style>
+  @page { size: A4; margin: 8mm; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    color: #1f2937;
+    background: #ffffff;
+    font-size: 8.6pt;
+    line-height: 1.32;
+    margin: 0;
+    padding: 10px 14px;
+    max-width: 960px;
+    margin-inline: auto;
+  }
+  .header {
+    border-bottom: 2.5px solid #c7000b;
+    padding-bottom: 5px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .header .sub { color: #c7000b; font-weight: 700; font-size: 8.6pt; }
+  .header h1 { margin: 1px 0; font-size: 14.5pt; color: #111827; }
+  .header .desc { font-size: 8.4pt; color: #4b5563; }
+  .badge {
+    background: #c7000b;
+    color: #fff;
+    padding: 3px 9px;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 8.5pt;
+    white-space: nowrap;
+  }
+  h2 {
+    background: #111827;
+    color: #ffffff;
+    padding: 4px 10px;
+    border-left: 5px solid #c7000b;
+    border-radius: 3px;
+    font-size: 10.2pt;
+    margin: 8px 0 6px;
+    page-break-after: avoid;
+  }
+  .grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+    margin-bottom: 7px;
+  }
+  .card {
+    border: 1.2px solid #cbd5e1;
+    border-radius: 5px;
+    padding: 5px 6px;
+    background: #ffffff;
+    text-align: center;
+    page-break-inside: avoid;
+  }
+  .card-title {
+    font-weight: 700;
+    font-size: 9.2pt;
+    color: #111827;
+    margin-bottom: 2px;
+  }
+  .curve {
+    width: 100%;
+    height: 62px;
+    display: block;
+    margin: 1px auto 3px;
+    background: #f8fafc;
+    border-radius: 4px;
+  }
+  .formula {
+    font-size: 7.9pt;
+    font-weight: 600;
+    color: #0f172a;
+    margin-bottom: 2px;
+  }
+  .note {
+    font-size: 7.5pt;
+    color: #374151;
+    line-height: 1.26;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 5px 0 7px;
+    font-size: 8.3pt;
+    page-break-inside: avoid;
+  }
+  th, td {
+    border: 1px solid #d1d5db;
+    padding: 3.5px 7px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: #f3f4f6;
+    color: #111827;
+    font-weight: 700;
+  }
+  code {
+    background: #f3f4f6;
+    color: #b91c1c;
+    padding: 0 3px;
+    border-radius: 2px;
+    font-family: Consolas, monospace;
+    font-size: 8.1pt;
+    direction: ltr;
+    unicode-bidi: embed;
+  }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin: 5px 0 6px;
+  }
+  .panel {
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    padding: 6px 9px;
+    background: #f9fafb;
+    page-break-inside: avoid;
+  }
+  .panel h3 {
+    margin: 0 0 4px;
+    font-size: 9.4pt;
+    color: #b91c1c;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 2px;
+  }
+  .panel ul { margin: 3px 0 0 15px; padding: 0; }
+  .panel li { margin-bottom: 2.4px; font-size: 8.2pt; }
+  .ku {
+    direction: rtl;
+    text-align: right;
+    background: #eff6ff;
+    border-right: 4px solid #2563eb;
+    padding: 5px 9px;
+    margin: 5px 0 4px;
+    border-radius: 4px 0 0 4px;
+    font-family: Tahoma, "Segoe UI", Arial, sans-serif;
+    font-size: 8.5pt;
+    line-height: 1.48;
+    page-break-inside: avoid;
+  }
+  .footer {
+    margin-top: 6px;
+    padding-top: 4px;
+    border-top: 1px solid #d1d5db;
+    font-size: 7.5pt;
+    color: #6b7280;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div>
+    <div class="sub">HUAWEI CERTIFICATION • HCIA-AI V4.0 (H13-311)</div>
+    <h1>Activation Functions &amp; Neural Mechanisms</h1>
+    <div class="desc">Nonlinear Hyperparameters Enabling Multi-Layer Networks to Solve Non-Linear Problems (XOR)</div>
+  </div>
+  <div class="badge">Module 3 &amp; 4 Reference</div>
+</div>
+
+<h2>1. Core Activation Functions &amp; Official Curve Properties (Module 3 Slides 26&ndash;32)</h2>
+<div class="grid-4">
+  <div class="card">
+    <div class="card-title">Step / Sign</div>
+    <svg viewBox="0 0 180 88" class="curve" aria-hidden="true">
+  <line x1="18" y1="44" x2="162" y2="44" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="90" y1="9" x2="90" y2="79" stroke="#94a3b8" stroke-width="1"/>
+  <text x="79" y="19" font-size="8.5" fill="#334155">1</text>
+  <text x="75" y="80" font-size="8.5" fill="#334155">-1</text>
+  <text x="93" y="54" font-size="8.5" fill="#334155">0</text>
+  <path d="M 22 70 L 90 70 L 90 18 L 158 18" fill="none" stroke="#c7000b" stroke-width="2.4" stroke-linejoin="round"/>
+  <circle cx="90" cy="70" r="2.6" fill="#c7000b"/>
+  <circle cx="90" cy="18" r="2.6" fill="#ffffff" stroke="#c7000b" stroke-width="1.8"/>
+</svg>
+    <div class="formula"><code>sign(x)</code>: <code>+1</code> (x&gt;0), <code>-1</code> (x&le;0)</div>
+    <div class="note">Perceptron threshold &bull; Zero derivative everywhere (undefined at 0)</div>
+  </div>
+  <div class="card">
+    <div class="card-title">Sigmoid</div>
+    <svg viewBox="0 0 180 88" class="curve" aria-hidden="true">
+  <line x1="18" y1="71.1" x2="162" y2="71.1" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="90.0" y1="9" x2="90.0" y2="79" stroke="#94a3b8" stroke-width="1"/>
+  <text x="80" y="19" font-size="8.5" fill="#334155">1</text><text x="67" y="45" font-size="8.5" fill="#334155">0.5</text><text x="81" y="79" font-size="8.5" fill="#334155">0</text>
+  <path d="M 18.0,70.7 L 19.8,70.6 L 21.6,70.6 L 23.4,70.5 L 25.2,70.4 L 27.0,70.3 L 28.8,70.2 L 30.6,70.1 L 32.4,70.0 L 34.2,69.9 L 36.0,69.7 L 37.8,69.5 L 39.6,69.3 L 41.4,69.1 L 43.2,68.9 L 45.0,68.6 L 46.8,68.3 L 48.6,68.0 L 50.4,67.6 L 52.2,67.2 L 54.0,66.7 L 55.8,66.2 L 57.6,65.7 L 59.4,65.0 L 61.2,64.4 L 63.0,63.6 L 64.8,62.8 L 66.6,62.0 L 68.4,61.0 L 70.2,60.0 L 72.0,58.9 L 73.8,57.8 L 75.6,56.5 L 77.4,55.2 L 79.2,53.9 L 81.0,52.5 L 82.8,51.0 L 84.6,49.5 L 86.4,47.9 L 88.2,46.4 L 90.0,44.8 L 91.8,43.2 L 93.6,41.6 L 95.4,40.1 L 97.2,38.6 L 99.0,37.1 L 100.8,35.7 L 102.6,34.3 L 104.4,33.0 L 106.2,31.8 L 108.0,30.7 L 109.8,29.6 L 111.6,28.6 L 113.4,27.6 L 115.2,26.7 L 117.0,25.9 L 118.8,25.2 L 120.6,24.5 L 122.4,23.9 L 124.2,23.4 L 126.0,22.9 L 127.8,22.4 L 129.6,22.0 L 131.4,21.6 L 133.2,21.3 L 135.0,21.0 L 136.8,20.7 L 138.6,20.5 L 140.4,20.2 L 142.2,20.0 L 144.0,19.9 L 145.8,19.7 L 147.6,19.6 L 149.4,19.5 L 151.2,19.3 L 153.0,19.3 L 154.8,19.2 L 156.6,19.1 L 158.4,19.0 L 160.2,19.0 L 162.0,18.9" fill="none" stroke="#c7000b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+    <div class="formula"><code>1 / (1 + e^-x)</code> &bull; Range <code>(0, 1)</code></div>
+    <div class="note">Squeezing function &bull; Max derivative = <strong><code>1/4 (0.25)</code></strong> at <code>x=0</code></div>
+  </div>
+  <div class="card">
+    <div class="card-title">Tanh</div>
+    <svg viewBox="0 0 180 88" class="curve" aria-hidden="true">
+  <line x1="18" y1="44.0" x2="162" y2="44.0" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="90.0" y1="9" x2="90.0" y2="79" stroke="#94a3b8" stroke-width="1"/>
+  <text x="79" y="19" font-size="8.5" fill="#334155">1</text><text x="75" y="79" font-size="8.5" fill="#334155">-1</text><text x="94" y="53" font-size="8.5" fill="#334155">0</text>
+  <path d="M 18.0,71.9 L 19.8,71.8 L 21.6,71.8 L 23.4,71.8 L 25.2,71.7 L 27.0,71.7 L 28.8,71.7 L 30.6,71.6 L 32.4,71.5 L 34.2,71.5 L 36.0,71.4 L 37.8,71.3 L 39.6,71.2 L 41.4,71.0 L 43.2,70.9 L 45.0,70.7 L 46.8,70.5 L 48.6,70.3 L 50.4,70.0 L 52.2,69.7 L 54.0,69.3 L 55.8,68.9 L 57.6,68.5 L 59.4,67.9 L 61.2,67.3 L 63.0,66.7 L 64.8,65.9 L 66.6,65.0 L 68.4,64.1 L 70.2,63.0 L 72.0,61.8 L 73.8,60.5 L 75.6,59.0 L 77.4,57.5 L 79.2,55.8 L 81.0,54.0 L 82.8,52.2 L 84.6,50.2 L 86.4,48.2 L 88.2,46.1 L 90.0,44.0 L 91.8,41.9 L 93.6,39.8 L 95.4,37.8 L 97.2,35.8 L 99.0,34.0 L 100.8,32.2 L 102.6,30.5 L 104.4,29.0 L 106.2,27.5 L 108.0,26.2 L 109.8,25.0 L 111.6,23.9 L 113.4,23.0 L 115.2,22.1 L 117.0,21.3 L 118.8,20.7 L 120.6,20.1 L 122.4,19.5 L 124.2,19.1 L 126.0,18.7 L 127.8,18.3 L 129.6,18.0 L 131.4,17.7 L 133.2,17.5 L 135.0,17.3 L 136.8,17.1 L 138.6,17.0 L 140.4,16.8 L 142.2,16.7 L 144.0,16.6 L 145.8,16.5 L 147.6,16.5 L 149.4,16.4 L 151.2,16.3 L 153.0,16.3 L 154.8,16.3 L 156.6,16.2 L 158.4,16.2 L 160.2,16.2 L 162.0,16.1" fill="none" stroke="#c7000b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+    <div class="formula"><code>(e^x - e^-x)/(e^x + e^-x)</code> &bull; <code>(-1, 1)</code></div>
+    <div class="note"><strong>Centrosymmetric</strong> (zero-centered) &bull; Linear near <code>0</code></div>
+  </div>
+  <div class="card">
+    <div class="card-title">ReLU</div>
+    <svg viewBox="0 0 180 88" class="curve" aria-hidden="true">
+  <line x1="18" y1="69.0" x2="162" y2="69.0" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="90.0" y1="9" x2="90.0" y2="79" stroke="#94a3b8" stroke-width="1"/>
+  <text x="80" y="77" font-size="8.5" fill="#334155">0</text><text x="94" y="17" font-size="8.5" fill="#1d4ed8" font-weight="600">y=x</text>
+  <path d="M 18.0,69.0 L 19.8,69.0 L 21.6,69.0 L 23.4,69.0 L 25.2,69.0 L 27.0,69.0 L 28.8,69.0 L 30.6,69.0 L 32.4,69.0 L 34.2,69.0 L 36.0,69.0 L 37.8,69.0 L 39.6,69.0 L 41.4,69.0 L 43.2,69.0 L 45.0,69.0 L 46.8,69.0 L 48.6,69.0 L 50.4,69.0 L 52.2,69.0 L 54.0,69.0 L 55.8,69.0 L 57.6,69.0 L 59.4,69.0 L 61.2,69.0 L 63.0,69.0 L 64.8,69.0 L 66.6,69.0 L 68.4,69.0 L 70.2,69.0 L 72.0,69.0 L 73.8,69.0 L 75.6,69.0 L 77.4,69.0 L 79.2,69.0 L 81.0,69.0 L 82.8,69.0 L 84.6,69.0 L 86.4,69.0 L 88.2,69.0 L 90.0,69.0 L 91.8,67.4 L 93.6,65.9 L 95.4,64.3 L 97.2,62.8 L 99.0,61.2 L 100.8,59.6 L 102.6,58.1 L 104.4,56.5 L 106.2,54.9 L 108.0,53.4 L 109.8,51.8 L 111.6,50.2 L 113.4,48.7 L 115.2,47.1 L 117.0,45.6 L 118.8,44.0 L 120.6,42.4 L 122.4,40.9 L 124.2,39.3 L 126.0,37.8 L 127.8,36.2 L 129.6,34.6 L 131.4,33.1 L 133.2,31.5 L 135.0,29.9 L 136.8,28.4 L 138.6,26.8 L 140.4,25.2 L 142.2,23.7 L 144.0,22.1 L 145.8,20.6 L 147.6,19.0 L 149.4,17.4 L 151.2,15.9 L 153.0,14.3 L 154.8,12.7 L 156.6,11.2 L 158.4,9.6 L 160.2,9.0 L 162.0,9.0" fill="none" stroke="#1d4ed8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+    <div class="formula"><code>f(x) = max(0, x)</code> &bull; <code>[0, +&infin;)</code></div>
+    <div class="note">Derivative = <strong><code>1</code></strong> (<code>x&gt;0</code>) &bull; Mitigates vanishing gradient &amp; adds sparsity</div>
+  </div>
+  <div class="card">
+    <div class="card-title">Leaky ReLU</div>
+    <svg viewBox="0 0 180 88" class="curve" aria-hidden="true">
+  <line x1="18" y1="61.2" x2="162" y2="61.2" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="90.0" y1="9" x2="90.0" y2="79" stroke="#94a3b8" stroke-width="1"/>
+  <text x="80" y="68" font-size="8.5" fill="#334155">0</text><text x="24" y="54" font-size="8.5" fill="#1d4ed8">&alpha;x</text>
+  <path d="M 18.0,71.9 L 19.8,71.6 L 21.6,71.3 L 23.4,71.1 L 25.2,70.8 L 27.0,70.5 L 28.8,70.3 L 30.6,70.0 L 32.4,69.7 L 34.2,69.5 L 36.0,69.2 L 37.8,68.9 L 39.6,68.7 L 41.4,68.4 L 43.2,68.1 L 45.0,67.9 L 46.8,67.6 L 48.6,67.3 L 50.4,67.1 L 52.2,66.8 L 54.0,66.5 L 55.8,66.3 L 57.6,66.0 L 59.4,65.7 L 61.2,65.5 L 63.0,65.2 L 64.8,64.9 L 66.6,64.7 L 68.4,64.4 L 70.2,64.1 L 72.0,63.9 L 73.8,63.6 L 75.6,63.3 L 77.4,63.1 L 79.2,62.8 L 81.0,62.5 L 82.8,62.3 L 84.6,62.0 L 86.4,61.7 L 88.2,61.5 L 90.0,61.2 L 91.8,59.7 L 93.6,58.2 L 95.4,56.8 L 97.2,55.3 L 99.0,53.8 L 100.8,52.3 L 102.6,50.8 L 104.4,49.3 L 106.2,47.9 L 108.0,46.4 L 109.8,44.9 L 111.6,43.4 L 113.4,41.9 L 115.2,40.4 L 117.0,39.0 L 118.8,37.5 L 120.6,36.0 L 122.4,34.5 L 124.2,33.0 L 126.0,31.5 L 127.8,30.1 L 129.6,28.6 L 131.4,27.1 L 133.2,25.6 L 135.0,24.1 L 136.8,22.6 L 138.6,21.2 L 140.4,19.7 L 142.2,18.2 L 144.0,16.7 L 145.8,15.2 L 147.6,13.7 L 149.4,12.3 L 151.2,10.8 L 153.0,9.3 L 154.8,9.0 L 156.6,9.0 L 158.4,9.0 L 160.2,9.0 L 162.0,9.0" fill="none" stroke="#1d4ed8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+    <div class="formula"><code>x</code> (x&gt;0), <code>&alpha;x</code> (x&le;0) &bull; <code>(-&infin;, +&infin;)</code></div>
+    <div class="note">Non-zero slope for <code>x &lt; 0</code> &bull; PyTorch <code>negative_slope = 0.01</code></div>
+  </div>
+  <div class="card">
+    <div class="card-title">Swish (Self-Gated)</div>
+    <svg viewBox="0 0 180 88" class="curve" aria-hidden="true">
+  <line x1="18" y1="63.0" x2="162" y2="63.0" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="98.0" y1="9" x2="98.0" y2="79" stroke="#94a3b8" stroke-width="1"/>
+  <text x="103" y="74" font-size="8.5" fill="#334155">0</text><text x="115" y="17" font-size="8.5" fill="#0f2d59" font-weight="600">&beta;=1</text>
+  <path d="M 18.0,64.1 L 19.8,64.2 L 21.6,64.3 L 23.4,64.4 L 25.2,64.5 L 27.0,64.6 L 28.8,64.7 L 30.6,64.8 L 32.4,64.9 L 34.2,65.0 L 36.0,65.2 L 37.8,65.3 L 39.6,65.4 L 41.4,65.6 L 43.2,65.7 L 45.0,65.9 L 46.8,66.0 L 48.6,66.2 L 50.4,66.4 L 52.2,66.5 L 54.0,66.7 L 55.8,66.9 L 57.6,67.0 L 59.4,67.2 L 61.2,67.3 L 63.0,67.5 L 64.8,67.6 L 66.6,67.7 L 68.4,67.8 L 70.2,67.9 L 72.0,67.9 L 73.8,67.9 L 75.6,67.9 L 77.4,67.8 L 79.2,67.7 L 81.0,67.6 L 82.8,67.4 L 84.6,67.1 L 86.4,66.8 L 88.2,66.4 L 90.0,66.0 L 91.8,65.4 L 93.6,64.8 L 95.4,64.2 L 97.2,63.4 L 99.0,62.6 L 100.8,61.7 L 102.6,60.7 L 104.4,59.6 L 106.2,58.5 L 108.0,57.2 L 109.8,56.0 L 111.6,54.6 L 113.4,53.2 L 115.2,51.8 L 117.0,50.3 L 118.8,48.7 L 120.6,47.1 L 122.4,45.4 L 124.2,43.8 L 126.0,42.1 L 127.8,40.3 L 129.6,38.6 L 131.4,36.8 L 133.2,35.0 L 135.0,33.2 L 136.8,31.4 L 138.6,29.6 L 140.4,27.8 L 142.2,26.0 L 144.0,24.1 L 145.8,22.3 L 147.6,20.5 L 149.4,18.7 L 151.2,16.9 L 153.0,15.1 L 154.8,13.2 L 156.6,11.4 L 158.4,9.6 L 160.2,9.0 L 162.0,9.0" fill="none" stroke="#0f2d59" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+    <div class="formula"><code>f(x) = x &middot; &sigma;(&beta;x)</code></div>
+    <div class="note"><code>&beta;=0</code> &rarr; <code>x/2</code> | <code>&beta;=1</code> &rarr; non-monotonic | <code>&beta;&rarr;+&infin;</code> &rarr; <strong>ReLU</strong></div>
+  </div>
+  <div class="card">
+    <div class="card-title">Softmax</div>
+    <svg viewBox="0 0 180 88" class="curve" aria-hidden="true">
+  <line x1="22" y1="73" x2="158" y2="73" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="22" y1="12" x2="22" y2="73" stroke="#94a3b8" stroke-width="1"/>
+  <rect x="40" y="22" width="24" height="51" rx="2" fill="#c7000b"/>
+  <rect x="80" y="35" width="24" height="38" rx="2" fill="#0284c7"/>
+  <rect x="120" y="56" width="24" height="17" rx="2" fill="#0f172a"/>
+  <text x="43" y="18" font-size="8" fill="#111827">0.55</text>
+  <text x="83" y="31" font-size="8" fill="#111827">0.30</text>
+  <text x="123" y="52" font-size="8" fill="#111827">0.15</text>
+  <text x="45" y="83" font-size="8" fill="#475569">C0</text>
+  <text x="85" y="83" font-size="8" fill="#475569">C1</text>
+  <text x="125" y="83" font-size="8" fill="#475569">C2</text>
+</svg>
+    <div class="formula"><code>e^z_j / &Sigma; e^z_k</code> &bull; Sum = <code>1</code></div>
+    <div class="note">Maps logits into <strong>K-class probability distribution</strong> in <code>(0, 1)</code></div>
+  </div>
+  <div class="card">
+    <div class="card-title">Non-Linear XOR</div>
+    <svg viewBox="0 0 180 88" class="curve" aria-hidden="true">
+  <line x1="26" y1="73" x2="158" y2="73" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="26" y1="10" x2="26" y2="73" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="34" y1="68" x2="132" y2="12" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="56" y1="73" x2="154" y2="17" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/>
+  <circle cx="42" cy="63" r="4.5" fill="#1e3a8a"/>
+  <text x="49" y="66" font-size="7.6" fill="#1e3a8a" font-weight="700">(0,0)=0</text>
+  <circle cx="122" cy="21" r="4.5" fill="#1e3a8a"/>
+  <text x="129" y="24" font-size="7.6" fill="#1e3a8a" font-weight="700">(1,1)=0</text>
+  <circle cx="42" cy="21" r="4.5" fill="#dc2626"/>
+  <text x="49" y="24" font-size="7.6" fill="#dc2626" font-weight="700">(0,1)=1</text>
+  <circle cx="122" cy="63" r="4.5" fill="#dc2626"/>
+  <text x="129" y="66" font-size="7.6" fill="#dc2626" font-weight="700">(1,0)=1</text>
+</svg>
+    <div class="formula"><code>y = f(W_2 &middot; a_1 + b_2)</code></div>
+    <div class="note">No single line separates <code>{(0,0),(1,1)}</code> vs <code>{(0,1),(1,0)}</code> &rarr; needs 2-layer MLP</div>
+  </div>
+</div>
+
+<h2>2. Activation &amp; Gate Mechanisms Across Official Neural Architectures</h2>
+<table>
+  <tr><th>Architecture</th><th>Activation / Gate Mechanism &amp; Exam Rule</th></tr>
+  <tr><td><strong>Logistic &amp; Softmax Regression</strong></td><td><strong>Sigmoid</strong> (Binary classification: <code>0/1</code> probability) &nbsp;|&nbsp; <strong>Softmax</strong> (Multiclass classification over <code>K</code> classes).</td></tr>
+  <tr><td><strong>DNN &amp; CNN (LeNet / ResNet)</strong></td><td><strong>ReLU</strong> (Hidden &amp; Convolutional layers; prevents positive saturation) &nbsp;|&nbsp; <strong>Softmax</strong> (Fully-connected output classifier).</td></tr>
+  <tr><td><strong>Recurrent Neural Network (RNN)</strong></td><td><strong>Hidden state:</strong> Sigmoid or Tanh / ReLU (PyTorch <code>torch.nn.RNN</code> defaults to <code>nonlinearity='tanh'</code>) &nbsp;|&nbsp; <strong>Output:</strong> Softmax.</td></tr>
+  <tr><td><strong>LSTM (3 Sigmoid + 2 Tanh)</strong></td><td><strong>3 Sigmoid gates (<code>0&ndash;1</code>):</strong> Forget gate (<code>f_t</code>), Input gate (<code>i_t</code>), Output gate (<code>o_t</code>). &nbsp;|&nbsp; <strong>2 Tanh ops (<code>-1..1</code>):</strong> Candidate state (<code>C~_t</code>) &amp; Output cell scaling <code>tanh(C_t)</code>.</td></tr>
+  <tr><td><strong>Seq2Seq &amp; Transformer</strong></td><td><strong>Attention Step 2:</strong> <code>Softmax</code> normalizes similarity scores into <code>[0, 1]</code> weights. &nbsp;|&nbsp; <strong>Decoder Output:</strong> Linear projection + <code>Softmax</code>.</td></tr>
+</table>
+
+<div class="grid-2">
+  <div class="panel">
+    <h3>3. Exam Traps, Gradients &amp; Initialization</h3>
+    <ul>
+      <li><strong>Hyperparameter Trap:</strong> Activation function is a <strong>hyperparameter</strong> (selected before training, not learned from data).</li>
+      <li><strong>Multi-Layer Linear Collapse:</strong> More layers alone do NOT guarantee nonlinearity without a nonlinear activation function.</li>
+      <li><strong>Vanishing Gradient Fix:</strong> Use <strong><code>ReLU</code></strong> (unit slope for <code>x&gt;0</code>) and <strong><code>LSTM</code></strong> gated cell states.</li>
+      <li><strong>Exploding Gradient Fix:</strong> Use <strong><code>Gradient Clipping</code></strong> and <strong><code>L1 / L2</code> Regularization</strong>.</li>
+      <li><strong>Lab Initialization Rules:</strong> <strong><code>He (&radic;(2/n))</code></strong> for <code>ReLU</code>; <strong><code>Xavier (&radic;(1/n))</code></strong> for <code>Sigmoid</code>.</li>
+    </ul>
+  </div>
+  <div class="panel">
+    <h3>4. Official PyTorch APIs (<code>torch.nn</code> / <code>F.</code> — M4 Slide 46)</h3>
+    <ul>
+      <li><strong><code>Sigmoid</code>:</strong> <code>nn.Sigmoid()</code> &nbsp;/&nbsp; <code>F.sigmoid(input)</code></li>
+      <li><strong><code>Tanh</code>:</strong> <code>nn.Tanh()</code> &nbsp;/&nbsp; <code>F.tanh(input)</code></li>
+      <li><strong><code>ReLU</code>:</strong> <code>nn.ReLU()</code> &nbsp;/&nbsp; <code>F.relu(input)</code></li>
+      <li><strong><code>LeakyReLU</code>:</strong> <code>nn.LeakyReLU(negative_slope=0.01)</code> &nbsp;/&nbsp; <code>F.leaky_relu(...)</code></li>
+      <li><strong>Official Table Extras:</strong> <strong><code>nn.ELU()</code></strong> (<code>F.elu</code>) &amp; <strong><code>nn.PReLU()</code></strong> (<code>F.prelu</code>)</li>
+      <li><strong><code>Softmax</code> &amp; Loss:</strong> <code>nn.Softmax(dim=None)</code>; <strong><code>nn.CrossEntropyLoss()</code></strong> already combines <code>LogSoftMax + NLLLoss</code>!</li>
+    </ul>
+  </div>
+</div>
+
+<div class="ku" dir="rtl">
+  <strong>پوختەی خێرای تاقیکردنەوە:</strong> لە <code>LSTM</code>دا هەمیشە <strong>٣ دەرگای <code>Sigmoid</code></strong> (Forget، Input، Output) و <strong>٢ کرداری <code>Tanh</code></strong> (Candidate و Output scaling) هەیە! لە PyTorchـیشدا <code>CrossEntropyLoss</code> خۆی <code>LogSoftMax + NLLLoss</code> لەخۆدەگرێت، و نرخی بنەڕەتی لە <code>nn.RNN</code>دا بریتییە لە <code>tanh</code>.
+</div>
+
+<div class="footer">
+  HCIA-AI V4.0 (H13-311) Official Material Cheat Sheet &bull; Converted &amp; Verified from Visual Infographic &amp; Slides 26&ndash;32 / M4 Slide 46
+</div>
+
+</body>
+</html>

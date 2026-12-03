@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>HCIA-AI V4.0 Fast Review — Module 3 & Module 5</title>
+<style>
+  @page { size: A4; margin: 12mm; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    color: #1f2937;
+    background: #ffffff;
+    font-size: 10.5pt;
+    line-height: 1.45;
+    margin: 0;
+    padding: 18px 24px;
+    max-width: 900px;
+    margin-inline: auto;
+  }
+  .header {
+    border-bottom: 3px solid #c7000b;
+    padding-bottom: 10px;
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .header h1 { margin: 0; font-size: 18pt; color: #111827; }
+  .header .sub { color: #c7000b; font-weight: 700; font-size: 10pt; }
+  .badge {
+    background: #c7000b;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 9.5pt;
+  }
+  h2 {
+    background: #111827;
+    color: #ffffff;
+    padding: 7px 12px;
+    border-left: 6px solid #c7000b;
+    border-radius: 4px;
+    font-size: 13pt;
+    margin: 20px 0 10px;
+    page-break-after: avoid;
+  }
+  h3 {
+    color: #b91c1c;
+    font-size: 11pt;
+    margin: 12px 0 6px;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 3px;
+    page-break-after: avoid;
+  }
+  ul { margin: 4px 0 8px 18px; padding: 0; }
+  li { margin-bottom: 4px; }
+  code {
+    background: #f3f4f6;
+    color: #b91c1c;
+    padding: 1px 4px;
+    border-radius: 3px;
+    font-family: Consolas, monospace;
+    font-size: 9.5pt;
+    direction: ltr;
+    unicode-bidi: embed;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0 12px;
+    font-size: 9.5pt;
+    page-break-inside: avoid;
+  }
+  th {
+    background: #f3f4f6;
+    color: #111827;
+    text-align: left;
+    padding: 6px 8px;
+    border: 1px solid #d1d5db;
+  }
+  td {
+    padding: 5px 8px;
+    border: 1px solid #d1d5db;
+    vertical-align: top;
+  }
+  .trap {
+    background: #fef2f2;
+    border-left: 4px solid #dc2626;
+    padding: 7px 10px;
+    margin: 7px 0;
+    border-radius: 0 4px 4px 0;
+    font-size: 9.8pt;
+    page-break-inside: avoid;
+  }
+  .ku {
+    direction: rtl;
+    text-align: right;
+    background: #eff6ff;
+    border-right: 4px solid #2563eb;
+    padding: 7px 10px;
+    margin: 7px 0;
+    border-radius: 4px 0 0 4px;
+    font-family: Tahoma, "Segoe UI", Arial, sans-serif;
+    font-size: 9.8pt;
+    line-height: 1.6;
+    page-break-inside: avoid;
+  }
+  .page-break { page-break-before: always; }
+  .footer {
+    margin-top: 20px;
+    padding-top: 8px;
+    border-top: 1px solid #d1d5db;
+    font-size: 8.5pt;
+    color: #6b7280;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div>
+    <div class="sub">HUAWEI CERTIFICATION • HCIA-AI V4.0 (H13-311)</div>
+    <h1>Rapid Exam Review Sheet: Module 3 &amp; Module 5</h1>
+  </div>
+  <div class="badge">45% of Total Exam</div>
+</div>
+
+<!-- ==================== MODULE 3 ==================== -->
+<h2>MODULE 3: Basics of Deep Learning and Foundation Models (30% Exam Weight)</h2>
+
+<h3>1. Perceptron, XOR &amp; Feedforward Neural Networks (FNN)</h3>
+<ul>
+  <li><strong>Perceptron (Frank Rosenblatt, 1957):</strong> Simplest feedforward neural network and a <strong>binary linear classifier</strong> using the <code>sign(x)</code> step activation function. Larger weight = larger signal importance.</li>
+  <li><strong>Logic Gates &amp; XOR:</strong> A single-layer perceptron can implement <code>AND</code>, <code>NAND</code>, and <code>OR</code>, but <strong>CANNOT solve <code>XOR</code></strong> (not linearly separable). <code>XOR</code> requires a <strong>two-layer perceptron</strong> combining <code>NAND</code> + <code>OR</code> &rarr; <code>AND</code>.</li>
+  <li><strong>Two Sources of Nonlinearity in MLP:</strong> (1) <strong>More layers</strong> and (2) <strong>Nonlinear activation functions</strong>. Stacking multiple layers without nonlinear activation collapses into a single linear function.</li>
+  <li><strong>Feedforward Neural Network (FNN):</strong> Unidirectional multi-layer structure with <strong>no feedback</strong>; can be represented by a <strong>Directed Acyclic Graph (DAG)</strong>. Three ANN design factors: <em>neuron functions</em>, <em>connection modes</em>, and <em>network learning</em>.</li>
+</ul>
+<div class="ku" dir="rtl">
+  <strong>بیرخەرەوەی خێرا:</strong> <code>FNN</code> هەرگیز هێڵی گەڕانەوەی نییە و وەک <code>DAG</code>ـە. تەنها <code>Multi-layer</code> بەس نییە بۆ <code>nonlinearity</code>—دەبێت <code>nonlinear activation</code>ـیشی تێدابێت!
+</div>
+
+<h3>2. Common Activation Functions</h3>
+<table>
+  <tr><th>Function</th><th>Formula / Rule</th><th>Output Range</th><th>Key Exam Points</th></tr>
+  <tr><td><strong>Sigmoid</strong></td><td><code>1 / (1 + exp(-x))</code></td><td><code>(0, 1)</code></td><td>Called a <strong>squeezing function</strong>. Max derivative <code>&sigma;'(x) = 1/4 (0.25)</code>.</td></tr>
+  <tr><td><strong>Tanh</strong></td><td><code>(1 - exp(-2x)) / (1 + exp(-2x))</code></td><td><code>(-1, 1)</code></td><td><strong>Zero-centered</strong> (centrosymmetric about the origin); near-linear around 0.</td></tr>
+  <tr><td><strong>ReLU</strong></td><td><code>max(0, x)</code></td><td><code>[0, +&infin;)</code></td><td>Most popular; derivative is <code>1</code> for <code>x &gt; 0</code> &rarr; <strong>mitigates vanishing gradient</strong>.</td></tr>
+  <tr><td><strong>Leaky ReLU</strong></td><td><code>x</code> (x&gt;0), <code>&alpha;x</code> (x&le;0)</td><td><code>(-&infin;, +&infin;)</code></td><td>Assigns a <strong>non-zero slope</strong> to all negative values.</td></tr>
+  <tr><td><strong>Swish</strong></td><td><code>x &middot; &sigma;(&beta;x)</code></td><td>Smooth, unbounded above</td><td><strong>Self-gated</strong>: <code>&beta;=0</code> &rarr; linear <code>x/2</code>; <code>&beta;&rarr;+&infin;</code> &rarr; approximates <strong><code>ReLU</code></strong>.</td></tr>
+  <tr><td><strong>Softmax</strong></td><td><code>exp(z_j) / &Sigma; exp(z_k)</code></td><td><code>(0, 1)</code>, sum = <code>1</code></td><td>Used for <strong>multiclass classification</strong> (probability distribution).</td></tr>
+</table>
+
+<h3>3. Loss Functions, Gradient Descent, Backpropagation &amp; Gradients</h3>
+<ul>
+  <li><strong>Loss Functions:</strong> <strong>Mean Square Error (MSE)</strong> for <strong>regression</strong>; <strong>Cross-Entropy Loss</strong> for <strong>classification</strong>.</li>
+  <li><strong>Gradient Descent Variants:</strong>
+    <strong><code>BGD</code></strong> (entire training set &rarr; most stable, very slow, high memory);
+    <strong><code>SGD</code></strong> (1 random sample / online learning &rarr; fast, noisy, oscillates);
+    <strong><code>MBGD</code></strong> (small fixed batch size, usually <code>32</code>, shuffles after last batch &rarr; <strong>most widely used</strong>).</li>
+  <li><strong>Backpropagation:</strong> Applies the <strong>Chain Rule</strong> to propagate loss backward layer-by-layer; updates weights via <code>W_{t+1} = W_t - &eta;(dC/dW)</code>.</li>
+  <li><strong>Vanishing &amp; Exploding Gradients:</strong> Caused by deep network depth + Chain Rule (<code>Sigmoid</code> max derivative = <code>1/4</code>; multiplying <code>|&sigma;'(z)w| &le; 1/4</code> shrinks gradients to 0, while <code>&gt; 1</code> explodes them).</li>
+</ul>
+<div class="trap">
+  <strong>Exam Trap — Solutions:</strong> Prevent <strong>Exploding Gradient</strong> with <strong><code>Gradient clipping</code></strong> and <strong><code>L1/L2</code> regularization</strong>. Mitigate <strong>Vanishing Gradient</strong> with <strong><code>ReLU</code></strong> and <strong><code>LSTM</code></strong>.
+</div>
+
+<h3>4. Optimizers</h3>
+<ul>
+  <li><strong>Three Purposes:</strong> (1) Accelerate convergence, (2) Prevent/overshoot local extrema, (3) Simplify manual parameter setting (especially learning rate).</li>
+  <li><strong>Same Learning Rate for All Parameters:</strong> <strong><code>SGD</code></strong>, <strong><code>MBGD</code></strong>, and <strong><code>Momentum</code></strong> (adds inertia via <code>0 &le; &alpha; &lt; 1</code>; rolls over narrow local extrema).</li>
+  <li><strong>Adaptive Learning Rate per Parameter:</strong>
+    <ul>
+      <li><strong><code>AdaGrad</code>:</strong> Accumulates squared gradients (<code>r_t = r_{t-1} + g_t^2</code>). <strong>Disadvantage:</strong> Denominator grows continuously &rarr; learning slows down and <strong>ends too early</strong>.</li>
+      <li><strong><code>RMSProp</code>:</strong> Improves <code>AdaGrad</code> with an <strong>attenuation coefficient <code>&beta;</code></strong> (<code>r_t = &beta;r_{t-1} + (1-&beta;)g_t^2</code>). Handles unstable targets; <strong>especially effective for <code>RNN</code>s</strong>.</li>
+      <li><strong><code>Adam</code> (Adaptive Moment Estimation):</strong> Built on <strong>AdaGrad + AdaDelta</strong>; tracks <strong>1st moment</strong> (<code>m_t</code>, mean) and <strong>2nd moment</strong> (<code>v_t</code>, uncentered variance) with bias correction. <strong>Default settings:</strong> <code>&beta;_1 = 0.9</code>, <code>&beta;_2 = 0.999</code>, <code>&epsilon; = 10^-8</code>, <code>&eta; = 0.001</code>.</li>
+    </ul>
+  </li>
+</ul>
+<div class="ku" dir="rtl">
+  <strong>جیاکردنەوەی سێ <code>&beta;</code>ـەکە:</strong> <code>Swish</code> یەک <code>&beta;</code> (لە هێڵییەوە بۆ <code>ReLU</code>) | <code>RMSProp</code> یەک <code>&beta;</code> (فاکتەری کەمبوونەوە) | <code>Adam</code> دوو <code>&beta;</code> (<code>0.9</code> و <code>0.999</code>).
+</div>
+
+<h3>5. Regularization (Preventing Overfitting)</h3>
+<ul>
+  <li><strong><code>L1</code> Regularization (<code>Lasso</code>):</strong> Adds <code>&alpha;||w||_1</code> &rarr; <strong>directly reduces unimportant weights to <code>0</code></strong> (sparse models).</li>
+  <li><strong><code>L2</code> Regularization (<code>Ridge</code> / Weight Decay):</strong> Adds <code>(1/2)&alpha;||w||_2^2</code> &rarr; multiplies weights by reduction factor <code>(1 - &varepsilon;&alpha;)</code> &rarr; shrinks weights <strong>close to <code>0</code></strong> (not directly to 0).</li>
+  <li><strong>Early Stopping:</strong> Monitors the <strong>validation set</strong>; stops training when validation loss starts increasing—<strong>even if training has NOT converged</strong>.</li>
+  <li><strong><code>Dropout</code>:</strong> Randomly disables hidden-layer neurons during training; acts as an ensemble/integration of sub-networks. <strong>Default keep probabilities:</strong> <code>0.8</code> (input) and <code>0.5</code> (hidden layers). <strong>Less effective when training data is insufficient.</strong></li>
+</ul>
+<div class="trap">
+  <strong>Exam Trap — Dropout Next Round:</strong> Discarded neuron parameters are <strong>NOT updated in the current round</strong>, but they are <strong>RESTORED and participate in the next round</strong> of training!
+</div>
+
+<h3>6. Convolutional Neural Network (CNN)</h3>
+<ul>
+  <li><strong>Core Facts:</strong> <strong>Feedforward NN</strong> (inspired by Hubel &amp; Wiesel's 1960s cat visual cortex study). Excels at image recognition; <strong>avoids complex image pre-processing</strong> by using original images directly.</li>
+  <li><strong>Four Main Components:</strong> <strong>Convolution kernel</strong>, <strong>Activation function</strong>, <strong>Pooling</strong>, and <strong>Fully-connected layer</strong>.</li>
+  <li><strong>Two Main Concepts:</strong> (1) <strong>Local receptive field</strong> (local-to-global perception; local pixels have stronger correlation); (2) <strong>Parameter sharing</strong> (kernel weights remain fixed while scanning the entire image). <em>Note: Both <code>CNN</code> and <code>RNN</code> use weight sharing!</em></li>
+  <li><strong>Feature Hierarchy:</strong> First convolutional layer extracts <strong>low-level features</strong> (edges, lines, angles); deeper layers extract <strong>complex high-level features</strong>.</li>
+  <li><strong>Pooling Layer (Max / Average) — 5 Functions:</strong> (1) <strong>Invariance</strong>, (2) <strong>Reducing input size, parameters, and computation</strong>, (3) <strong>Obtaining fixed-length outputs</strong>, (4) <strong>Increasing feature scale</strong>, (5) <strong>Preventing overfitting</strong> (may cause underfitting).</li>
+  <li><strong>Fully-Connected Layer:</strong> Essentially a <strong>classifier</strong>; straightens (flattens) features and typically uses <strong><code>Softmax</code></strong> at the output layer.</li>
+</ul>
+
+<h3>7. RNN, LSTM &amp; Seq2Seq</h3>
+<ul>
+  <li><strong><code>RNN</code>:</strong> Captures dynamic info in sequential data (video, audio, sentences). <code>S_t = &sigma;(UX_t + WS_{t-1})</code>, <code>O_t = softmax(S_t V)</code>. Trained with <strong><code>BPTT</code></strong> (total weight gradient = accumulation across all time steps). Limitation: <strong>long-term memory attenuates</strong> + vanishing/exploding gradients.</li>
+  <li><strong><code>LSTM</code> Gates:</strong>
+    <strong>Forget Gate</strong> (<code>Sigmoid</code>: <code>0</code> = discard, <code>1</code> = retain);
+    <strong>Input Gate</strong> (<code>Sigmoid</code> decides what to update + <code>tanh</code> creates candidate <code>C~_t</code>);
+    <strong>Cell Update</strong> (<code>C_t = f_t * C_{t-1} + i_t * C~_t</code>);
+    <strong>Output Gate</strong> (<code>o_t = Sigmoid</code>, <code>h_t = o_t * tanh(C_t)</code>).</li>
+  <li><strong><code>Seq2Seq</code> (Encoder-Decoder):</strong> Maps variable-length input &rarr; <strong>fixed-shape context vector <code>c</code></strong> &rarr; variable-length output (uses <code>RNN</code> or <code>LSTM</code>). Special tokens: 1st <code>&lt;eos&gt;</code> (end encoding), <code>&lt;bos&gt;</code> (start decoding), 2nd <code>&lt;eos&gt;</code> (end decoding).</li>
+  <li><strong>4 Challenges of <code>Seq2Seq</code>:</strong> (1) Fixed-length vector <code>c</code> loses long-sequence info; (2) <code>RNN</code>-based <code>Seq2Seq</code> <strong>cannot run in parallel</strong>; (3) <code>CNN</code>-based <code>Seq2Seq</code> has many parameters; (4) Slow sequential inference.</li>
+</ul>
+
+<h3>8. Transformer, GPT-1, BERT, MoE &amp; Lab Guide Bonus</h3>
+<ul>
+  <li><strong>Attention 3-Step Process:</strong> (1) Calculate similarity <code>F(Q, K) &rarr; score s</code>; (2) Apply <strong><code>softmax</code></strong> to map scores into <code>[0, 1]</code> weights; (3) Compute <strong>weighted summation</strong> with <code>Values</code>.</li>
+  <li><strong>3 Advantages of Attention:</strong> (1) <strong>Fewer parameters</strong>, (2) <strong>Higher speed (supports parallel processing)</strong>, (3) <strong>Better result</strong> (long-distance memory).</li>
+  <li><strong><code>Transformer</code> (Google, 2017 — <em>"Attention Is All You Need"</em>):</strong> Completely <strong>rejects <code>CNN</code> and <code>RNN</code></strong>; uses <strong>Self-Attention</strong> (internal sequence correlations; solves long-distance dependencies; allows encoder &amp; decoder to be used <strong>separately</strong>).</li>
+  <li><strong><code>GPT-1</code> (Decoder-only):</strong> <code>12</code> layers, <code>768</code> dim, <code>12</code> heads, <code>3072</code> FFN hidden size, <code>117M</code> params. Uses <strong>random learnable positional encoding</strong> (NOT fixed <code>sine + cosine</code>!).</li>
+  <li><strong><code>BERT</code> (2018, Encoder-only):</strong> <strong>Bidirectional</strong> model; trained on plain text + Wikipedia (<code>3.3B</code> words, <code>340M</code> params).</li>
+  <li><strong><code>MoE</code> (Mixture-of-Experts):</strong> Solves single-model <strong>interference effect</strong> (stronger interference = slower learning + poorer generalization). Uses a <strong>gating mechanism</strong> to select specific experts; pre-trains with <strong>far fewer computing resources</strong> than Dense models.</li>
+  <li><strong>Module 3 Lab Guide Notes:</strong> <code>MNIST</code> = <code>60,000</code> train + <code>10,000</code> test, <code>28&times;28</code> grayscale (<code>0</code> white to <code>255</code> black). Weight initialization: <strong><code>He</code> (<code>&radic;(2/n)</code>) for <code>ReLU</code></strong>; <strong><code>Xavier</code> (<code>&radic;(1/n)</code>) for <code>Sigmoid</code></strong>.</li>
+</ul>
+<div class="trap">
+  <strong>Official Quiz Trap:</strong> <em>"Transformer uses the encoder-decoder architecture. Therefore, it has features similar to Seq2Seq."</em> &rarr; <strong>FALSE!</strong>
+</div>
+
+<!-- ==================== MODULE 5 ==================== -->
+<div class="page-break"></div>
+<h2>MODULE 5: AI Business Process Overview (15% Exam Weight)</h2>
+
+<h3>1. Traditional AI Business Process</h3>
+<ul>
+  <li><strong>7-Step Workflow:</strong> <code>Business requirements</code> &rarr; <code>Data collection</code> &rarr; <code>Data preprocessing</code> &rarr; <code>Model selection &amp; design</code> &rarr; <code>Model training</code> &rarr; <code>Model evaluation</code> &rarr; <code>Model deployment</code>.</li>
+  <li><strong>Key Domains &amp; Datasets:</strong>
+    <strong>Recommendation</strong> (4 methods: <em>collaborative filtering, content-based, knowledge-based, hybrid</em>; dataset: <code>MovieLens</code>);
+    <strong><code>CV</code></strong> (<code>LFW</code>, <code>ImageNet</code>, <code>COCO</code>, <code>KITTI</code>, <code>Waymo</code>; 3D lidar: <code>PointNet</code>, <code>RangeNet++</code>);
+    <strong><code>NLP</code></strong> (<code>IMDb</code>, <code>WMT</code>; <code>BOW</code>, <code>TF-IDF</code>, <code>TextCNN</code>, <code>Transformer</code>).</li>
+  <li><strong>Feature Engineering Trap:</strong> Optional for <strong>recommendation systems</strong>; <strong>currently <code>CV</code> and <code>NLP</code> do NOT require manual feature engineering</strong>.</li>
+  <li><strong>Regression Metrics:</strong> <code>MSE</code>; <strong><code>RMSE</code></strong> (same unit as original values); <strong><code>MAE</code></strong> (<strong>more robust to outliers than <code>MSE</code></strong>).</li>
+  <li><strong>3-Step Model Deployment:</strong> (1) <strong>Model conversion</strong> (<code>PTH</code> &rarr; middleware <strong><code>ONNX</code></strong>); (2) <strong>Quantization &amp; compression</strong> (<strong><code>FP32</code> &rarr; <code>FP16</code> / <code>INT8</code></strong>); (3) <strong>Packaging &amp; encapsulation into an <code>API</code></strong>.</li>
+</ul>
+
+<h3>2. LLM Training Pipeline &amp; Distributed Parallelism</h3>
+<ul>
+  <li><strong>4 LLM Training Stages:</strong>
+    (1) <strong>Pretraining</strong> (<code>&gt;1T</code> tokens, next-token prediction &rarr; Base LLM);
+    (2) <strong><code>SFT</code></strong> (<code>10K&ndash;100K</code> prompt-response demos);
+    (3) <strong>Reward Modeling (<code>RM</code>)</strong> (<code>100K&ndash;1M</code> comparison pairs);
+    (4) <strong>Reinforcement Learning</strong> (<code>10K&ndash;100K</code> prompts, maximize reward). Data cleaning: <strong>Filtering + Deduplication</strong>.</li>
+</ul>
+<table>
+  <tr><th>Parallelism Type</th><th>What Is Split?</th><th>Key Exam Details &amp; Traps</th></tr>
+  <tr><td><strong>Data Parallelism</strong></td><td>Training dataset (<code>N</code> parts)</td><td>Every node keeps a <strong>full model copy</strong>; all nodes send gradients to <strong>node 0</strong> to aggregate and broadcast back.</td></tr>
+  <tr><td><strong>Tensor Parallelism</strong></td><td>Weight tensor along 1 dimension</td><td><strong>Row-wise:</strong> input data <code>X</code> <strong>must also be split</strong>.<br><strong>Column-wise:</strong> input data <code>X</code> <strong>does NOT need to be split</strong>!</td></tr>
+  <tr><td><strong>Pipeline Parallelism</strong></td><td>Model parameters <strong>by layer</strong></td><td>Sequential across devices (<code>0 &rarr; 1 &rarr; 2 &rarr; 3</code>); <strong>loss is calculated on the last device</strong>, then backward <code>3 &rarr; 0</code>.</td></tr>
+</table>
+
+<h3>3. Fine-Tuning (SFT &amp; PEFT Methods)</h3>
+<table>
+  <tr><th>Method</th><th>Mechanism</th><th>What Is Trained?</th></tr>
+  <tr><td><strong>Full <code>SFT</code></strong></td><td>Copies all source parameters <strong>except output layer</strong>; adds randomly initialized target output layer.</td><td>Output layer from scratch + fine-tunes other layers.</td></tr>
+  <tr><td><strong>Adapter Tuning</strong></td><td>Inserts small <strong>adapter modules</strong> into each/some layers of the pre-trained model.</td><td><strong>Only adapter parameters</strong> (main model frozen).</td></tr>
+  <tr><td><strong>Prefix Tuning</strong></td><td>Prepends task-specific <strong>virtual tokens</strong> as a prefix before the input.</td><td><strong>Only prefix parameters</strong> (Transformer fixed).</td></tr>
+  <tr><td><strong>Prompt Tuning</strong></td><td><strong>Simpler form of Prefix Tuning</strong>: adds prompt embeddings <strong>only to the input layer</strong>; removes need for an <code>MLP</code>.</td><td><strong>Only prompt embeddings</strong> (pre-trained params fixed).</td></tr>
+  <tr><td><strong><code>LoRA</code></strong></td><td>Adds low-rank bypass matrices <code>A</code> (reduce dim) &amp; <code>B</code> (increase dim); <strong>merges <code>BA</code> with <code>PLM</code></strong> at the end.</td><td><strong>Only <code>A</code> &amp; <code>B</code></strong>. <strong>TRAP:</strong> <code>A</code> = <strong>random Gaussian</strong>; <code>B</code> = <strong>zero matrix (0)</strong>!</td></tr>
+</table>
+<div class="ku" dir="rtl">
+  <strong>تەڵەی زێڕینی <code>LoRA</code>:</strong> هەمیشە لەبەرت بێت <code>A = Gaussian</code> و <code>B = 0</code> (تا سەرەتا لقی لاوەکی <code>0</code> بێت) و لە کۆتاییدا <code>BA</code> لەگەڵ مۆدێلە سەرەکییەکە تێکەڵ دەکرێتەوە!
+</div>
+
+<h3>4. Alignment &amp; RLHF</h3>
+<ul>
+  <li><strong>Alignment Goals:</strong> <strong>Authenticity, Harmlessness, Usefulness</strong> (also known as the <strong><code>3H</code> principles: Helpfulness, Honesty, Harmlessness</strong>).</li>
+  <li><strong>3-Step <code>RLHF</code> Procedure:</strong> (1) <strong>Supervised learning (<code>SFT</code>)</strong> with human-written answers; (2) <strong>Reward Model (<code>RM</code>)</strong> trained on manually ranked/paired responses; (3) <strong>Reinforcement Learning (e.g., <code>PPO</code>)</strong> optimizing LLM against <code>RM</code>.</li>
+  <li><strong>3 Reasons <code>RL</code> Beats Supervised Learning for LLMs:</strong> (1) Evaluates <strong>whole output</strong> (vs individual tokens); (2) More effective at reducing <strong>hallucination</strong>; (3) Handles <strong>reward accumulation in multi-round conversations</strong>.</li>
+</ul>
+
+<h3>5. Large Model Evaluation (Benchmarks &amp; Metrics)</h3>
+<table>
+  <tr><th>Benchmark / Metric</th><th>Focus Area &amp; Exam Distinction</th></tr>
+  <tr><td><strong><code>GLUE</code> / <code>SuperGLUE</code></strong></td><td><strong>Natural Language Understanding (NLU)</strong> (classification, inference, Q&amp;A, sentiment).</td></tr>
+  <tr><td><strong><code>GSM8K</code></strong></td><td><strong>Math</strong> problem-solving skills.</td></tr>
+  <tr><td><strong><code>MMLU</code></strong></td><td>Multiple-choice across <strong><code>57</code> disciplines</strong> (general knowledge &amp; reasoning).</td></tr>
+  <tr><td><strong><code>BLUE-bench</code></strong></td><td><strong>Biomedical</strong> field (medical Q&amp;A).</td></tr>
+  <tr><td><strong><code>Adversarial Robustness</code> / <code>LLM Ethics</code></strong></td><td>Security against malicious inputs / Detects bias, toxicity, dishonesty. (<code>PromptBench</code> = prompt robustness.)</td></tr>
+  <tr><td><strong><code>BLEU</code></strong></td><td>Machine translation (<strong>precision</strong>-focused n-gram match): <strong>unigrams</strong> = word accuracy; <strong>higher n-grams</strong> = sentence fluency.</td></tr>
+  <tr><td><strong><code>NIST</code></strong></td><td>Improves <code>BLEU</code> using <strong>information volume</strong> &rarr; gives <strong>MORE weight to less frequent, important words</strong>.</td></tr>
+  <tr><td><strong><code>ROUGE</code></strong></td><td>Improves <code>BLEU</code> focusing on <strong>RECALL, not precision</strong> (<code>ROUGE-N</code> = n-grams; <strong><code>ROUGE-L</code> = longest common subsequence</strong>).</td></tr>
+</table>
+
+<h3>6. Prompt Engineering &amp; <code>llama.cpp</code> Lab Guide</h3>
+<ul>
+  <li><strong>Two Best Practices:</strong> (1) Write <strong>clear and specific instructions</strong>; (2) <strong>Give the model time to think</strong>.</li>
+  <li><strong>Basic Prompting:</strong> <strong>Zero-Shot</strong> (no demonstrations); <strong>Few-Shot</strong> (provides input-output demonstrations &rarr; enables <strong>In-Context Learning (<code>ICL</code>)</strong> without updating model parameters). <code>GPT</code> models are <strong>autoregressive</strong>.</li>
+  <li><strong>Chain-of-Thought (<code>CoT</code>):</strong> Introduces intermediate reasoning steps. 3 features: <strong>Orderliness, Relevance, Step-by-step inference</strong>.</li>
+  <li><strong><code>Zero-Shot-CoT</code> (<code>"Let's think step by step"</code>):</strong> Advantages over <code>Few-Shot-CoT</code>: <strong>No manual example design, High generalization, Better scalability, Reduced bias</strong>. <em>(TRAP: Does NOT outperform <code>Few-Shot-CoT</code> in most cases!)</em></li>
+  <li><strong><code>llama.cpp</code> Lab Guide:</strong> Pure <strong><code>C++</code></strong>, zero dependencies (no AI framework needed); deploys quantized <strong><code>DeepSeek-R1-Distill-Qwen-1.5B</code> (<code>.gguf</code>)</strong> on x86 CPU (<code>AVX</code>); reasoning shown inside <code>&lt;think&gt;&lt;/think&gt;</code>.
+    <ul>
+      <li><strong>CLI Defaults:</strong> <code>--temp</code> default <strong><code>0.8</code></strong> (DeepSeek recommends <strong><code>0.6</code></strong>); <code>--repeat-penalty</code> default <strong><code>1.0</code></strong> (disabled); <code>--top-k</code> default <strong><code>40</code></strong>; mismatched <code>--chat-template</code> causes garbled/non-stop output.</li>
+      <li><strong>Web Server (<code>llama-server</code>):</strong> <code>-c</code> context length default <strong><code>4096</code></strong> (<code>0</code> = load from model). Health endpoint <code>/health</code>: <strong><code>200</code> = normal</strong>, <strong><code>503</code> = abnormal</strong>. APIs: <code>/completions</code> (original) &amp; <code>/v1/chat/completions</code> (OpenAI-compatible).</li>
+    </ul>
+  </li>
+</ul>
+
+<div class="footer">
+  HCIA-AI V4.0 (H13-311) Official Material Study Sheet • Target Score: 1000/1000
+</div>
+
+</body>
+</html>

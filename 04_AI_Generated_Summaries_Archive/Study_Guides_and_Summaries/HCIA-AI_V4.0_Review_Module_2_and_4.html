@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>HCIA-AI V4.0 Fast Review — Module 2 & Module 4</title>
+<style>
+  @page { size: A4; margin: 12mm; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    color: #1f2937;
+    background: #ffffff;
+    font-size: 10.2pt;
+    line-height: 1.44;
+    margin: 0;
+    padding: 18px 24px;
+    max-width: 900px;
+    margin-inline: auto;
+  }
+  .header {
+    border-bottom: 3px solid #c7000b;
+    padding-bottom: 10px;
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .header h1 { margin: 0; font-size: 18pt; color: #111827; }
+  .header .sub { color: #c7000b; font-weight: 700; font-size: 10pt; }
+  .badge {
+    background: #c7000b;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 9.5pt;
+  }
+  h2 {
+    background: #111827;
+    color: #ffffff;
+    padding: 7px 12px;
+    border-left: 6px solid #c7000b;
+    border-radius: 4px;
+    font-size: 13pt;
+    margin: 18px 0 10px;
+    page-break-after: avoid;
+  }
+  h3 {
+    color: #b91c1c;
+    font-size: 10.8pt;
+    margin: 11px 0 5px;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 3px;
+    page-break-after: avoid;
+  }
+  ul { margin: 4px 0 8px 18px; padding: 0; }
+  li { margin-bottom: 3.5px; }
+  code {
+    background: #f3f4f6;
+    color: #b91c1c;
+    padding: 1px 4px;
+    border-radius: 3px;
+    font-family: Consolas, monospace;
+    font-size: 9.3pt;
+    direction: ltr;
+    unicode-bidi: embed;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 7px 0 11px;
+    font-size: 9.3pt;
+    page-break-inside: avoid;
+  }
+  th {
+    background: #f3f4f6;
+    color: #111827;
+    text-align: left;
+    padding: 5px 8px;
+    border: 1px solid #d1d5db;
+  }
+  td {
+    padding: 5px 8px;
+    border: 1px solid #d1d5db;
+    vertical-align: top;
+  }
+  .trap {
+    background: #fef2f2;
+    border-left: 4px solid #dc2626;
+    padding: 6px 10px;
+    margin: 6px 0;
+    border-radius: 0 4px 4px 0;
+    font-size: 9.6pt;
+    page-break-inside: avoid;
+  }
+  .ku {
+    direction: rtl;
+    text-align: right;
+    background: #eff6ff;
+    border-right: 4px solid #2563eb;
+    padding: 6px 10px;
+    margin: 6px 0;
+    border-radius: 4px 0 0 4px;
+    font-family: Tahoma, "Segoe UI", Arial, sans-serif;
+    font-size: 9.6pt;
+    line-height: 1.6;
+    page-break-inside: avoid;
+  }
+  .page-break { page-break-before: always; }
+  .footer {
+    margin-top: 18px;
+    padding-top: 8px;
+    border-top: 1px solid #d1d5db;
+    font-size: 8.5pt;
+    color: #6b7280;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div>
+    <div class="sub">HUAWEI CERTIFICATION • HCIA-AI V4.0 (H13-311)</div>
+    <h1>Rapid Exam Review Sheet: Module 2 &amp; Module 4</h1>
+  </div>
+  <div class="badge">40% of Total Exam</div>
+</div>
+
+<!-- ==================== MODULE 2 ==================== -->
+<h2>MODULE 2: Machine Learning Overview (20% Exam Weight)</h2>
+
+<h3>1. ML Definition, Scenarios, Types &amp; Core Tasks</h3>
+<ul>
+  <li><strong>Definition (Tom Mitchell):</strong> A program learns from <strong>Experience <code>E</code></strong> with respect to <strong>Task <code>T</code></strong> and <strong>Performance measure <code>P</code></strong> if its performance at <code>T</code> measured by <code>P</code> improves with <code>E</code>. Target function <code>f: X &rarr; Y</code> is <strong>unknown</strong>; ML finds an approximating <strong>hypothesis function <code>g &approx; f</code></strong>.</li>
+  <li><strong>When to Use ML:</strong> Best when <strong>rule complexity is High</strong> AND <strong>problem scale is Large</strong> (complex/unwritten rules like speech recognition, rules changing over time like POS tagging, or shifting data distributions like sales forecasting).</li>
+  <li><strong>Three Common Tasks:</strong>
+    <strong>Classification</strong> (outputs <strong>discrete class values</strong>, <code>f: R^n &rarr; {1,...,k}</code>);
+    <strong>Regression</strong> (outputs <strong>continuous values</strong>, <code>f: R^n &rarr; R</code>);
+    <strong>Clustering</strong> (groups <strong>unlabeled data</strong> by internal similarities).</li>
+  <li><strong>Types of ML:</strong>
+    <strong>Supervised</strong> (labeled training samples);
+    <strong>Unsupervised</strong> (unlabeled data &rarr; intra-cluster similarity);
+    <strong>Semi-supervised</strong> (small amount of labeled data + large amount of unlabeled data);
+    <strong>Reinforcement Learning</strong> (interacts with environment; learns from <strong>both good and bad actions</strong> via <strong>scalar reinforcement/reward signals</strong> to maximize cumulative reward).
+    <em>New types:</em> <strong>self-supervised, contrastive, generative learning</strong>.</li>
+</ul>
+
+<h3>2. Data Preprocessing, Dirty Data &amp; Feature Selection</h3>
+<ul>
+  <li><strong>6-Step ML Process:</strong> <code>Data preparation</code> &rarr; <code>Data cleansing</code> &rarr; <code>Feature extraction &amp; selection</code> &rarr; <code>Model training</code> &rarr; <code>Model evaluation</code> &rarr; <code>Model deployment &amp; integration</code> (with feedback &amp; iteration).</li>
+  <li><strong>Workload Distribution:</strong> Data scientists spend <strong><code>60%</code></strong> of their time <strong>cleansing and organizing data</strong> (largest share), <code>19%</code> collecting datasets.</li>
+  <li><strong>Three Dirty Data Problems:</strong> <strong>Incompleteness</strong> (missing values), <strong>Noise</strong> (incorrect records / abnormal points), and <strong>Inconsistency</strong> (conflicting records, duplicates, formatting/logical errors).</li>
+  <li><strong>Three Data Preprocessing Pillars (Exam Trap!):</strong>
+    <ul>
+      <li><strong>Data cleansing:</strong> Fill in missing values; detect and eliminate noise and abnormal points.</li>
+      <li><strong>Data dimension reduction:</strong> Simplify data attributes to <strong>avoid the curse of dimensionality</strong> <em>(Trap: does NOT inherently guarantee improved model accuracy!)</em>.</li>
+      <li><strong>Data standardization:</strong> Standardize data (e.g., mean 0, variance 1) to <strong>reduce noise and improve model accuracy</strong> (prevents large-scale features from dominating gradient descent).</li>
+    </ul>
+  </li>
+</ul>
+<table>
+  <tr><th>Feature Selection Method</th><th>Core Mechanism</th><th>Common Algorithms</th><th>Limitation / Exam Trap</th></tr>
+  <tr><td><strong>Filter</strong></td><td><strong>Independent of models</strong>; scores correlation between each feature and target.</td><td><strong>Pearson correlation</strong>, <strong>Chi-square</strong>, <strong>Mutual information</strong>.</td><td>Tends to select <strong>redundant variables</strong> (ignores inter-feature relationships).</td></tr>
+  <tr><td><strong>Wrapper</strong></td><td>Uses a <strong>prediction model</strong> to score feature subsets by model accuracy.</td><td><strong>Recursive Feature Elimination (<code>RFE</code>)</strong>.</td><td><strong>Computationally intensive</strong> (trains a new model per subset); specific to one model type.</td></tr>
+  <tr><td><strong>Embedded</strong></td><td>Feature selection is an integral <strong>part of the modeling process</strong>.</td><td><strong>Regularization</strong> (<strong><code>LASSO</code> regression</strong>).</td><td>Uses penalty constraints to eliminate insignificant features during training.</td></tr>
+</table>
+
+<h3>3. Model Effectiveness, Bias-Variance, Metrics, Hyperparameters &amp; CV</h3>
+<ul>
+  <li><strong>What Is a Good Model?</strong> <strong>Generalization</strong> (<strong>most important!</strong> also called <strong>robustness</strong>), <strong>Explainability</strong>, and <strong>Prediction speed</strong>.</li>
+  <li><strong>Underfitting vs. Overfitting:</strong> <strong>Underfitting</strong> = large training error; <strong>Overfitting</strong> = small training error but large generalization/test error. As model complexity increases, training error decreases while <strong>test error decreases then increases (convex curve)</strong>.</li>
+  <li><strong>Bias-Variance Formula:</strong> <code>Prediction Error = Bias^2 + Variance + Ineliminable Error</code>.
+    <strong>Bias</strong> = difference between average prediction and actual value (High bias &rarr; underfitting).
+    <strong>Variance</strong> = sensitivity to small training fluctuations (High variance &rarr; overfitting).
+    <strong>Good model</strong> = Low bias &amp; Low variance.</li>
+  <li><strong>Regression Metrics:</strong> <code>MAE</code>, <code>MSE</code>, and <strong><code>R^2 = 1 - (RSS / TSS)</code></strong> (range <code>[0, 1]</code>, <strong>larger value = better fit</strong>).</li>
+  <li><strong>Classification Confusion Matrix &amp; Metrics:</strong>
+    <ul>
+      <li><strong>Accuracy:</strong> <code>(TP + TN) / (P + N)</code> | <strong>Error rate:</strong> <code>(FP + FN) / (P + N)</code></li>
+      <li><strong>Recall (Sensitivity / TPR):</strong> <code>TP / P = TP / (TP + FN)</code> <em>(Prioritize for <strong>fraud / disease detection</strong> on imbalanced data!)</em></li>
+      <li><strong>Specificity (TNR):</strong> <code>TN / N = TN / (TN + FP)</code></li>
+      <li><strong>Precision:</strong> <code>TP / (TP + FP)</code> <em>(Prioritize for <strong>spam email filtering</strong>!)</em></li>
+      <li><strong><code>F_1</code> Score:</strong> <code>(2 &times; Precision &times; Recall) / (Precision + Recall)</code> | <strong><code>F_&beta;</code> Score:</strong> <code>((1 + &beta;^2) &times; P &times; R) / (&beta;^2 &times; P + R)</code></li>
+    </ul>
+  </li>
+  <li><strong>Parameters vs. Hyperparameters (Exam Favorite!):</strong>
+    <ul>
+      <li><strong>Parameters (learned from data):</strong> Neural network weights/biases, <strong>support vectors in <code>SVM</code></strong>, <strong>coefficients in linear/logistic regression</strong>.</li>
+      <li><strong>Hyperparameters (set manually before training):</strong> <code>&lambda;</code> of Lasso/Ridge, learning rate, iterations, batch size, activation function, neuron count, <strong><code>C</code> and <code>&sigma;</code> in <code>SVM</code></strong>, <strong><code>k</code> in <code>k-NN</code></strong>, <strong>number of trees in Random Forest</strong>, and <strong><code>k</code> in <code>k-fold CV</code></strong>.</li>
+    </ul>
+  </li>
+  <li><strong>Hyperparameter Search &amp; <code>k</code>-Fold CV:</strong>
+    <strong>Grid Search</strong> (exhaustive search over grid; feasible for general ML with <strong>few hyperparameters</strong>, NOT neural networks);
+    <strong>Random Search</strong> (better when search space is <strong>large</strong>); Heuristic search; Bayesian search.
+    <strong><code>k</code>-Fold CV:</strong> Splits data into <code>k</code> equal subsets, trains <strong><code>k</code> models</strong>, averages validation accuracy (<code>k &ge; 2</code>, usually starts from <code>3</code>; <code>2</code> only for small datasets).</li>
+</ul>
+
+<h3>4. Common ML Algorithms &amp; Scikit-Learn Lab Guide</h3>
+<table>
+  <tr><th>Algorithm</th><th>Category</th><th>Core Formulas, Rules &amp; Exam Traps</th></tr>
+  <tr><td><strong>Linear &amp; Polynomial Regression</strong></td><td>Supervised (Regression)</td><td><code>h_w(x) = w^T x + b</code>; error <code>&varepsilon; ~ Normal</code>; loss via <strong><code>MLE</code></strong>. Straight line in 1-D, <strong>hyperplane</strong> in multi-D.<br><strong>TRAP:</strong> <strong>Polynomial regression is still linear regression</strong> because the relationship between weights <code>w</code> is linear! (<strong>Ridge</strong> = <code>L2</code>; <strong>Lasso</strong> = <code>L1</code>.)</td></tr>
+  <tr><td><strong>Logistic &amp; Softmax Regression</strong></td><td>Supervised (<strong>Classification</strong>)</td><td><strong>Logistic:</strong> Binary classification using <strong><code>Sigmoid</code></strong> + threshold (<code>MLE</code> log-loss).<br><strong>Softmax:</strong> Generalizes logistic regression to <strong><code>k</code>-class classification</strong> (probabilities in <code>(0,1)</code>, sum = <code>1</code>).</td></tr>
+  <tr><td><strong>Decision Tree</strong></td><td>Supervised (<strong>Both</strong>)</td><td>Root, internal nodes (attribute test), branches, leaf nodes (class label).<br><strong>Purity:</strong> Entropy <code>H(X) = -&Sigma; p_k log_2(p_k)</code>; <code>Gini = 1 - &Sigma; p_k^2</code>.<br><strong>Algorithms:</strong> <strong><code>ID3</code></strong> (Info Gain), <strong><code>C4.5</code></strong> (Gain Ratio), <strong><code>CART</code></strong> (Gini).<br><strong>3 Steps:</strong> Feature selection &rarr; Tree generation &rarr; <strong>Pruning</strong> (pre- &amp; post-pruning prevent overfitting).</td></tr>
+  <tr><td><strong>Support Vector Machine (<code>SVM</code>)</strong></td><td>Supervised (<strong>Both</strong>)</td><td>Based on <strong>structural risk minimization</strong> &amp; <strong>convex quadratic programming</strong>; maximizes margin to nearest points (<strong><code>support vectors</code></strong>).<br><strong>Non-linear <code>SVM</code>:</strong> Kernel trick maps low-D to high-D. Kernels: Linear, Polynomial, Sigmoid, <strong><code>Gaussian</code> (most frequently used!)</strong>.</td></tr>
+  <tr><td><strong><code>k</code>-Nearest Neighbors (<code>k-NN</code>)</strong></td><td>Supervised (<strong>Both</strong>)</td><td><strong>Non-parametric</strong>, high compute, good for irregular boundaries. Classification = <strong>majority voting</strong>; Regression = <strong>mean value</strong>.<br><strong>TRAP:</strong> <strong>Larger <code>k</code></strong> &rarr; smoother boundary, lower variance, higher bias (<strong>underfitting</strong>). <strong>Smaller <code>k</code></strong> &rarr; complex boundary (<strong>overfitting</strong>).</td></tr>
+  <tr><td><strong>Naive Bayes</strong></td><td>Supervised (Classification)</td><td>Probabilistic classifier based on <strong>Bayes' theorem</strong> with strong <strong>class conditional independence</strong> assumption between features. Fast on large databases.</td></tr>
+  <tr><td><strong>Ensemble: <code>Bagging</code> vs <code>Boosting</code></strong></td><td>Supervised (<strong>Both</strong>)</td><td><strong><code>Bagging</code>:</strong> Builds learners <strong>independently</strong> via <strong>Bootstrap sampling</strong> (with replacement) &rarr; <strong>reduces variance</strong>. Example: <strong><code>Random Forest = Bagging + CART</code></strong>.<br><strong><code>Boosting</code>:</strong> Builds learners <strong>in sequence</strong> &rarr; <strong>reduces bias</strong> (may overfit). Examples: <code>AdaBoost</code>, <code>XGBoost</code>, <strong><code>GBDT</code></strong> (each tree fits the <strong>residual</strong>; final output = sum of trees).</td></tr>
+  <tr><td><strong><code>k</code>-Means &amp; Hierarchical</strong></td><td><strong>Unsupervised</strong> (Clustering)</td><td><strong><code>k</code>-Means:</strong> Minimizes within-cluster variance (WCSS decreases monotonically as <code>k</code> increases; optimal <code>k</code> via <strong>Elbow Method</strong>).<br><strong>Hierarchical:</strong> Tree structure via <strong>"bottom-up" (agglomerative)</strong> or <strong>"top-down" (divisive/split)</strong> policy. <em>(Other unsupervised: <code>PCA</code>, <code>Association rule</code>, <code>GMM</code>, <code>Density-based</code>.)</em></td></tr>
+</table>
+<div class="ku" dir="rtl">
+  <strong>کۆدە گرنگەکانی <code>ML Lab Guide</code> (<code>scikit-learn</code>):</strong>
+  لە <code>LinearRegression</code>: <code>lr.coef_</code> (لێژی) و <code>lr.intercept_</code> | لە <code>StandardScaler</code>: تێکڕا <code>0</code> و لادان <code>1</code> | لە <code>DecisionTree</code>: <code>pd.Categorical(list).codes</code> | لە <code>KMeans</code>: <code>cluster.labels_</code> (نیشانەی هەر خاڵێک) و <strong><code>cluster.cluster_centers_</code> (پۆتانی چەقەکان / <code>centroids</code>)</strong>!
+</div>
+
+<!-- ==================== MODULE 4 ==================== -->
+<div class="page-break"></div>
+<h2>MODULE 4: AI Development Framework (20% Exam Weight)</h2>
+
+<h3>1. AI Frameworks: PyTorch, TensorFlow &amp; JAX</h3>
+<ul>
+  <li><strong>5 Core Framework Functions:</strong> (1) <code>Data pre-processing</code>, (2) <code>Development APIs</code>, (3) <code>Debugging and tuning</code>, (4) <code>Compiling and execution</code>, (5) <code>Inference deployment</code>. <em>(Trap: Frameworks do NOT provide built-in raw data collection or automatic dirty-data cleaning!)</em></li>
+  <li><strong><code>PyTorch</code> (Meta):</strong> Evolved from <strong><code>Torch</code></strong> (which used the niche language <strong><code>Lua</code></strong>). Tensor library optimized for <strong>GPUs, NPUs, and CPUs</strong>.
+    <strong>4 Characteristics:</strong> <em>Python first</em> (granular Python access), <em>Dynamic neural network</em> (dynamic graph by default), <em>Easy debugging</em>, <em>Rich ecosystem</em>.</li>
+  <li><strong><code>TensorFlow</code> (Google, main version <code>2.X</code>):</strong> High-level <strong><code>Keras</code> APIs</strong>; <strong><code>Distribution Strategy API</code></strong> enables distributed training across hardware <strong>without changing the model definition</strong>.
+    <ul>
+      <li><strong><code>TensorFlow.js</code>:</strong> JavaScript library for deploying/training on <strong>browsers or <code>Node.js</code></strong>.</li>
+      <li><strong><code>TensorFlow Lite</code>:</strong> Lightweight framework for <strong>on-device inference on mobile and IoT devices</strong>.</li>
+      <li><strong><code>TensorFlow Extended (TFX)</code>:</strong> End-to-end platform for deploying <strong>production ML pipelines</strong>.</li>
+    </ul>
+  </li>
+  <li><strong><code>JAX</code> (Google):</strong> Combines <strong><code>NumPy</code>-like APIs</strong> + <strong><code>Autograd</code></strong> + TensorFlow's <strong><code>XLA</code> compiler</strong> across CPUs, GPUs, and TPUs. Provides functional programming APIs and higher efficiency than TF 2.x, but has a <strong>weak community ecosystem</strong> compared with <code>PyTorch</code>.</li>
+  <li><strong>Official Quiz Trap:</strong> Hardware devices for <code>PyTorch</code> training = <strong><code>CPU</code> and <code>GPU</code></strong> (<code>CUDA</code> is a software platform, NOT hardware!).</li>
+</ul>
+
+<h3>2. Tensors, Data Formats, TFRecord, Model Files &amp; Computational Graphs</h3>
+<ul>
+  <li><strong>Tensor Ranks &amp; Shape:</strong> <code>0-D</code> = <strong>scalar</strong> (extract Python number via <strong><code>.item()</code></strong>), <code>1-D</code> = <strong>vector</strong>, <code>2-D</code> = <strong>matrix</strong>. Count nested bracket levels from outside in: <code>[outer_blocks, rows, cols]</code>.</li>
+  <li><strong>5 Tensor Attributes:</strong> <code>Shape</code>, <code>Rank/dimension (dim)</code>, <code>Data type (dtype: float32/float16/int8/bf16, bool, complex)</code>, <code>Storage position (device)</code>, and <code>Name</code>.</li>
+  <li><strong>Loaded Tensor Formats (Exam Trap!):</strong>
+    Sequence data = <strong>3-D</strong> <code>[batch_size, sequence_length, feature_length]</code>.
+    Image data = <strong>4-D</strong>: <strong><code>PyTorch</code> default = <code>[N, C, H, W]</code></strong> | <strong><code>TensorFlow</code> default = <code>[N, H, W, C]</code></strong>.</li>
+  <li><strong><code>TFRecord</code>:</strong> Serializes large datasets into linearly-readable files (Data + Index file) to stream over networks and <strong>reduce disk I/O and network I/O overhead</strong>.</li>
+</ul>
+<table>
+  <tr><th>Model File Format</th><th>Description</th><th>Primary Application Scenario</th></tr>
+  <tr><td><strong><code>Checkpoint (.ckpt)</code></strong></td><td>Uses <strong>Protocol Buffers</strong>; stores all parameter values by default (optionally structure &amp; optimizer/training state).</td><td><strong>Resume interrupted training</strong> or fine-tune after training.</td></tr>
+  <tr><td><strong><code>ONNX (.onnx)</code></strong></td><td>Open Neural Network Exchange general representation.</td><td><strong>Model migration across frameworks</strong> or inference engines (<strong><code>TensorRT</code></strong>).</td></tr>
+  <tr><td><strong><code>bin (.bin)</code></strong></td><td>Common general binary format for models and data.</td><td>Converting a <code>PyTorch</code> model into a general binary format.</td></tr>
+  <tr><td><strong><code>.pt</code> / <code>.pth</code></strong></td><td><strong>Default <code>PyTorch</code> model format</strong> (structure &amp; parameters).</td><td>Saving/loading complete <code>PyTorch</code> models for training or deployment.</td></tr>
+</table>
+
+<table>
+  <tr><th>Aspect</th><th>Static Computational Graph</th><th>Dynamic Computational Graph</th></tr>
+  <tr><td><strong>Execution</strong></td><td>Defined &amp; compiled <strong>before running</strong>.</td><td>Constructed <strong>on-the-fly during running</strong> (define-by-run).</td></tr>
+  <tr><td><strong>Pros &amp; Cons</strong></td><td><strong>Pros:</strong> Thorough graph optimization, <strong>higher runtime performance</strong>, deployment-friendly, portable.<br><strong>Cons:</strong> Complex control-flow coding, <strong>hard to debug</strong>.</td><td><strong>Pros:</strong> Instant execution, flexible control flows, <strong>easy Pythonic debugging</strong>, research-friendly.<br><strong>Cons:</strong> Extra runtime overhead, harder to optimize thoroughly.</td></tr>
+  <tr><td><strong>Framework APIs</strong></td><td><strong><code>TF 1.x</code></strong> (default) | <strong><code>TF 2.x</code></strong>: <strong><code>tf.function</code></strong> | <strong><code>PyTorch</code></strong>: <strong><code>torch.jit.trace</code> / <code>torch.jit.script</code></strong>.</td><td><strong><code>PyTorch</code></strong> (default) | <strong><code>TF 2.x</code></strong> (default, or <code>tf.enable_eager_execution()</code>).</td></tr>
+</table>
+
+<h3>3. PyTorch Modules, Data Loading, Layers, Losses &amp; Training Loop</h3>
+<ul>
+  <li><strong>10 <code>torch</code> Modules:</strong> <code>torch</code> (core tensors), <code>torch.nn</code> (layers/losses/activations), <code>torch.utils.data</code> (<code>Dataset</code>/<code>DataLoader</code>), <strong><code>torch.autograd</code></strong> (auto-differentiation), <code>torch.optim</code> (optimizers), <code>torch.device</code>, <code>torch.distributions</code>, <strong><code>torch.jit</code></strong> (dynamic &rarr; static compiler), <code>torch.random</code>, <strong><code>torch.onnx</code></strong>.</li>
+  <li><strong>4 <code>torchvision</code> Modules:</strong> <code>datasets</code> (<code>MNIST</code>, <code>CIFAR10</code> [<code>60,000</code> <code>32&times;32</code>], <code>ImageNet</code>, <strong><code>ImageFolder</code></strong>), <code>transforms</code> (<code>Compose</code>, <code>ToTensor</code>, <code>Normalize</code>, <code>RandomHorizontalFlip</code>), <code>models</code> (<code>ResNet</code>, <code>VGG</code>, <code>AlexNet</code>), <code>utils</code> (<code>make_grid</code>).</li>
+  <li><strong>Custom <code>Dataset</code> &amp; <code>DataLoader</code>:</strong> Subclass <strong><code>torch.utils.data.Dataset</code></strong> and override <strong><code>__init__</code>, <code>__len__</code>, and <code>__getitem__</code></strong>. Pass to <strong><code>DataLoader(dataset, batch_size=..., shuffle=True, num_workers=...)</code></strong>.</li>
+  <li><strong>Tensor Methods:</strong> <code>reshape()</code>, <code>view()</code>, <strong><code>unsqueeze(dim)</code></strong> (add dimension), <strong><code>squeeze(dim)</code></strong> (remove dim of size 1), <code>flatten()</code>, <code>to(device)</code>.</li>
+  <li><strong>Building Models (<code>nn.Module</code>):</strong> Subclass <code>torch.nn.Module</code>, override <strong><code>__init__</code></strong> and <strong><code>forward</code></strong> (<code>backward</code> is generated automatically by <code>autograd</code>).
+    <ul>
+      <li><strong><code>nn.Linear(in_features, out_features)</code>:</strong> Fully connected layer.</li>
+      <li><strong><code>nn.Conv2d(in_c, out_c, kernel_size, stride=1, padding=0)</code></strong> &amp; <strong><code>nn.MaxPool2d(kernel_size, stride=None, padding=0)</code></strong> (Trap: in <code>MaxPool2d</code>, <strong><code>stride</code> defaults to <code>kernel_size</code></strong>!).
+        Output height/width formula: <strong><code>H_out = floor((H_in + 2*padding - kernel_size) / stride) + 1</code></strong>.</li>
+      <li><strong><code>nn.RNN</code>:</strong> <code>nonlinearity</code> defaults to <strong><code>'tanh'</code></strong> (or <code>'relu'</code>); even when <code>batch_first=True</code>, hidden state <code>h0</code> shape is <strong><code>[num_layers, batch_size, hidden_size]</code></strong>.</li>
+    </ul>
+  </li>
+  <li><strong>5 <code>PyTorch</code> Loss Functions:</strong>
+    <code>nn.L1Loss</code> (MAE), <code>nn.MSELoss</code> (MSE),
+    <strong><code>nn.CrossEntropyLoss</code></strong> (<strong>combines <code>LogSoftMax</code> + <code>NLLLoss</code></strong> for multiclass classification),
+    <code>nn.BCELoss</code> (binary classification),
+    <strong><code>nn.CTCLoss</code></strong> (<strong>automatically aligns unaligned data for serialized/sequence training</strong>).</li>
+  <li><strong>Training Loop &amp; Saving/Inference:</strong>
+    <ul>
+      <li><strong>5-Step Loop:</strong> <strong><code>optimizer.zero_grad()</code></strong> &rarr; <code>outputs = net(inputs)</code> &rarr; <code>loss = criterion(outputs, labels)</code> &rarr; <strong><code>loss.backward()</code></strong> &rarr; <strong><code>optimizer.step()</code></strong>.</li>
+      <li><strong>Saving Parameters Only:</strong> <code>torch.save(net.state_dict(), 'm.pth')</code> &rarr; must <strong>instantiate model object first</strong> (<code>net = Model()</code>), then <code>net.load_state_dict(torch.load('m.pth'))</code>.</li>
+      <li><strong>Inference Mode:</strong> Call <strong><code>model.eval()</code></strong> and wrap forward pass in <strong><code>with torch.no_grad():</code></strong>.</li>
+    </ul>
+  </li>
+</ul>
+
+<h3>4. ResNet-50, ModelArts &amp; Model Compression</h3>
+<ul>
+  <li><strong><code>ModelArts</code>:</strong> Huawei Cloud's <strong>one-stop AI development platform</strong> supporting data preprocessing, semi-automated labeling, distributed training, automated model building, and device-edge-cloud deployment.</li>
+  <li><strong><code>ResNet-50</code> (Kaiming He, Microsoft Labs, 2015 — ILSVRC 2015 Winner):</strong> Uses <strong>residual shortcut connections (<code>F(x) + x</code>)</strong> to mitigate <strong>network degradation</strong> in deep networks.
+    <ul>
+      <li><strong><code>BasicBlock</code> (<code>expansion = 1</code>):</strong> Used in <code>ResNet-18</code> and <code>ResNet-34</code>.</li>
+      <li><strong><code>BottleNeck</code> (<code>expansion = 4</code>, <code>1&times;1</code> reduce &rarr; <code>3&times;3</code> &rarr; <code>1&times;1</code> expand):</strong> Used in <strong><code>ResNet-50</code></strong>, <code>ResNet-101</code>, and <code>ResNet-152</code>.</li>
+    </ul>
+  </li>
+  <li><strong>Model Deployment &amp; Compression:</strong>
+    <ul>
+      <li><strong>Inference vs. Training:</strong> Inference does <strong>not</strong> update model weights &rarr; requires lower hardware resources. (Larger batch size &amp; sequence length expand the <strong><code>KV cache</code></strong>, increasing memory access pressure.)</li>
+      <li><strong>Model Pruning:</strong> Removes less important weights/synapses/neurons (<strong>sets weight matrix elements to <code>0</code></strong> to sparsify the network); requires balancing model size and performance.</li>
+      <li><strong>Knowledge Distillation:</strong> Compression technology <strong>based on transfer learning</strong>; migrates knowledge from a large complex <strong>teacher</strong> network to a small <strong>student</strong> network.</li>
+      <li><strong><code>llama.cpp</code>:</strong> Pure <code>C++</code> LLM inference tool requiring no AI framework dependencies.</li>
+    </ul>
+  </li>
+</ul>
+<div class="ku" dir="rtl">
+  <strong>پوختەی زێڕینی مۆدیوڵی ٤:</strong> لە <code>Conv2d</code> بنەڕەتیی <code>stride=1</code>ـە، بەڵام لە <code>MaxPool2d</code> بنەڕەتیی <code>stride=kernel_size</code>ـە! لە کاتی ڕاهێنانیشدا هەمیشە پێش <code>loss.backward()</code> دەبێت <strong><code>optimizer.zero_grad()</code></strong> بنووسرێت ئەگینا گرادینتەکان کەڵەکە دەبن!
+</div>
+
+<div class="footer">
+  HCIA-AI V4.0 (H13-311) Official Material Study Sheet • Module 2 &amp; Module 4 (40% of Exam)
+</div>
+
+</body>
+</html>

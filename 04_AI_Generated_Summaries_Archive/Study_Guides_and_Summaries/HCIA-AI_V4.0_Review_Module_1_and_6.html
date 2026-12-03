@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>HCIA-AI V4.0 Fast Review — Module 1 & Module 6</title>
+<style>
+  @page { size: A4; margin: 12mm; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    color: #1f2937;
+    background: #ffffff;
+    font-size: 10.2pt;
+    line-height: 1.44;
+    margin: 0;
+    padding: 18px 24px;
+    max-width: 900px;
+    margin-inline: auto;
+  }
+  .header {
+    border-bottom: 3px solid #c7000b;
+    padding-bottom: 10px;
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .header h1 { margin: 0; font-size: 18pt; color: #111827; }
+  .header .sub { color: #c7000b; font-weight: 700; font-size: 10pt; }
+  .badge {
+    background: #c7000b;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 9.5pt;
+  }
+  h2 {
+    background: #111827;
+    color: #ffffff;
+    padding: 7px 12px;
+    border-left: 6px solid #c7000b;
+    border-radius: 4px;
+    font-size: 13pt;
+    margin: 18px 0 10px;
+    page-break-after: avoid;
+  }
+  h3 {
+    color: #b91c1c;
+    font-size: 10.8pt;
+    margin: 11px 0 5px;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 3px;
+    page-break-after: avoid;
+  }
+  ul { margin: 4px 0 8px 18px; padding: 0; }
+  li { margin-bottom: 3.5px; }
+  code {
+    background: #f3f4f6;
+    color: #b91c1c;
+    padding: 1px 4px;
+    border-radius: 3px;
+    font-family: Consolas, monospace;
+    font-size: 9.3pt;
+    direction: ltr;
+    unicode-bidi: embed;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 7px 0 11px;
+    font-size: 9.3pt;
+    page-break-inside: avoid;
+  }
+  th {
+    background: #f3f4f6;
+    color: #111827;
+    text-align: left;
+    padding: 5px 8px;
+    border: 1px solid #d1d5db;
+  }
+  td {
+    padding: 5px 8px;
+    border: 1px solid #d1d5db;
+    vertical-align: top;
+  }
+  .trap {
+    background: #fef2f2;
+    border-left: 4px solid #dc2626;
+    padding: 6px 10px;
+    margin: 6px 0;
+    border-radius: 0 4px 4px 0;
+    font-size: 9.6pt;
+    page-break-inside: avoid;
+  }
+  .ku {
+    direction: rtl;
+    text-align: right;
+    background: #eff6ff;
+    border-right: 4px solid #2563eb;
+    padding: 6px 10px;
+    margin: 6px 0;
+    border-radius: 4px 0 0 4px;
+    font-family: Tahoma, "Segoe UI", Arial, sans-serif;
+    font-size: 9.6pt;
+    line-height: 1.6;
+    page-break-inside: avoid;
+  }
+  .page-break { page-break-before: always; }
+  .footer {
+    margin-top: 18px;
+    padding-top: 8px;
+    border-top: 1px solid #d1d5db;
+    font-size: 8.5pt;
+    color: #6b7280;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div>
+    <div class="sub">HUAWEI CERTIFICATION • HCIA-AI V4.0 (H13-311)</div>
+    <h1>Rapid Exam Review Sheet: Module 1 &amp; Module 6</h1>
+  </div>
+  <div class="badge">15% of Total Exam</div>
+</div>
+
+<!-- ==================== MODULE 1 ==================== -->
+<h2>MODULE 1: AI Overview (10% Exam Weight)</h2>
+
+<h3>1. AI Definitions, Schools of Thought, Three Elements &amp; Types</h3>
+<ul>
+  <li><strong>Pioneers:</strong> <strong>Alan Turing (1950)</strong> asked <em>"Can machines think?"</em> in <em>"Computing Machinery and Intelligence"</em>. <strong>John McCarthy (1956, Dartmouth Conference)</strong> first coined <strong>"Artificial intelligence"</strong>. <strong>Howard Gardner</strong> proposed the <strong>Multi-Intelligence Theory</strong> (8 capabilities: Linguistic, Logical-Mathematical, Spatial, Bodily-Kinesthetic, Musical, Interpersonal, Intrapersonal, Naturalist).</li>
+  <li><strong>Relationship Hierarchy:</strong> <strong><code>AI</code></strong> (1950~, area of research) &supset; <strong><code>Machine Learning</code></strong> (1980~, way to implement AI) &supset; <strong><code>Deep Learning</code></strong> (2010~, current mainstream based on artificial neural networks).</li>
+  <li><strong>Three Elements of AI Development:</strong>
+    <strong>Algorithms</strong> = <em>"The brain and command center"</em>;
+    <strong>Data</strong> = <em>"The powerhouse and fuel"</em>;
+    <strong>Computing power</strong> = <em>"The engine and driving force"</em>.</li>
+  <li><strong>Types of AI:</strong> <strong>Strong AI</strong> (self-aware, independent reasoning, own values/worldview/instincts, competes with humans in all aspects) vs. <strong>Weak AI</strong> (<strong>current phase!</strong> looks intelligent in specific tasks, lacks self-awareness).</li>
+</ul>
+<table>
+  <tr><th>AI School of Thought</th><th>Alternative Names</th><th>Core Premise &amp; Primitives</th><th>Representative Achievements</th></tr>
+  <tr><td><strong>Symbolism</strong></td><td>Logicism, Psychologism, Computerism</td><td>Built on <strong>mathematical logic</strong>; cognitive primitives are <strong>symbols</strong> (physical symbol systems).</td><td>Heuristic algorithms, <strong>Expert systems</strong>, knowledge engineering (1980s).</td></tr>
+  <tr><td><strong>Connectionism</strong></td><td>Bionicsism, Physiologism</td><td>Originates from <strong>bionics</strong> (human brain model); primitives are <strong>neurons</strong> and synapses.</td><td><strong>1986 Rumelhart et al.</strong> proposed <strong>Backpropagation (<code>BP</code>)</strong> in multi-layer networks.</td></tr>
+  <tr><td><strong>Behaviorism</strong></td><td>Evolutionism, Cyberneticsism</td><td>Originates from <strong>cybernetics</strong>; intelligence depends on <strong>perception and action</strong> (environmental interaction; no representation/inference).</td><td><strong>Brooks' hexapod walking robot</strong> (perception-action control system).</td></tr>
+</table>
+
+<h3>2. NLP, Computer Vision (CV) &amp; Foundation Models</h3>
+<ul>
+  <li><strong><code>NLP</code> Development Stages:</strong> (1) Rules &amp; linguistic theories &rarr; (2) Machine learning &amp; deep learning &rarr; (3) Large language models (<code>LLMs</code>).</li>
+  <li><strong><code>NLP</code> Tasks:</strong> Text classification, Text summarization, Information extraction, Machine translation, Smart writing, Sentiment analysis, <strong>Sequence labeling</strong> (<code>POS tagging</code> &amp; <code>Named Entity Recognition - NER</code>), Text generation, and <strong>Knowledge Graph</strong> (extracts entities, relationships, and attributes from text).</li>
+  <li><strong><code>Computer Vision (CV)</code> Tasks:</strong> Image classification, <strong>Object detection</strong> (largest challenge in CV) vs. <strong>Target/Object recognition</strong> (locates specific instance like a face), <strong>Image segmentation</strong> (<strong>Semantic</strong> = pixel category vs. <strong>Instance</strong> = pixel instance; output has <strong>same resolution as input</strong>), <strong>Object tracking</strong>, <strong><code>OCR</code></strong>, <strong>Intelligent driving</strong>, <strong>Video analysis</strong>, and <strong>Image generation</strong> (<strong>Super resolution, Style migration, Image/Video inpainting</strong>; input = realistic image + random noise).</li>
+</ul>
+<div class="trap">
+  <strong>Official Quiz Trap (Slide 88):</strong> <em>"Which are applications of Computer Vision?"</em> &rarr; <strong>Semantic segmentation, Intelligent driving, Video analysis (<code>BCD</code>)</strong>. <strong>Knowledge graph (<code>A</code>) belongs to <code>NLP</code>, NOT <code>CV</code>!</strong>
+</div>
+<ul>
+  <li><strong>Foundation Models — What Makes Them "Large":</strong> <strong>Large-scale data</strong> (trillions of tokens), <strong>Large-scale model</strong> (hundreds of millions/billions of parameters), <strong>Large-scale compute</strong> (<code>EFLOPS</code>-level).</li>
+  <li><strong>Three Principles Behind Large Models:</strong>
+    <ul>
+      <li><strong>Scaling Law:</strong> As model size increases <strong>exponentially</strong>, model performance increases <strong>linearly</strong>.</li>
+      <li><strong>Chinchilla Law:</strong> <strong>Model size</strong> and the <strong>number of training tokens</strong> should scale at <strong>equal rates</strong>.</li>
+      <li><strong>Emergent Abilities (Emergence):</strong> When model scale exceeds a threshold, performance and generalization improve <strong>suddenly and unexpectedly</strong>. Two tasks experiencing emergence: <strong>In-Context Learning (<code>ICL</code>)</strong> and <strong>Chain-of-Thought (<code>CoT</code>)</strong>.</li>
+    </ul>
+  </li>
+  <li><strong>Three <code>Transformer</code> Branches (Slide 39):</strong>
+    <strong><code>Encoder-only</code>:</strong> <code>BERT</code>, <code>DeBERTa</code> |
+    <strong><code>Encoder-decoder</code>:</strong> <code>GLM</code>, <code>BART</code>, <code>T5</code> |
+    <strong><code>Decoder-only</code>:</strong> <code>GPT</code>, <code>LLaMA</code>, <code>BLOOM</code>, <code>GLaM</code>.</li>
+  <li><strong>Large vs. Small Models &amp; Learning:</strong> Small models remain essential for <strong>resource-constrained, single-task edge scenarios</strong> (foundation models do <strong>NOT</strong> replace small models!). Foundation models learn via <strong>Pre-training on massive general data + Fine-tuning on domain-specific data</strong>.</li>
+</ul>
+
+<h3>3. DeepSeek, AI History, Ethics, Privacy &amp; Future Trends</h3>
+<ul>
+  <li><strong><code>DeepSeek</code> Milestones &amp; Innovations (Slides 49&ndash;54):</strong>
+    <ul>
+      <li>Founded in <strong>07/2023</strong> by <strong>Liang Wenfeng</strong> (High-Flyer). <code>DeepSeek-LLM Chat</code> (<code>67B</code>, 11/2023); <code>DeepSeek-V2</code> (05/2024).</li>
+      <li><strong><code>DeepSeek-V3</code> (12/2024):</strong> <strong><code>671B</code> parameters</strong>, trained in <strong><code>55 days</code></strong> for <strong><code>US$5.576M</code></strong> (<code>5&ndash;10%</code> / one-tenth the cost of similar models), rivaling <code>GPT-4o</code>.</li>
+      <li><strong><code>DeepSeek-R1</code> (01/2025):</strong> Reasoning model on par with <strong><code>OpenAI o1</code></strong> at <code>~3%</code> inference cost; supports <strong>model distillation</strong>. Topped download charts in <strong><code>140</code> global markets</strong>; integrated into Huawei's <strong><code>Celia</code></strong> app on <strong>Feb 5, 2025</strong>.</li>
+      <li><strong>3 Core Values:</strong> <em>Innovation, Open source, Cost-effectiveness &amp; Excellent performance</em>.</li>
+      <li><strong>4 Core Technologies:</strong> <strong>New <code>MoE</code> architecture</strong>, <strong>Multi-Head Latent Attention (<code>MLA</code>)</strong>, <strong>Auxiliary loss-free load balancing</strong>, and <strong>Multi-Token Prediction (<code>MTP</code>)</strong>.</li>
+      <li><strong>Industry Impact:</strong> Breaks closed-source monopoly, lowers SME barrier, shifts focus toward <strong>inference computing power</strong> and domestic chip ecosystems.</li>
+    </ul>
+  </li>
+  <li><strong>4 AI Application Milestones (Slide 56):</strong> (1) <em>Automation</em> (1956&ndash;1997, Expert systems) &rarr; (2) <em>Perception &amp; understanding</em> (2015&ndash;2020, Big data + DL) &rarr; (3) <em>Cognition, generation &amp; creation</em> (2022&ndash;2024, Generative/Multimodal foundation models) &rarr; (4) <em>General-purpose AI / <code>AGI</code></em> (10+ years, <code>100T</code> parameters vs. <code>100T</code> human brain synapses).</li>
+  <li><strong>Debates, Ethics &amp; Privacy (Slides 72&ndash;77):</strong>
+    <ul>
+      <li><strong>Fake Media Tools:</strong> <strong><code>Lyrebird</code></strong> (voice imitation from short audio) and <strong><code>Deepfake</code></strong> (fake face videos) using <code>GAN</code>s/multimodal models.</li>
+      <li><strong>4 Ethical Issues:</strong> Discrimination/stigmatization, Autonomous decision-making, <strong>Unexplainability</strong>, Harm to human dignity/safety/privacy.</li>
+      <li><strong>Jobs Replaced:</strong> <strong>Repetitive work</strong> and <strong>Hazardous work</strong>.</li>
+      <li><strong>Privacy Protection Technologies:</strong> <strong>Confidential computing</strong>; <strong>Model privacy protection</strong> (<em>data anonymization, differential privacy training, model encryption, model obfuscation, model fingerprint</em>); <strong>Federated learning</strong> (distributed multi-party ML where <strong>computing nodes share ONLY gradients, NOT raw data!</strong>); <strong>Adversarial learning</strong>.</li>
+    </ul>
+  </li>
+  <li><strong>Future Value &amp; Technology (Slides 81&ndash;86):</strong> Smart manufacturing speeds up factory R&amp;D by <strong><code>20.7%</code></strong> and boosts production efficiency by <strong><code>34.8%</code></strong>. <strong><code>AGI</code></strong> = universal intelligence for any human activity; <strong>Embodied AI</strong> = implants AI into physical objects (<em>Perception &rarr; Learning &rarr; Planning &rarr; Interaction</em>).</li>
+</ul>
+
+<!-- ==================== MODULE 6 ==================== -->
+<h2>MODULE 6: Cutting-edge AI Applications (5% Exam Weight)</h2>
+
+<h3>1. Celia, Smart Homes, Qiankun Intelligent Driving &amp; Recommendation</h3>
+<ul>
+  <li><strong>Voice Assistant — <code>Celia</code>:</strong> Powered by foundation models; supports natural dialogue, daily routines (alarms, <strong>scanning food calories</strong>), entertainment (<strong>visual shopping from screen</strong>), and travel (<strong>menu translation, flower recognition</strong>).</li>
+  <li><strong>Smart Home:</strong> Combines <strong><code>IoT</code> + algorithms + big data analytics</strong> for <strong>convenience, comfort, and security</strong> (automated temperature/humidity/air control, corridor lights, grouped sunshades, <strong>AI 3D recognition</strong> security cameras).</li>
+  <li><strong>Intelligent Vehicles — <code>Qiankun ADS 3.0</code> &amp; <code>HarmonyOS Cockpit</code>:</strong>
+    <ul>
+      <li><strong><code>Qiankun ADS 3.0</code>:</strong> Achieves a <strong><code>99.9%</code> identification rate</strong> for <strong>unusually shaped obstacles</strong> (cones, water-weighted barriers, soil piles, gravel) as well as whitelisted obstacles (humans, vehicles).</li>
+      <li><strong>Convergent perception ("eye" of vehicle):</strong> Merges <strong>laser radars (<code>LiDAR</code>), millimeter-wave radars, and cameras</strong> for all-scenario, all-weather protection.</li>
+      <li><strong>Intelligent computing platform ("brain" of vehicle)</strong> + <strong><code>HarmonyOS Cockpit</code></strong> (integrates <code>Celia</code> voice &amp; vision).</li>
+    </ul>
+  </li>
+  <li><strong>Intelligent Recommendation &amp; Knowledge Graphs:</strong> Knowledge graphs store structured entity-relationship networks and serve as auxiliary info in <strong>hybrid recommender systems</strong> to resolve <strong>three key problems</strong>: <strong>(1) Data sparseness</strong>, <strong>(2) Cold start</strong>, and <strong>(3) Recommendation diversity</strong> (while enhancing explainability and user trust).</li>
+</ul>
+
+<h3>2. Intelligent Robots (VLA / RT-2) &amp; AI4Science Breakthroughs</h3>
+<ul>
+  <li><strong>Intelligent Robots:</strong> <strong>Humanoid robots</strong> are the most valuable carriers of <strong>embodied AI</strong>.
+    <ul>
+      <li><strong>Vision-Language-Action (<code>VLA</code>) Models (DeepMind <code>RT-2</code>):</strong> Incorporates Internet-scale vision-language models directly into <strong>end-to-end robotic control</strong> by representing <strong>robot actions as text tokens/labels</strong>; enables generalizing to new objects, unseen commands, and basic semantic reasoning.</li>
+      <li><strong><code>RDT-1B</code>:</strong> Diffusion Foundation Model for <strong>Bimanual Manipulation</strong>.</li>
+    </ul>
+  </li>
+  <li><strong><code>AI4Science</code> — 4 Universal Fundamental Models (Module 1 Slide 65):</strong> <strong>Life, Materials, Fluids, and Electromagnetism</strong>.
+    (<strong>AI + Meteorology:</strong> <code>+20%</code> accuracy, <strong><code>10,000&times;</code> faster</strong> [<code>1 device, 10s</code> vs. NWP <code>3,000 servers, 5h</code>]; <strong>AI + Drugs:</strong> shortens lead compound discovery from <strong><code>Years</code> to <code>1 month</code></strong>.)</li>
+</ul>
+<table>
+  <tr><th>Domain / Award</th><th>Model / Scientists</th><th>Key Exam Facts (Module 6 Slides 26&ndash;29)</th></tr>
+  <tr><td><strong>2024 Nobel Prize in Physics</strong></td><td><strong>John J. Hopfield &amp; Geoffrey E. Hinton</strong></td><td>Awarded for <em>"foundational discoveries and inventions that enable machine learning with artificial neural networks"</em>.</td></tr>
+  <tr><td><strong>2024 Nobel Prize in Chemistry</strong></td><td><strong>David Baker, Demis Hassabis &amp; John M. Jumper</strong></td><td><strong>David Baker:</strong> computational protein design.<br><strong>Hassabis &amp; Jumper:</strong> protein structure prediction using <strong><code>AlphaFold2</code></strong> (predicted <strong><code>~200 million</code></strong> proteins).</td></tr>
+  <tr><td><strong>AI + Quantum Mechanics</strong></td><td><strong><code>FermiNet</code></strong> (DeepMind, 2024)<br><strong><code>LapNet</code></strong> (PKU &amp; ByteDance, 2024)</td><td><strong><code>FermiNet</code>:</strong> parameterized wave function for multi-electron quantum systems.<br><strong><code>LapNet</code>:</strong> <code>NN-VMC</code> framework using <strong>Forward Laplacian</strong> to accelerate forward propagation.</td></tr>
+  <tr><td><strong>AI + Material Science</strong></td><td><strong><code>GNoME</code></strong> (DeepMind, 2023)<br><strong><code>MatterGen</code></strong> (Microsoft, 2024)</td><td><strong><code>GNoME</code>:</strong> uses a <strong>Graph Neural Network (<code>GNN</code>)</strong>; discovered <strong><code>2.2M</code> new crystals</strong> (<strong><code>380,000</code> stable</strong>).<br><strong><code>MatterGen</code>:</strong> <strong>diffusion-based generative model</strong> for designing inorganic materials.</td></tr>
+  <tr><td><strong>AI + Molecular Dynamics</strong></td><td><strong><code>DeePMD-kit</code></strong> (DP Technology, 2023)</td><td>Integrates <strong>first-principles modeling + machine learning + <code>HPC</code></strong> for ultra-large-scale molecular dynamics.</td></tr>
+</table>
+<div class="ku" dir="rtl">
+  <strong>پوختەی زێڕینی مۆدیوڵی ١ و ٦:</strong> لە <code>Federated learning</code> تەنها <strong><code>gradients</code></strong> هاوبەشی پێدەکرێت نەک داتای خاو! لە <code>Recommendation</code>ـیشدا <code>Knowledge graph</code> سێ کێشە چارەسەر دەکات: <strong><code>data sparseness</code>، <code>cold start</code>، و <code>diversity</code></strong>!
+</div>
+
+<div class="footer">
+  HCIA-AI V4.0 (H13-311) Official Material Study Sheet • Module 1 &amp; Module 6 (15% of Exam) • Complete 1000/1000 Suite
+</div>
+
+</body>
+</html>
