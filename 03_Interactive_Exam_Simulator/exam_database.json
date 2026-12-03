@@ -9,10 +9,10 @@
     "total_score": 1000,
     "exam_duration_minutes": 90,
     "verified_recall_count": 60,
-    "total_questions": 885,
+    "total_questions": 900,
     "last_updated": "2026-12-03",
     "cbt_objective_questions": 825,
-    "fill_in_blank_questions": 60
+    "fill_in_blank_questions": 75
   },
   "questions": [
     {
@@ -18957,6 +18957,299 @@
       "verified_against_official_slides": true,
       "audit_status": "VERIFIED_OFFICIAL",
       "source_set": "Core Syllabus Bank"
+    },
+    {
+      "id": "FIB_CNN_01",
+      "module": "Chapter 4: AI Development Framework (PyTorch)",
+      "source_set": "CNN Code & Math Mastery",
+      "type": "Fill-in-the-Blank Question",
+      "difficulty": "tricky",
+      "is_real_recall": false,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL",
+      "question": "In PyTorch nn.Conv2d(64, 128, kernel_size=5, stride=1, padding=____), what integer padding preserves spatial height and width (e.g., 64x64 -> 64x64)?",
+      "options": [],
+      "answer": "2",
+      "accepted_answers": [
+        "2"
+      ],
+      "official_source_reference": "Chapter 4: AI Development Framework — Slide 347 (Two-dimensional Convolutional Layer)",
+      "explanation": "For stride=1, 'same' spatial padding is P = (K - 1) / 2 = (5 - 1) / 2 = 2."
+    },
+    {
+      "id": "FIB_CNN_02",
+      "module": "Chapter 3: Deep Learning & Foundation Models",
+      "source_set": "CNN Code & Math Mastery",
+      "type": "Fill-in-the-Blank Question",
+      "difficulty": "tricky",
+      "is_real_recall": false,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL",
+      "question": "When an RGB batch of shape (4, 3, 224, 224) passes through nn.Conv2d(3, 64, kernel_size=7, stride=2, padding=3), what is the output spatial height (and width)?",
+      "options": [],
+      "answer": "112",
+      "accepted_answers": [
+        "112",
+        "112x112"
+      ],
+      "official_source_reference": "Chapter 3: Deep Learning & Foundation Models — Slide 260 & Chapter 4 Slide 347",
+      "explanation": "H_out = floor((224 + 2*3 - 7) / 2) + 1 = floor(223 / 2) + 1 = 111 + 1 = 112."
+    },
+    {
+      "id": "FIB_CNN_03",
+      "module": "Chapter 4: AI Development Framework (PyTorch)",
+      "source_set": "CNN Code & Math Mastery",
+      "type": "Fill-in-the-Blank Question",
+      "difficulty": "tricky",
+      "is_real_recall": false,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL",
+      "question": "Given a feature map of shape (2, 32, 13, 13), applying nn.MaxPool2d(kernel_size=2, stride=2, padding=0) with default ceil_mode=False produces output spatial height ____.",
+      "options": [],
+      "answer": "6",
+      "accepted_answers": [
+        "6",
+        "6x6"
+      ],
+      "official_source_reference": "Chapter 4: AI Development Framework — Slide 348 (Max Pooling)",
+      "explanation": "PyTorch floors odd dimensions when ceil_mode=False: floor((13 - 2) / 2) + 1 = 5 + 1 = 6."
+    },
+    {
+      "id": "FIB_CNN_04",
+      "module": "Chapter 4: AI Development Framework (PyTorch)",
+      "source_set": "CNN Code & Math Mastery",
+      "type": "Fill-in-the-Blank Question",
+      "difficulty": "tricky",
+      "is_real_recall": false,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL",
+      "question": "When stride is omitted in nn.MaxPool2d(kernel_size=3) and applied to a (1, 64, 30, 30) tensor, what is the output spatial height?",
+      "options": [],
+      "answer": "10",
+      "accepted_answers": [
+        "10",
+        "10x10"
+      ],
+      "official_source_reference": "Chapter 4: AI Development Framework — Slide 348 (MaxPool2d default stride = kernel_size)",
+      "explanation": "In torch.nn.MaxPool2d, default stride equals kernel_size (3), so (30 - 3) / 3 + 1 = 10."
+    },
+    {
+      "id": "FIB_CNN_05",
+      "module": "Chapter 3: Deep Learning & Foundation Models",
+      "source_set": "CNN Code & Math Mastery",
+      "type": "Fill-in-the-Blank Question",
+      "difficulty": "tricky",
+      "is_real_recall": false,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL",
+      "question": "How many total learnable parameters (weights + biases) are in nn.Conv2d(in_channels=3, out_channels=16, kernel_size=5, bias=True)?",
+      "options": [],
+      "answer": "1216",
+      "accepted_answers": [
+        "1216",
+        "1,216"
+      ],
+      "official_source_reference": "Chapter 3: Deep Learning & Foundation Models — Slide 261 & Chapter 4 Slide 347",
+      "explanation": "Parameters = (C_in * K_h * K_w + 1) * C_out = (3 * 5 * 5 + 1) * 16 = 76 * 16 = 1,216."
+    },
+    {
+      "id": "FIB_CNN_06",
+      "module": "Chapter 3: Deep Learning & Foundation Models",
+      "source_set": "CNN Code & Math Mastery",
+      "type": "Fill-in-the-Blank Question",
+      "difficulty": "moderate",
+      "is_real_recall": false,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL",
+      "question": "How many trainable weight parameters exist inside a standard nn.MaxPool2d(kernel_size=2, stride=2) pooling layer?",
+      "options": [],
+      "answer": "0",
+      "accepted_answers": [
+        "0",
+        "zero",
+        "none"
+      ],
+      "official_source_reference": "Chapter 3: Deep Learning & Foundation Models — Slide 262 (Pooling Layer)",
+      "explanation": "Pooling computes fixed window statistics (max or average) and introduces strictly 0 learnable parameters."
+    },
+    {
+      "id": "FIB_CNN_07",
+      "module": "Chapter 4: AI Development Framework (PyTorch)",
+      "source_set": "CNN Code & Math Mastery",
+      "type": "Fill-in-the-Blank Question",
+      "difficulty": "tricky",
+      "is_real_recall": false,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL",
+      "question": "In Huawei's official PyTorch LeNet-5 (28x28 input -> Conv2d(1,6,5,padding=2) -> AvgPool2d(2,2) -> Conv2d(6,16,5) -> AvgPool2d(2,2)), what integer replaces ____ in self.fc1 = nn.Linear(____, 120)?",
+      "options": [],
+      "answer": "400",
+      "accepted_answers": [
+        "400",
+        "16*5*5"
+      ],
+      "official_source_reference": "Chapter 4: AI Development Framework — Slides 355 & 356 (Building LeNet in PyTorch)",
+      "explanation": "28x28 -> Conv1(p=2): 28x28 -> Pool1: 14x14 -> Conv2(5x5, p=0): 10x10 -> Pool2: 5x5 with 16 channels -> 16 * 5 * 5 = 400."
+    },
+    {
+      "id": "FIB_CNN_08",
+      "module": "Chapter 4: AI Development Framework (PyTorch)",
+      "source_set": "CNN Code & Math Mastery",
+      "type": "Fill-in-the-Blank Question",
+      "difficulty": "tricky",
+      "is_real_recall": false,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL",
+      "question": "An RGB image (32, 3, 32, 32) passes through [Conv2d(3,16,3,padding=1) -> MaxPool2d(2,2)] and [Conv2d(16,32,3,padding=1) -> MaxPool2d(2,2)]. What integer replaces ____ in self.fc = nn.Linear(____, 10)?",
+      "options": [],
+      "answer": "2048",
+      "accepted_answers": [
+        "2048",
+        "2,048",
+        "32*8*8"
+      ],
+      "official_source_reference": "Chapter 4: AI Development Framework — Slides 347, 348 & 356",
+      "explanation": "Padding=1 with 3x3 kernels preserves spatial size while two 2x2 pools halve 32 -> 16 -> 8; flattened size = 32 * 8 * 8 = 2,048."
+    },
+    {
+      "id": "FIB_CNN_09",
+      "module": "Chapter 4: AI Development Framework (PyTorch)",
+      "source_set": "CNN Code & Math Mastery",
+      "type": "Fill-in-the-Blank Question",
+      "difficulty": "tricky",
+      "is_real_recall": false,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL",
+      "question": "Input (16, 1, 28, 28) passes through unpadded Conv2d(1, 10, 5) -> MaxPool2d(2) -> Conv2d(10, 20, 5) -> MaxPool2d(2). What integer is in_features of the next nn.Linear(____, 10) layer?",
+      "options": [],
+      "answer": "320",
+      "accepted_answers": [
+        "320",
+        "20*4*4"
+      ],
+      "official_source_reference": "Chapter 3 Slide 260 & Chapter 4 Slide 356 (CNN Feature Map Flattening)",
+      "explanation": "28 -> Conv1(5): 24 -> Pool(2): 12 -> Conv2(5): 8 -> Pool(2): 4; 20 channels * 4 * 4 = 320."
+    },
+    {
+      "id": "FIB_CNN_10",
+      "module": "Chapter 4: AI Development Framework (PyTorch)",
+      "source_set": "CNN Code & Math Mastery",
+      "type": "Fill-in-the-Blank Question",
+      "difficulty": "tricky",
+      "is_real_recall": false,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL",
+      "question": "In a ResNet-50 BottleNeck block (expansion = 4) with base planes = 64, the third 1x1 convolution is nn.Conv2d(64, ____, kernel_size=1, bias=False). Enter the output channels:",
+      "options": [],
+      "answer": "256",
+      "accepted_answers": [
+        "256",
+        "64*4"
+      ],
+      "official_source_reference": "Chapter 4: AI Development Framework — Official ResNet-50 Lab Guide (BottleNeck expansion = 4)",
+      "explanation": "BottleNeck expands channels by 4x in its final 1x1 layer: 64 * 4 = 256."
+    },
+    {
+      "id": "FIB_CNN_11",
+      "module": "Chapter 4: AI Development Framework (PyTorch)",
+      "source_set": "CNN Code & Math Mastery",
+      "type": "Fill-in-the-Blank Question",
+      "difficulty": "moderate",
+      "is_real_recall": false,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL",
+      "question": "In PyTorch torch.nn, the PascalCase class used to construct a 2D convolutional layer is nn.____(in_channels, out_channels, kernel_size).",
+      "options": [],
+      "answer": "Conv2d",
+      "accepted_answers": [
+        "conv2d",
+        "nn.conv2d",
+        "torch.nn.conv2d"
+      ],
+      "official_source_reference": "Chapter 4: AI Development Framework — Slide 347 (Two-dimensional Convolutional Layer)",
+      "explanation": "torch.nn.Conv2d implements 2D spatial convolution over 4-D [N, C, H, W] image tensors."
+    },
+    {
+      "id": "FIB_CNN_12",
+      "module": "Chapter 4: AI Development Framework (PyTorch)",
+      "source_set": "CNN Code & Math Mastery",
+      "type": "Fill-in-the-Blank Question",
+      "difficulty": "moderate",
+      "is_real_recall": false,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL",
+      "question": "In PyTorch torch.nn, the PascalCase class used to perform 2D max-pooling downsampling is nn.____(kernel_size=2, stride=2).",
+      "options": [],
+      "answer": "MaxPool2d",
+      "accepted_answers": [
+        "maxpool2d",
+        "nn.maxpool2d",
+        "torch.nn.maxpool2d"
+      ],
+      "official_source_reference": "Chapter 4: AI Development Framework — Slide 348 (Max Pooling)",
+      "explanation": "torch.nn.MaxPool2d downsamples 4-D feature maps by selecting maximum values in local windows."
+    },
+    {
+      "id": "FIB_CNN_13",
+      "module": "Chapter 4: AI Development Framework (PyTorch)",
+      "source_set": "CNN Code & Math Mastery",
+      "type": "Fill-in-the-Blank Question",
+      "difficulty": "moderate",
+      "is_real_recall": false,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL",
+      "question": "In PyTorch CNNs (such as ResNet-50), the layer class nn.____(num_features) normalizes 4-D feature maps per channel across each mini-batch.",
+      "options": [],
+      "answer": "BatchNorm2d",
+      "accepted_answers": [
+        "batchnorm2d",
+        "nn.batchnorm2d",
+        "torch.nn.batchnorm2d"
+      ],
+      "official_source_reference": "Chapter 4: AI Development Framework — Official ResNet-50 Lab Guide",
+      "explanation": "nn.BatchNorm2d stabilizes deep CNN training and learns 2 parameters (gamma, beta) per channel."
+    },
+    {
+      "id": "FIB_CNN_14",
+      "module": "Chapter 4: AI Development Framework (PyTorch)",
+      "source_set": "CNN Code & Math Mastery",
+      "type": "Fill-in-the-Blank Question",
+      "difficulty": "moderate",
+      "is_real_recall": false,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL",
+      "question": "In Huawei's official LeNet forward() method, which tensor method reshapes 4-D feature maps into 2-D vectors via x = x.____(-1, 16*5*5)?",
+      "options": [],
+      "answer": "view (or reshape)",
+      "accepted_answers": [
+        "view",
+        "view()",
+        "reshape",
+        "reshape()"
+      ],
+      "official_source_reference": "Chapter 4: AI Development Framework — Slide 356 (LeNet Forward Computation)",
+      "explanation": "Slide 356 uses x = x.view(-1, 16*5*5) to flatten spatial feature maps before nn.Linear."
+    },
+    {
+      "id": "FIB_CNN_15",
+      "module": "Chapter 4: AI Development Framework (PyTorch)",
+      "source_set": "CNN Code & Math Mastery",
+      "type": "Fill-in-the-Blank Question",
+      "difficulty": "moderate",
+      "is_real_recall": false,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL",
+      "question": "In torchvision.transforms, which transform class converts a (H, W, C) uint8 [0, 255] image into a PyTorch (C, H, W) float32 [0.0, 1.0] tensor?",
+      "options": [],
+      "answer": "ToTensor",
+      "accepted_answers": [
+        "totensor",
+        "totensor()",
+        "transforms.totensor",
+        "transforms.totensor()"
+      ],
+      "official_source_reference": "Chapter 4: AI Development Framework — Slide 357 (MNIST Preprocessing)",
+      "explanation": "transforms.ToTensor() permutes HWC -> CHW and scales pixel intensities to [0.0, 1.0]."
     }
   ]
 }

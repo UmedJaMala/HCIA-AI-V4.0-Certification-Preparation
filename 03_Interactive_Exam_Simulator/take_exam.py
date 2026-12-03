@@ -205,8 +205,13 @@ def select_exam_questions(all_questions, mode, chapter_idx=None):
 
     elif mode == 4:
         fib_pool = [q for q in all_questions if q.get('type') == 'Fill-in-the-Blank Question']
-        random.shuffle(fib_pool)
-        return interleave_and_score(fib_pool[:20], target_total=300)
+        cnn_fibs = [q for q in fib_pool if q.get('source_set') == 'CNN Code & Math Mastery' or 'CNN' in q.get('question', '') or 'Conv' in q.get('question', '')]
+        other_fibs = [q for q in fib_pool if q not in cnn_fibs]
+        random.shuffle(cnn_fibs)
+        random.shuffle(other_fibs)
+        picked = cnn_fibs[:12] + other_fibs[:20 - len(cnn_fibs[:12])]
+        random.shuffle(picked)
+        return interleave_and_score(picked[:20], target_total=300)
 
     elif mode == 5 and chapter_idx is not None:
         ch_name = CANONICAL_CHAPTERS[chapter_idx][0]
@@ -705,8 +710,8 @@ def main():
         print("  [3] Hard & Tricky Exam Traps Sprint (20Q High-Difficulty · 25 Min · 300 Pts)")
         print("      • Intensive drill targeting subtle Pearson VUE wording traps & multi-select items")
         print()
-        print("  [4] Code & Terminology Fill-in-the-Blank Drill (20Q Active Recall · 25 Min · 300 Pts)")
-        print("      • Active text-entry recall for PyTorch/Scikit-Learn APIs, tensor math & core terms")
+        print("  [4] CNN Math, PyTorch Code & Terminology Fill-in-the-Blank Drill (20Q · 25 Min · 300 Pts)")
+        print("      • Heavy CNN shape/parameter math, LeNet/ResNet code & PyTorch/Scikit-Learn APIs")
         print()
         print("  [5] Chapter-Focused Practice (Choose Chapter 01–06 · 20Q · 25 Min · 300 Pts)")
         print("      • Targeted drill on a single Huawei HCIA-AI V4.0 syllabus module")

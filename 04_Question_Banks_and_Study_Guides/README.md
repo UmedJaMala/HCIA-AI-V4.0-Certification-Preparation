@@ -16,7 +16,7 @@
   - `HCIA-AI_V4.0_Exam_Traps_and_Multiple_Choice_Lists.html` — 23 official `FALSE` wording traps + 30 Multiple-Choice "Select vs. Reject" checklists.
   - `HCIA-AI_V4.0_Activation_Functions_and_Mechanisms.html` — Single-page SVG activation curves, architecture gate mappings & PyTorch APIs *(Bilingual: English + Kurdish notes)*.
 - **[`Code_Mastery_Guide/`](./Code_Mastery_Guide/):**
-  - `HCIA-AI_V4.0_Code_Writing_Fill_in_the_Blank_Mastery_Guide.pdf` — 50 PyTorch, Scikit-Learn, NumPy & CNN dimension-tracing drills.
+  - `HCIA-AI_V4.0_Code_Writing_Fill_in_the_Blank_Mastery_Guide.pdf` — 50 exam-format CNN spatial/parameter math (`Conv2d`, `MaxPool2d`, `LeNet-5`, `ResNet-50`, multi-stage `Flatten` shapes — **50% CNN focus**), PyTorch, Scikit-Learn & NumPy code drills.
   - `HCIA-AI_V4.0_Student_Answer_Sheets_Printable.pdf` — 10-page printable OMR bubble answer sheets for all 9 modules.
 
 > [!TIP]
