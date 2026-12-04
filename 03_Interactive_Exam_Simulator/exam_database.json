@@ -8,10 +8,10 @@
     "passing_score": 600,
     "total_score": 1000,
     "exam_duration_minutes": 90,
-    "verified_recall_count": 62,
-    "total_questions": 902,
+    "verified_recall_count": 63,
+    "total_questions": 903,
     "last_updated": "2026-12-04",
-    "cbt_objective_questions": 824,
+    "cbt_objective_questions": 825,
     "fill_in_blank_questions": 78
   },
   "questions": [
@@ -958,15 +958,13 @@
       "is_real_recall": true,
       "verified_against_official_slides": true,
       "audit_status": "VERIFIED_OFFICIAL_RECALL",
-      "question": "Fill in the blank: An input feature map of size 28 × 28 × 64 is convolved with 128 convolution kernels of size 3 × 3 (with stride 1 and padding 0). The height (or width) of the output feature map is ___ (and the number of output feature maps is 128).",
+      "question": "Fill in the blank: An input feature map of size 28 × 28 × 64 is convolved with 128 convolution kernels of size 3 × 3 with a stride of 1 and padding of 0. The height of the output feature map is ___.",
       "options": [],
       "answer": "26",
       "official_source_reference": "Chapter 3: Deep Learning and Foundation Models, Slide 67–69 (PDF Pages 259–261) & Chapter 4, Slide 43 (PDF Page 347) | Formula: H_out = floor((H_in + 2 * padding - kernel_size) / stride) + 1 = (28 + 2*0 - 3) / 1 + 1 = 26. The number of output feature maps (out_channels) equals the number of convolution kernels = 128. Output dimensions: 26 × 26 × 128.",
-      "explanation": "SINGLE-BLANK CONV ARITHMETIC: Check whether the single blank asks for spatial height/width (26 with padding=0, or 28 with padding=1) or the number of output feature maps/channels (128).",
+      "explanation": "CONV OUTPUT SHAPE ARITHMETIC: With H_in = 28, kernel_size = 3, stride = 1, padding = 0, H_out = (28 + 0 - 3)/1 + 1 = 26. Note that 128 is the number of convolution kernels (output channels), so the full output feature map shape is 26 × 26 × 128.",
       "accepted_answers": [
-        "26",
-        "26x26",
-        "128"
+        "26"
       ]
     },
     {
@@ -1189,7 +1187,7 @@
       "is_real_recall": true,
       "verified_against_official_slides": true,
       "audit_status": "VERIFIED_OFFICIAL_RECALL",
-      "question": "Which of the following supervised fine-tuning (SFT) methods is most suitable for efficiently fine-tuning a large language model such as GPT-3 by freezing the pre-trained weights and updating only low-rank bypass matrices A and B?",
+      "question": "Which of the following supervised fine-tuning (SFT) methods is most suitable for efficiently fine-tuning a large language model such as GPT-3 with limited computing resources?",
       "options": [
         "A. Full-parameter fine-tuning",
         "B. LoRA (Low-Rank Adaptation)",
@@ -1219,6 +1217,24 @@
       "answer": "ABC",
       "official_source_reference": "Chapter 5: AI Business Process Overview, Slide 8 & Slide 9 (PDF Pages 386–387) & Chapter 1, Slide 30 (PDF Page 31) | Ch. 5 Slide 8 ('Computer Vision (CV)', PDF p. 386): 'object detection methods like YOLO, SSD, and Faster R-CNN' (vs. Image classification: ResNet, VGG, Inception; Face/Target recognition: FaceNet, ArcFace). | Ch. 5 Slide 9 (PDF p. 387): 'Sentiment analysis... deep learning models such as TextCNN, LSTM, and bidirectional LSTM.'",
       "explanation": "OBJECT DETECTION VS. CLASSIFICATION / NLP TRAP: Memorize Huawei Slide 8's exact CV algorithm groups: (1) Object Detection: YOLO, SSD, Faster R-CNN; (2) Image Classification: ResNet, VGG, Inception; (3) Face/Target Recognition: FaceNet, ArcFace. Watch out for 'TextCNN'—despite having 'CNN' in its name, Slide 9 classifies TextCNN under NLP Sentiment Analysis, NOT CV object detection! Key: ABC."
+    },
+    {
+      "id": "M60_63",
+      "module": "Chapter 4: AI Development Framework (PyTorch)",
+      "source_set": "Real Exam Recall (Pearson VUE Authentic)",
+      "type": "True or False",
+      "difficulty": "moderate",
+      "is_real_recall": true,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL_RECALL",
+      "question": "True or False: John has built a deep learning model using a dynamic computational graph. For higher execution efficiency and production deployment, it is recommended to convert the model into a static computational graph.",
+      "options": [
+        "A. True",
+        "B. False"
+      ],
+      "answer": "A",
+      "official_source_reference": "Chapter 4: AI Development Framework, Slides 30, 31 & 37 (PDF Pages 334–335 & 341) | Slide 30 ('Dynamic/Static Computational Graph'): 'Static Graph Advantages: The compiler uses technologies like graph optimization to further optimize the execution graph, achieving higher execution performance. Dynamic Graph Disadvantages: Inefficient and difficult to optimize.' | Slide 37 ('Common PyTorch Modules'): 'torch.jit: PyTorch's instant compiler module, which can convert dynamic graphs into static ones for optimization and serialization.'",
+      "explanation": "DYNAMIC FOR DEBUGGING -> STATIC FOR EXECUTION/DEPLOYMENT: Dynamic computational graphs are ideal for flexible model building and debugging, while static computational graphs enable compiler-level graph optimization, serialization (e.g., via torch.jit), and higher runtime performance for deployment. Answer is True (A)."
     },
     {
       "id": "MODULE_1_001",
