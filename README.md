@@ -13,7 +13,7 @@
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-1F2937?style=flat&logo=opensourceinitiative&logoColor=94A3B8" alt="License: MIT" /></a>
 </p>
 
-**[Overview](#overview)** · **[Structure](#structure)** · **[01. Official Courseware](#official)** · **[02. Verified Recalls](#recalls)** · **[03. CBT Exam Simulator](#simulator)** · **[04. Question Banks & CNN Code Guide](#practice-archive)** · **[05. Hands-on Labs](#labs)** · **[Curriculum](#curriculum)** · **[Study Roadmap](#roadmap)** · **[Official Credential & Author](#author)**
+**[Overview](#overview)** · **[Structure](#structure)** · **[01. Official Courseware](#official)** · **[02. Verified Recalls](#recalls)** · **[03. CBT Exam Simulator](#simulator)** · **[04. Question Banks & CNN Code Guide](#practice-archive)** · **[05. Hands-on Labs](#labs)** · **[Curriculum](#curriculum)** · **[Study Roadmap](#roadmap)** · **[Author & Connect](#author)**
 
 ---
 
@@ -22,7 +22,7 @@
 
 This repository is a battle-tested, verified, and student-focused preparation suite for the **Huawei HCIA-AI V4.0 Certification Exam (`H13-311_V4.0`)**.
 
-Built and personally used to pass the official `H13-311_V4.0` examination by **Umed Jamal Nouri** (**Huawei Certified ICT Associate – AI**, Credential ID `010102001405810462171409` · Senior B.Sc. Electrical Engineering student at Salahaddin University – Erbil), this suite integrates the official 473-slide curriculum, verified Pearson VUE candidate recalls with verbatim slide proofs, a 5-mode interactive terminal CBT simulator backed by **900 verified V4.0 items**, a CNN-intensive code & math mastery guide, and runnable Scikit-Learn / PyTorch laboratory implementations.
+Built and personally used to pass the official `H13-311_V4.0` examination by **Umed Jamal Nouri** (**Huawei Certified ICT Associate – AI**, Valid `2026–2029` · Senior B.Sc. Electrical Engineering student at Salahaddin University – Erbil), this suite integrates the official 473-slide curriculum, verified Pearson VUE candidate recalls with verbatim slide proofs, a 5-mode interactive terminal CBT simulator backed by **900 verified V4.0 items**, a CNN-intensive code & math mastery guide, and runnable Scikit-Learn / PyTorch laboratory implementations.
 
 > [!TIP]
 > **Official Exam Specification (`H13-311_V4.0`):** 60 examination items (Single Choice, Multiple Choice, True/False) · 90-minute duration · Passing threshold: **600 / 1000 points** (60%).
@@ -76,8 +76,6 @@ HCIA-AI-V4.0-Certification-Preparation/
 │   ├── 07_GullNas_Flower_Vision/                                (PyTorch ResNet-50 lab notebook, training pipeline & Flask UI)
 │   └── data/                                                    (Clean ML tabular datasets: lr2_data.txt & tennis.txt)
 │
-├── assets/
-│   └── Huawei_HCIA_AI_Certificate_Umed_Jamal.jpg                <- Official Verifiable Huawei HCIA-AI Credential
 └── take_exam.py                                                 <- Root Launcher for Pearson VUE CBT Exam Simulator
 ```
 
@@ -228,7 +226,7 @@ python app.py              # Launches GullNas Vision Web UI at http://127.0.0.1:
 ---
 
 <a id="author"></a>
-## Author & Official Verified Credential
+## Author & Connect
 
 **Umed Jamal Nouri**  
 **Huawei Certified ICT Associate — Artificial Intelligence (`HCIA-AI`)**  
