@@ -178,7 +178,7 @@ def select_exam_questions(all_questions, mode, chapter_idx=None):
     cbt_pool = [q for q in all_questions if q.get('type') != 'Fill-in-the-Blank Question']
 
     if mode == 1:
-        recall_pool = [q for q in cbt_pool if q.get('is_real_recall')]
+        recall_pool = [q for q in all_questions if q.get('is_real_recall')]
         random.shuffle(recall_pool)
         return interleave_and_score(recall_pool[:60], target_total=1000)
 

@@ -45,7 +45,7 @@ HCIA-AI-V4.0-Certification-Preparation/
 │
 ├── 02_Verified_Exam_Recalls/                                    <- Phase 2: Authentic Recalls & Slide Proofs
 │   ├── HCIA-AI_V4.0_Real_Exam_Recalled_Questions_and_Verified_Answers_60Q.pdf (60Q exam paper + answer key; Q01–Q41 core recalls)
-│   └── HCIA-AI_V4.0_Official_Slide_Solutions_and_Traps_60Q.pdf  (17-page verbatim slide citations, derivations & VUE traps)
+│   └── HCIA-AI_V4.0_Official_Slide_Solutions_and_Traps_60Q.pdf  (16-page verbatim slide citations, derivations & VUE traps)
 │
 ├── 03_Interactive_Exam_Simulator/                               <- Phase 3: 5-Mode Pearson VUE CBT Terminal Engine
 │   ├── take_exam.py                                             (Interactive CBT simulator with [S] inline slide citations)
@@ -103,7 +103,7 @@ Consolidates authentic Pearson VUE candidate recalls (`Q01–Q41` high-frequency
 | Document | Description | Direct Download (PDF) | Repository View |
 | :--- | :--- | :---: | :---: |
 | **Real_Exam_Recalled_Questions_60Q** | Complete 60-question, 1000-point Pearson VUE simulation paper (unsolved exam section first, verified key & explanations at the back). | <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/02_Verified_Exam_Recalls/HCIA-AI_V4.0_Real_Exam_Recalled_Questions_and_Verified_Answers_60Q.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> | <a href="./02_Verified_Exam_Recalls/HCIA-AI_V4.0_Real_Exam_Recalled_Questions_and_Verified_Answers_60Q.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a> |
-| **Official_Slide_Solutions_and_Traps_60Q** | Printable 17-page master solutions guide featuring verbatim slide quotes, math derivations, and Pearson VUE wording trap breakdowns for all 60 items. | <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/02_Verified_Exam_Recalls/HCIA-AI_V4.0_Official_Slide_Solutions_and_Traps_60Q.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> | <a href="./02_Verified_Exam_Recalls/HCIA-AI_V4.0_Official_Slide_Solutions_and_Traps_60Q.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a> |
+| **Official_Slide_Solutions_and_Traps_60Q** | Printable 16-page master solutions guide featuring verbatim slide quotes, math derivations, and Pearson VUE wording trap breakdowns for all 60 items. | <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/02_Verified_Exam_Recalls/HCIA-AI_V4.0_Official_Slide_Solutions_and_Traps_60Q.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> | <a href="./02_Verified_Exam_Recalls/HCIA-AI_V4.0_Official_Slide_Solutions_and_Traps_60Q.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a> |
 
 ---
 
