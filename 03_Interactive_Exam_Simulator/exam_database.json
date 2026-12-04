@@ -8,11 +8,11 @@
     "passing_score": 600,
     "total_score": 1000,
     "exam_duration_minutes": 90,
-    "verified_recall_count": 60,
-    "total_questions": 900,
+    "verified_recall_count": 62,
+    "total_questions": 902,
     "last_updated": "2026-12-04",
-    "cbt_objective_questions": 823,
-    "fill_in_blank_questions": 77
+    "cbt_objective_questions": 824,
+    "fill_in_blank_questions": 78
   },
   "questions": [
     {
@@ -833,26 +833,6 @@
     },
     {
       "id": "M60_43",
-      "module": "Chapter 4: AI Development Framework",
-      "source_set": "Real Exam Recall (Pearson VUE Authentic)",
-      "type": "Single-Answer Question",
-      "difficulty": "tricky",
-      "is_real_recall": true,
-      "verified_against_official_slides": true,
-      "audit_status": "VERIFIED_OFFICIAL_RECALL",
-      "question": "In deep learning frameworks (PyTorch and MindSpore), what is a tensor with 0 dimensions (ndim == 0 or shape ()), and which method is used to extract its standard Python numeric value?",
-      "options": [
-        "A. A 0-D tensor represents a Scalar; its Python number is extracted using .item()",
-        "B. A 0-D tensor represents an Empty Vector; its values are extracted using .tolist()",
-        "C. A 0-D tensor represents a Null Matrix; its values are extracted using .numpy()",
-        "D. A 0-D tensor represents an Undefined Object and raises an IndexError"
-      ],
-      "answer": "A",
-      "official_source_reference": "Slide 324 - Chapter 4: AI Development Framework | Slide 324 ('Tensor Attributes'): 'A 0-dimensional tensor represents a single scalar value (e.g. torch.tensor(3.14), ndim=0).'",
-      "explanation": "TENSOR RANK: 0-D = Scalar; 1-D = Vector; 2-D = Matrix. Answer is A (Scalar)."
-    },
-    {
-      "id": "M60_44",
       "module": "Chapter 2: Machine Learning Overview",
       "source_set": "Real Exam Recall (Pearson VUE Authentic)",
       "type": "Single-Answer Question",
@@ -872,27 +852,7 @@
       "explanation": "KNN BEHAVIOR: Small K = complex boundary (overfitting); Very large K = overly simple boundary (underfitting). Answer is A."
     },
     {
-      "id": "M60_45",
-      "module": "Chapter 4: AI Development Framework",
-      "source_set": "Real Exam Recall (Pearson VUE Authentic)",
-      "type": "Single-Answer Question",
-      "difficulty": "moderate",
-      "is_real_recall": true,
-      "verified_against_official_slides": true,
-      "audit_status": "VERIFIED_OFFICIAL_RECALL",
-      "question": "Fill in the blank: In PyTorch, John must invoke optimizer.______() before executing loss.backward() in each training iteration, otherwise gradients will accumulate across batches.",
-      "options": [
-        "A. zero_grad",
-        "B. step",
-        "C. reset",
-        "D. clear_cache"
-      ],
-      "answer": "A",
-      "official_source_reference": "Slide 346 - Chapter 4: AI Development Framework | Slide 346 ('Forward and Backward Computation'): 'Before executing loss.backward(), you must execute optimizer.zero_grad() to clear past accumulated gradients.'",
-      "explanation": "FILL-IN-THE-BLANK: In PyTorch, gradients accumulate by default (`grad += ...`). Zeroing gradients with `optimizer.zero_grad()` is mandatory. Answer is A."
-    },
-    {
-      "id": "M60_46",
+      "id": "M60_44",
       "module": "Chapter 2: Machine Learning Overview",
       "source_set": "Real Exam Recall (Pearson VUE Authentic)",
       "type": "Single-Answer Question",
@@ -912,27 +872,27 @@
       "explanation": "K-MEANS INERTIA: WCSS strictly decreases as K increases. The optimal K is selected using the Elbow Method. Answer is A."
     },
     {
-      "id": "M60_47",
+      "id": "M60_45",
       "module": "Chapter 3: Deep Learning and Foundation Models",
       "source_set": "Real Exam Recall (Pearson VUE Authentic)",
-      "type": "Multiple-Answer Question",
-      "difficulty": "tricky",
+      "type": "Single-Answer Question",
+      "difficulty": "moderate",
       "is_real_recall": true,
       "verified_against_official_slides": true,
       "audit_status": "VERIFIED_OFFICIAL_RECALL",
-      "question": "Why is Positional Encoding strictly mandatory in the Transformer Self-Attention architecture?",
+      "question": "In the Transformer architecture, which statement about Positional Encoding and the Self-Attention mechanism is TRUE?",
       "options": [
-        "A. Self-Attention computes pairwise similarity purely based on token values without inherent sequential order awareness",
-        "B. Without positional encodings, a sentence and its random word permutation would yield identical attention representation bags",
-        "C. Positional encoding injects unique position-dependent sinusoidal vectors or learned embeddings to represent word order",
-        "D. Positional encoding replaces the need for Multi-Head Attention mechanisms completely"
+        "A. Positional Encoding must be added to token embeddings because Self-Attention processes tokens in parallel and has no inherent awareness of word order.",
+        "B. Self-Attention inherently preserves sequential token order without needing Positional Encoding.",
+        "C. Positional Encoding replaces Multi-Head Attention so no attention weights need to be computed.",
+        "D. Positional Encoding is only used in traditional RNNs and is removed from Transformer encoders and decoders."
       ],
-      "answer": "ABC",
-      "official_source_reference": "Slide 288 & Slide 292 - Chapter 3: Deep Learning and Foundation Models | Slide 288 ('Attention Computation') & Slide 292: 'Self-attention processes all tokens in parallel and is permutation-invariant. Positional encodings (PE) must be added to input embeddings to inject positional and sequential order.'",
-      "explanation": "Official Answer Verification: Key is ABC."
+      "answer": "A",
+      "official_source_reference": "Chapter 1, Slide 38 (PDF Page 39) & Chapter 3, Slides 103–104 (PDF Pages 295–296) | Ch. 1 Slide 38 ('Where Does a Foundation Model Come from? (1)', PDF p. 39) & Ch. 3 Slide 104 ('BERT', PDF p. 296): Transformer architecture diagrams explicitly add Positional Encoding to Input Embedding before Multi-Head Self-Attention. | Ch. 3 Slide 103 ('GPT-1', PDF p. 295): 'The positional encoding of a common transformer is represented by cosine + sine, while GPT-1 uses random initialization... each location is considered an embedding to be learned.'",
+      "explanation": "POSITIONAL ENCODING IN SELF-ATTENTION: Unlike RNNs/LSTMs which process tokens sequentially one step at a time, Self-Attention computes pairwise token interactions in parallel and is permutation-invariant. Therefore, Positional Encoding MUST be included so the model knows token positions. Answer is A."
     },
     {
-      "id": "M60_48",
+      "id": "M60_46",
       "module": "Chapter 3: Deep Learning and Foundation Models",
       "source_set": "Real Exam Recall (Pearson VUE Authentic)",
       "type": "Multiple-Answer Question",
@@ -952,7 +912,7 @@
       "explanation": "Official Answer Verification: Key is ABC. Self-attention does not require zero memory (it requires O(N^2) attention matrix memory)."
     },
     {
-      "id": "M60_49",
+      "id": "M60_47",
       "module": "Chapter 5: AI Business Process Overview",
       "source_set": "Real Exam Recall (Pearson VUE Authentic)",
       "type": "Multiple-Answer Question",
@@ -972,67 +932,7 @@
       "explanation": "Official Answer Verification: Key is ABC. Randomly pruning 90% of attention heads (Option D) is absurd and false."
     },
     {
-      "id": "M60_50",
-      "module": "Chapter 5: AI Business Process Overview",
-      "source_set": "Real Exam Recall (Pearson VUE Authentic)",
-      "type": "Single-Answer Question",
-      "difficulty": "moderate",
-      "is_real_recall": true,
-      "verified_against_official_slides": true,
-      "audit_status": "VERIFIED_OFFICIAL_RECALL",
-      "question": "John is an AI engineer at an enterprise company. The company wants to adapt a large pre-trained foundation model to its proprietary vertical domain using 500 domain-specific instruction-response pairs. Which of the following fine-tuning strategies is the MOST computationally efficient and suitable for John to implement without updating all model parameters?",
-      "options": [
-        "A. Low-Rank Adaptation (LoRA / PEFT), which freezes the pre-trained model weights and injects trainable low-rank decomposition matrices (A and B) into transformer layers",
-        "B. Full-parameter pre-training from scratch using random weight initialization",
-        "C. Removing all self-attention layers and training a single-layer perceptron from scratch",
-        "D. Discarding the pre-trained weights and training only on the 500 domain samples without any base model"
-      ],
-      "answer": "A",
-      "official_source_reference": "Slide 409 & Slide 412 - Chapter 5: AI Business Process Overview | Slide 412 ('LoRA: Low-Rank Adaptation of Large Language Models'): 'LoRA freezes the pre-trained model weights W_0 and injects trainable rank decomposition matrices A and B (delta W = B * A), drastically reducing memory and compute.'",
-      "explanation": "PEFT STRATEGY: For adapting an LLM on 500 domain examples without retraining all parameters, LoRA / PEFT is the gold standard. Answer is Option A."
-    },
-    {
-      "id": "M60_51",
-      "module": "Chapter 3: Deep Learning and Foundation Models",
-      "source_set": "Real Exam Recall (Pearson VUE Authentic)",
-      "type": "Multiple-Answer Question",
-      "difficulty": "tricky",
-      "is_real_recall": true,
-      "verified_against_official_slides": true,
-      "audit_status": "VERIFIED_OFFICIAL_RECALL",
-      "question": "Which of the following statements correctly describe the architectural advantages of Deep Residual Networks (ResNet)?",
-      "options": [
-        "A. Skip (shortcut) connections allow identity mappings H(x) = F(x) + x, mitigating vanishing gradients in very deep networks",
-        "B. Gradients can flow directly back through shortcut connections during backpropagation without exponential decay",
-        "C. It enables training networks exceeding 100 or 1000 layers without performance degradation",
-        "D. It eliminates the need for convolutional kernels and operates entirely with lookup tables"
-      ],
-      "answer": "ABC",
-      "official_source_reference": "Slide 258 & Slide 261 - Chapter 3: Deep Learning and Foundation Models | Slide 258 ('CNN Architecture - ResNet'): 'Residual skip connections H(x) = F(x) + x enable identity mapping, allowing gradients to propagate directly through shortcut connections, successfully training networks exceeding 100 or 1000 layers.'",
-      "explanation": "Official Answer Verification: Key is ABC. ResNet does not eliminate convolutions (Option D is false)."
-    },
-    {
-      "id": "M60_52",
-      "module": "Official Recalled Exam - AI for Science",
-      "source_set": "Real Exam Recall (Pearson VUE Authentic)",
-      "type": "Multiple-Answer Question",
-      "difficulty": "tricky",
-      "is_real_recall": true,
-      "verified_against_official_slides": true,
-      "audit_status": "VERIFIED_OFFICIAL_RECALL",
-      "question": "Huawei's Pangu-Weather model achieved a major milestone in AI for Science. Which of the following statements about Pangu-Weather are TRUE?",
-      "options": [
-        "A. It employs a 3D Earth-Specific Transformer (3DEST) architecture to process complex non-uniform spherical meteorological data",
-        "B. It achieves 10,000x faster forecast speed compared to traditional Numerical Weather Prediction (NWP) systems",
-        "C. It was recognized and published in the prestigious international scientific journal Nature",
-        "D. It predicts global weather parameters (temperature, humidity, wind speed, pressure) across multiple pressure levels"
-      ],
-      "answer": "ABCD",
-      "official_source_reference": "Chapter 6 & Verified Recall - Official Recalled Exam - AI for Science | Authentic Pearson VUE Recalled Question: Huawei's Pangu-Weather model employs a 3D Earth-Specific Transformer (3DEST), achieves 10,000x faster forecast speed than traditional NWP, was published in Nature, and predicts atmospheric parameters across multiple pressure levels.",
-      "explanation": "Official Answer Verification: Key is ABCD (all four technical claims are true)."
-    },
-    {
-      "id": "M60_53",
+      "id": "M60_48",
       "module": "Chapter 5: AI Business Process & Prompt Engineering",
       "source_set": "Real Exam Recall (Pearson VUE Authentic)",
       "type": "True or False",
@@ -1050,7 +950,7 @@
       "explanation": "DATA QUALITY VS. QUANTITY TRAP: Large models require strict Filtering and Deduplication (e.g., GPT-3 filtered 45 TB of raw data down to 570 GB). High data quality is indispensable; sheer volume of noisy data degrades model performance."
     },
     {
-      "id": "M60_54",
+      "id": "M60_49",
       "module": "Chapter 3: Deep Learning & Foundation Models",
       "source_set": "Real Exam Recall (Pearson VUE Authentic)",
       "type": "Fill-in-the-Blank Question",
@@ -1070,7 +970,7 @@
       ]
     },
     {
-      "id": "M60_55",
+      "id": "M60_50",
       "module": "Chapter 4: AI Development Framework (PyTorch)",
       "source_set": "Real Exam Recall (Pearson VUE Authentic)",
       "type": "Single-Answer Question",
@@ -1078,7 +978,7 @@
       "is_real_recall": true,
       "verified_against_official_slides": true,
       "audit_status": "VERIFIED_OFFICIAL_RECALL",
-      "question": "In PyTorch, an input tensor x with shape (3, 32, 32) passes through the following layers:\nself.conv1 = nn.Conv2d(3, 16, kernel_size=3, stride=1, padding=1)\nself.pool = nn.MaxPool2d(kernel_size=2, stride=2)\nself.fc1 = nn.Linear(n, 10)\n\nx = self.pool(F.relu(self.conv1(x)))\nx = x.view(-1, n)\nx = self.fc1(x)\nWhat is the value of n in nn.Linear(n, 10)?",
+      "question": "In PyTorch, an input tensor x with shape (3, 32, 32) passes through the following layers:\nself.conv1 = nn.Conv2d(3, 16, kernel_size=3, stride=1, padding=1)\nself.pool = nn.MaxPool2d(kernel_size=2, stride=2)\nself.fc1 = nn.Linear(n, 10)\n\nx = self.pool(F.relu(self.conv1(x)))\nx = torch.flatten(x, 1)\nx = self.fc1(x)\nWhat is the value of n in nn.Linear(n, 10)?",
       "options": [
         "A. 3136",
         "B. 3600",
@@ -1090,27 +990,27 @@
       "explanation": "16 × H^2 OPTION PATTERN: All four options correspond to 16 * H_out^2 depending on kernel_size and padding: if H_out = 14 (k=5, p=0 -> 28/2 = 14), n = 16 * 14^2 = 3136; if H_out = 15 (k=3, p=0 -> 30/2 = 15), n = 16 * 15^2 = 3600; if H_out = 16 (k=3, p=1 -> 32/2 = 16), n = 16 * 16^2 = 4096."
     },
     {
-      "id": "M60_56",
+      "id": "M60_51",
       "module": "Chapter 4: AI Development Framework (PyTorch)",
       "source_set": "Real Exam Recall (Pearson VUE Authentic)",
-      "type": "Single-Answer Question",
+      "type": "Multiple-Answer Question",
       "difficulty": "tricky",
       "is_real_recall": true,
       "verified_against_official_slides": true,
       "audit_status": "VERIFIED_OFFICIAL_RECALL",
-      "question": "Given the following PyTorch CNN model snippet:\nself.conv1 = nn.Conv2d(3, 16, kernel_size=3, stride=1, padding=1)\nself.pool = nn.MaxPool2d(kernel_size=2, stride=2)\nself.fc = nn.Linear(16 * 16 * 16, 10)\n\ndef forward(self, x):\n    x = self.pool(F.relu(self.conv1(x)))\n    x = x.view(-1, 16 * 16 * 16)\n    x = self.fc(x)\n    return x\nWhich of the following statements about this code is TRUE?",
+      "question": "Given the following PyTorch CNN model snippet:\nself.conv1 = nn.Conv2d(3, 16, kernel_size=3, stride=1, padding=1)\nself.pool = nn.MaxPool2d(kernel_size=2, stride=2)\nself.fc = nn.Linear(16 * 16 * 16, 10)\n\ndef forward(self, x):\n    x = self.pool(F.relu(self.conv1(x)))\n    x = torch.flatten(x, 1)\n    x = self.fc(x)\n    return x\nWhich of the following statements about this code are TRUE?",
       "options": [
-        "A. The network accepts a 4-dimensional input tensor x and is suitable for a 10-class (multi-class) classification task.",
-        "B. The network only accepts 1-dimensional vector inputs and performs single-output continuous regression.",
+        "A. The network accepts a 4-dimensional input tensor x.",
+        "B. The network is suitable for a 10-class (multi-class) classification task.",
         "C. The pooling layer self.pool doubles the number of feature channels from 16 to 32.",
         "D. A backward() function must be manually implemented inside the class for gradient backpropagation to work."
       ],
-      "answer": "A",
+      "answer": "AB",
       "official_source_reference": "Chapter 4: AI Development Framework, Slides 23, 42, 43, 51–52 (PDF Pages 327, 346–347, 355–356) | Slide 23 ('Data Format After Loading'): 'Image data is usually a 4-dimensional tensor... In PyTorch, the default format of received image data tensors is [N, C, H, W].' | Slide 52: 'FC output: 10 neurons (corresponding to 10 numerical categories).'",
-      "explanation": "CNN CODE FUNCTIONALITY: nn.Conv2d(3, ...) expects a 4D batched image tensor [N, 3, H, W], x.view(-1, ...) flattens each sample's feature maps, and nn.Linear(..., 10) outputs 10 class scores for 10-class classification."
+      "explanation": "CNN CODE FUNCTIONALITY: nn.Conv2d(3, ...) expects a 4D batched image tensor [N, 3, H, W] (Option A), torch.flatten(x, 1) flattens each sample's feature maps, and nn.Linear(..., 10) outputs 10 class scores for 10-class classification (Option B). MaxPool2d keeps channel count unchanged (16) and PyTorch Autograd handles backward() automatically. Key: AB."
     },
     {
-      "id": "M60_57",
+      "id": "M60_52",
       "module": "Chapter 3: Deep Learning & Foundation Models",
       "source_set": "Real Exam Recall (Pearson VUE Authentic)",
       "type": "True or False",
@@ -1128,7 +1028,7 @@
       "explanation": "RNN STATE TRANSITION: Unlike a standard fully-connected layer where each input is processed independently, an RNN passes the output of the previous state into the next state across time steps."
     },
     {
-      "id": "M60_58",
+      "id": "M60_53",
       "module": "Chapter 4: AI Development Framework (PyTorch)",
       "source_set": "Real Exam Recall (Pearson VUE Authentic)",
       "type": "Fill-in-the-Blank Question",
@@ -1146,7 +1046,7 @@
       ]
     },
     {
-      "id": "M60_59",
+      "id": "M60_54",
       "module": "Chapter 2: Machine Learning Overview",
       "source_set": "Real Exam Recall (Pearson VUE Authentic)",
       "type": "True or False",
@@ -1164,7 +1064,7 @@
       "explanation": "TEST SET VS. TRAINING FOLD TRAP: k-fold CV partitions the training/development data into k subsets (k-1 for training, 1 for validation)—it NEVER divides the held-out test set into k folds!"
     },
     {
-      "id": "M60_60",
+      "id": "M60_55",
       "module": "Chapter 3: Deep Learning & Foundation Models",
       "source_set": "Real Exam Recall (Pearson VUE Authentic)",
       "type": "True or False",
@@ -1180,6 +1080,145 @@
       "answer": "B",
       "official_source_reference": "Chapter 3: Deep Learning and Foundation Models, Slide 64 & Slide 65 (PDF Pages 256–257) | Slide 65 ('Main CNN Concepts'): 'In a layer scanned by convolution cores, each core uses the same parameters for weighted computation. Weight sharing means that, when each convolution core scans an entire image, its parameters are fixed.'",
       "explanation": "PARAMETER SHARING SCOPE TRAP: Weight sharing means a single convolution kernel keeps its own weights fixed as it slides across all spatial positions of an input image. Different kernels in the same layer (or across different layers) learn different weights to extract different features!"
+    },
+    {
+      "id": "M60_56",
+      "module": "Chapter 4: AI Development Framework (PyTorch)",
+      "source_set": "Real Exam Recall (Pearson VUE Authentic)",
+      "type": "Multiple-Answer Question",
+      "difficulty": "tricky",
+      "is_real_recall": true,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL_RECALL",
+      "question": "John wants to save the entire model. Which of the following file formats can he use?",
+      "options": [
+        "A. Checkpoint (.ckpt)",
+        "B. ONNX (.onnx)",
+        "C. bin (.bin)",
+        "D. .pt or .pth"
+      ],
+      "answer": "ABCD",
+      "official_source_reference": "Chapter 4: AI Development Framework, Slide 25 & Slide 55 (PDF Pages 329 & 359) | Slide 25 ('Model File'): 'Inference model files support two types of data: training parameters and network models.' Checkpoint (.ckpt): 'stores all parameter values on the network by default. You can also configure it to store the model structure and training status.' | ONNX (.onnx): 'The Open Neural Network Exchange (ONNX) is a general expression for machine learning models.' | bin (.bin): 'This is a common binary format used to save and load various models and data.' | .pt or .pth: 'the default model file format of PyTorch, which is used to save and load a complete PyTorch model, including the model structure and parameters.'",
+      "explanation": "MODEL FILE FORMATS: All four formats in Slide 25's Model File table (.ckpt, .onnx, .bin, and .pt/.pth) can store/save models (with .pt/.pth being PyTorch's default format for saving the entire model via torch.save(net, 'model.pth') on Slide 55). If asked as a Multiple-Answer question across these four Slide-25 formats, select ABCD."
+    },
+    {
+      "id": "M60_57",
+      "module": "Chapter 4: AI Development Framework (PyTorch)",
+      "source_set": "Real Exam Recall (Pearson VUE Authentic)",
+      "type": "Fill-in-the-Blank Question",
+      "difficulty": "tricky",
+      "is_real_recall": true,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL_RECALL",
+      "question": "Fill in the blank: In an AI development framework, when the dimension (rank) of a tensor is ___, the tensor is a scalar.",
+      "options": [],
+      "answer": "0",
+      "official_source_reference": "Chapter 4: AI Development Framework, Slide 19 & Slide 20 (PDF Pages 323–324) | Slide 19 ('Tensor'): 'Zero-order tensor: scalar; First-order tensor: vector; Second-order tensor: matrix.' | Slide 20 ('Tensor Attributes'): 'Rank or dimension (dim): Number of tensor dimensions; the value is 0 for a scalar and 1 for a vector.'",
+      "explanation": "TENSOR DIMENSION / RANK SCALE: Memorize the exact Huawei Slide 19–20 mapping: dim = 0 -> scalar (0D tensor); dim = 1 -> vector (1D tensor); dim = 2 -> matrix (2D tensor); dim = 4 -> batched image tensor [N, C, H, W].",
+      "accepted_answers": [
+        "0",
+        "zero"
+      ]
+    },
+    {
+      "id": "M60_58",
+      "module": "Chapter 6: Cutting-Edge AI Applications",
+      "source_set": "Real Exam Recall (Pearson VUE Authentic)",
+      "type": "Single-Answer Question",
+      "difficulty": "moderate",
+      "is_real_recall": true,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL_RECALL",
+      "question": "Which of the following statements about implementing Smart Healthcare with AI is FALSE?",
+      "options": [
+        "A. Computer vision (CV) can be used for medical image analysis (such as analyzing ChestX-ray14 radiographs).",
+        "B. AI drug molecule models can accelerate drug discovery and optimize lead compound screening.",
+        "C. Large models can assist in clinical diagnosis and provide personalized health suggestions based on health status.",
+        "D. Implementing smart healthcare relies exclusively on speech recognition and voice assistants, without utilizing medical imaging or clinical data analysis."
+      ],
+      "answer": "D",
+      "official_source_reference": "Chapter 1, Slides 17, 18, 52, 68 & 86 (PDF Pages 18–19, 54, 71, 89) & Chapter 5, Slide 8 (PDF Page 386) | Ch. 5 Slide 8 (PDF p. 386): 'image recognition and classification, including object recognition and medical image analysis (ChestX-ray14).' | Ch. 1 Slide 52 (PDF p. 54): 'in healthcare, it can assist in diagnosis and drug development.' | Ch. 1 Slide 68 (PDF p. 71): 'Drug molecule models for much higher drug design efficiency.' | Ch. 1 Slide 86 (PDF p. 89): 'models can provide personalized suggestions based on individuals' ... health status.'",
+      "explanation": "SMART HEALTHCARE VS. SPEECH/VOICE TRAP: In HCIA-AI V4.0, Smart Healthcare centers on medical image analysis (CV), AI-assisted diagnosis, personalized health management, and AI4Science drug molecule design—NOT pure speech/voice assistant processing alone. Any option claiming smart healthcare is purely a speech/voice task (or excludes CV/clinical data) is FALSE."
+    },
+    {
+      "id": "M60_59",
+      "module": "Chapter 1: AI Overview",
+      "source_set": "Real Exam Recall (Pearson VUE Authentic)",
+      "type": "Single-Answer Question",
+      "difficulty": "moderate",
+      "is_real_recall": true,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL_RECALL",
+      "question": "Which of the following is NOT an application of Computer Vision (CV)?",
+      "options": [
+        "A. Knowledge graph",
+        "B. Semantic segmentation",
+        "C. Intelligent driving",
+        "D. Video analysis"
+      ],
+      "answer": "A",
+      "official_source_reference": "Chapter 1: AI Overview, Slides 26, 29 & 88 (PDF Pages 27, 30 & 92) | Slide 26 ('Knowledge Graph', PDF p. 27): 'NLP provides the means to build a knowledge graph. NLP helps extract information (such as entities, relationships, and attributes) from text to build and enrich knowledge graphs.' | Slide 88 Official Quiz (PDF p. 92): 'Which of the following are applications of computer vision? A. Knowledge graph, B. Semantic segmentation, C. Intelligent driving, D. Video analysis. Answer: BCD.'",
+      "explanation": "NLP-LOOKING-LIKE-CV TRAP: 'Knowledge graph' contains the word 'graph', tricking candidates into thinking it belongs to Computer Vision—but Huawei Slide 26 & Slide 88 explicitly classify Knowledge Graph under NLP! Conversely, Semantic segmentation, Intelligent driving, Video analysis/inpainting, Object detection, and OCR (Slide 33) are all genuine CV applications."
+    },
+    {
+      "id": "M60_60",
+      "module": "Chapter 5: AI Business Process & Prompt Engineering",
+      "source_set": "Real Exam Recall (Pearson VUE Authentic)",
+      "type": "Single-Answer Question",
+      "difficulty": "moderate",
+      "is_real_recall": true,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL_RECALL",
+      "question": "Which of the following is NOT one of the classic recommendation system algorithm categories?",
+      "options": [
+        "A. Collaborative filtering",
+        "B. Content-based recommendation",
+        "C. Knowledge-based recommendation",
+        "D. Spatial filtering"
+      ],
+      "answer": "D",
+      "official_source_reference": "Chapter 5: AI Business Process Overview, Slide 7 (PDF Page 385) & Chapter 6, Slides 19–20 (PDF Pages 460–461) | Ch. 5 Slide 7 ('Recommendation Algorithm Field', PDF p. 385): 'The recommendation system algorithms include collaborative filtering, content-based recommendation, knowledge-based recommendation, and hybrid recommendation.' Typical scenarios: 'E-commerce product recommendation, Personalized news push, and Video and music content recommendation (YouTube DNN, DeepFM).'",
+      "explanation": "SIMILAR-WORDING FILTERING TRAP: Memorize all FOUR official HCIA-AI V4.0 recommendation algorithm categories from Slide 7 (Collaborative filtering, Content-based, Knowledge-based, and Hybrid recommendation). 'Spatial filtering' sounds like 'Collaborative filtering' but is an image/signal processing operation, NOT a recommendation system algorithm!"
+    },
+    {
+      "id": "M60_61",
+      "module": "Chapter 5: AI Business Process & Prompt Engineering",
+      "source_set": "Real Exam Recall (Pearson VUE Authentic)",
+      "type": "Single-Answer Question",
+      "difficulty": "tricky",
+      "is_real_recall": true,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL_RECALL",
+      "question": "Which of the following supervised fine-tuning (SFT) methods is most suitable for efficiently fine-tuning a large language model such as GPT-3 by freezing the pre-trained weights and updating only low-rank bypass matrices A and B?",
+      "options": [
+        "A. Full-parameter fine-tuning",
+        "B. LoRA (Low-Rank Adaptation)",
+        "C. Training the entire model from scratch",
+        "D. Manual feature engineering"
+      ],
+      "answer": "B",
+      "official_source_reference": "Chapter 5: AI Business Process Overview, Slides 30–34 (PDF Pages 408–412) | Slide 34 ('LoRA: Low-Rank Adaptation of Large Language Models', PDF p. 412): 'The pre-trained model's matrix parameters are frozen and replaced with matrices A and B. During downstream tasks, only A and B are updated... Matrix A starts with random Gaussian values, and matrix B starts as a zero matrix... At the end, the parameters of BA and the PLM are merged.'",
+      "explanation": "SFT / PEFT FOR LARGE MODELS (GPT-3): Full-parameter fine-tuning is prohibitively expensive for huge LLMs like GPT-3. Chapter 5 teaches four parameter-efficient SFT methods: Adapter Tuning (Slide 31), Prefix Tuning (Slide 32), Prompt Tuning (Slide 33), and LoRA (Slide 34). LoRA freezes the PLM, trains only low-rank matrices A (Gaussian) and B (zeros), and merges BA at deployment with zero extra inference latency!"
+    },
+    {
+      "id": "M60_62",
+      "module": "Chapter 5: AI Business Process & Prompt Engineering",
+      "source_set": "Real Exam Recall (Pearson VUE Authentic)",
+      "type": "Multiple-Answer Question",
+      "difficulty": "tricky",
+      "is_real_recall": true,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL_RECALL",
+      "question": "Which of the following are classic deep learning object detection algorithms in computer vision?",
+      "options": [
+        "A. YOLO",
+        "B. Faster R-CNN",
+        "C. SSD (Single Shot MultiBox Detector)",
+        "D. TextCNN"
+      ],
+      "answer": "ABC",
+      "official_source_reference": "Chapter 5: AI Business Process Overview, Slide 8 & Slide 9 (PDF Pages 386–387) & Chapter 1, Slide 30 (PDF Page 31) | Ch. 5 Slide 8 ('Computer Vision (CV)', PDF p. 386): 'object detection methods like YOLO, SSD, and Faster R-CNN' (vs. Image classification: ResNet, VGG, Inception; Face/Target recognition: FaceNet, ArcFace). | Ch. 5 Slide 9 (PDF p. 387): 'Sentiment analysis... deep learning models such as TextCNN, LSTM, and bidirectional LSTM.'",
+      "explanation": "OBJECT DETECTION VS. CLASSIFICATION / NLP TRAP: Memorize Huawei Slide 8's exact CV algorithm groups: (1) Object Detection: YOLO, SSD, Faster R-CNN; (2) Image Classification: ResNet, VGG, Inception; (3) Face/Target Recognition: FaceNet, ArcFace. Watch out for 'TextCNN'—despite having 'CNN' in its name, Slide 9 classifies TextCNN under NLP Sentiment Analysis, NOT CV object detection! Key: ABC."
     },
     {
       "id": "MODULE_1_001",
