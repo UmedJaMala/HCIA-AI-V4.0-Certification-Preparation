@@ -9,10 +9,10 @@
     "total_score": 1000,
     "exam_duration_minutes": 90,
     "verified_recall_count": 63,
-    "total_questions": 903,
+    "total_questions": 900,
     "last_updated": "2026-12-06",
-    "cbt_objective_questions": 825,
-    "fill_in_blank_questions": 78
+    "cbt_objective_questions": 819,
+    "fill_in_blank_questions": 81
   },
   "questions": [
     {
@@ -3652,26 +3652,6 @@
       "verified_against_official_slides": true,
       "audit_status": "VERIFIED_OFFICIAL",
       "official_source_reference": "Chapter 2: Machine Learning Overview, Slide 98 - '• Deep learning is a sub-field of machine learning. To understand deep learning, you need to'",
-      "source_set": "Core Syllabus Bank"
-    },
-    {
-      "id": "MODULE_2_017",
-      "source": "module_2_machine_learning_100q.json",
-      "type": "True or False",
-      "question": "Gradient descent is the only optimization method available for training machine learning algorithms.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": "B",
-      "points": 16,
-      "explanation": "Official Reference [Slide 145 - Machine Learning Training Methods - Gradient Descent (2)]:\n• The statement is False. Per official Huawei Training Material Chapter 2 (Machine Learning Overview): \"Batch gradient descent (BGD) uses the sum of gradients of all 𝑚samples of the dataset at the current point to update the weight parameter.\".",
-      "module": "Chapter 2: Machine Learning Overview",
-      "difficulty": "tricky",
-      "is_real_recall": false,
-      "verified_against_official_slides": true,
-      "audit_status": "VERIFIED_OFFICIAL",
-      "official_source_reference": "Chapter 2: Machine Learning Overview, Slide 145 - 'Machine Learning Training Methods - Gradient Descent (2)'",
       "source_set": "Core Syllabus Bank"
     },
     {
@@ -9745,26 +9725,6 @@
       "source_set": "Core Syllabus Bank"
     },
     {
-      "id": "MODULE_5_022",
-      "source": "module_5_business_process_100q.json",
-      "type": "True or False",
-      "question": "Concept Drift refers to the physical hardware failure of hard drives and GPUs during model serving.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": "B",
-      "points": 16,
-      "explanation": "Official Reference [Slide 427 - • Provide as clear and specific instructions as possible to express what you want the model to]:\n• The statement is False. Per official Huawei Training Material Chapter 5 (AI Business Process Overview): \"do. This will guide the model to create content as you expect and reduce the chance of getting irrelevant or wrong answers.\".",
-      "module": "Chapter 5: AI Business Process & Prompt Engineering",
-      "difficulty": "moderate",
-      "is_real_recall": false,
-      "verified_against_official_slides": true,
-      "audit_status": "VERIFIED_OFFICIAL",
-      "official_source_reference": "Chapter 5: AI Business Process Overview, Slide 427 - '• Provide as clear and specific instructions as possible to express what you want the model to'",
-      "source_set": "Core Syllabus Bank"
-    },
-    {
       "id": "MODULE_5_023",
       "source": "module_5_business_process_100q.json",
       "type": "Single-Answer Question",
@@ -10770,26 +10730,6 @@
       "source_set": "Core Syllabus Bank"
     },
     {
-      "id": "MODULE_5_070",
-      "source": "module_5_business_process_100q.json",
-      "type": "True or False",
-      "question": "Data Contamination refers to physical dust and humidity damaging server hard drives in data centers.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": "B",
-      "points": 16,
-      "explanation": "Official Reference [Slide 431 - • If only simple data judgment is required, the output is complex and contains a large amount]:\n• The statement is False. Per official Huawei Training Material Chapter 5 (AI Business Process Overview): \"of unnecessary information.  Models of the GPT series are all autoregressive language models. This is to say that such\".",
-      "module": "Chapter 5: AI Business Process & Prompt Engineering",
-      "difficulty": "moderate",
-      "is_real_recall": false,
-      "verified_against_official_slides": true,
-      "audit_status": "VERIFIED_OFFICIAL",
-      "official_source_reference": "Chapter 5: AI Business Process Overview, Slide 431 - '• If only simple data judgment is required, the output is complex and contains a large amount'",
-      "source_set": "Core Syllabus Bank"
-    },
-    {
       "id": "MODULE_5_071",
       "source": "module_5_business_process_100q.json",
       "type": "Single-Answer Question",
@@ -11775,26 +11715,6 @@
       "source_set": "Core Syllabus Bank"
     },
     {
-      "id": "MODULE_6_017",
-      "source": "module_6_cutting_edge_100q.json",
-      "type": "True or False",
-      "question": "The Cold Start problem in recommendation systems refers to server processors running at low temperatures during winter.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": "B",
-      "points": 16,
-      "explanation": "Official Reference [Slide 461 - Case Study]:\n• The statement is False. Per official Huawei Training Material Chapter 6 (Cutting-edge AI Applications): \"As shown in the following figure, a knowledge graph provides different types of relationship links, introducing more semantic relationships to items. This helps diverge recommendation results, avoi...\".",
-      "module": "Chapter 6: Cutting-Edge AI Applications",
-      "difficulty": "tricky",
-      "is_real_recall": false,
-      "verified_against_official_slides": true,
-      "audit_status": "VERIFIED_OFFICIAL",
-      "official_source_reference": "Chapter 6: Cutting-edge AI Applications, Slide 461 - 'Case Study'",
-      "source_set": "Core Syllabus Bank"
-    },
-    {
       "id": "MODULE_6_018",
       "source": "module_6_cutting_edge_100q.json",
       "type": "Multiple-Answer Question",
@@ -12281,26 +12201,6 @@
       "explanation": "Official Reference [Slide 464 - Robots Understand Instructions and Things]:\n• The correct answer is A. Per official Huawei Training Material Chapter 6 (Cutting-edge AI Applications): \"RT-2: Vision-Language-Action Models TransferWeb Knowledge to Robotic Control--DeepMind Vision-language models trained on massive\".",
       "module": "Chapter 6: Cutting-Edge AI Applications",
       "difficulty": "moderate",
-      "is_real_recall": false,
-      "verified_against_official_slides": true,
-      "audit_status": "VERIFIED_OFFICIAL",
-      "official_source_reference": "Chapter 6: Cutting-edge AI Applications, Slide 464 - 'Robots Understand Instructions and Things'",
-      "source_set": "Core Syllabus Bank"
-    },
-    {
-      "id": "MODULE_6_041",
-      "source": "module_6_cutting_edge_100q.json",
-      "type": "True or False",
-      "question": "Simultaneous Localization and Mapping (SLAM) is a technology used only for chemical synthesis and cannot be applied to robot navigation.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": "B",
-      "points": 16,
-      "explanation": "Official Reference [Slide 464 - Robots Understand Instructions and Things]:\n• The statement is False. Per official Huawei Training Material Chapter 6 (Cutting-edge AI Applications): \"RT-2: Vision-Language-Action Models TransferWeb Knowledge to Robotic Control--DeepMind Vision-language models trained on massive\".",
-      "module": "Chapter 6: Cutting-Edge AI Applications",
-      "difficulty": "tricky",
       "is_real_recall": false,
       "verified_against_official_slides": true,
       "audit_status": "VERIFIED_OFFICIAL",
@@ -13954,26 +13854,6 @@
       "verified_against_official_slides": true,
       "audit_status": "VERIFIED_OFFICIAL",
       "official_source_reference": "Chapter 3: Basics of Deep Learning and Foundation Models, Slide 241 - 'Advantages and Disadvantages of the Momentum Optimizer'",
-      "source_set": "Mock Exam 1 (Comprehensive Final)"
-    },
-    {
-      "id": "MODULE_7_038",
-      "source": "module_7_mock_exam_100q.json",
-      "type": "True or False",
-      "question": "During testing/evaluation mode, Dropout continues to randomly set 50% of neuron outputs to zero.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": "B",
-      "points": 16,
-      "explanation": "Official Reference [Slide 424 - Challenges in Large Model Evaluation (1)]:\n• The statement is False. Per official Huawei Training Material Chapter 5 (AI Business Process Overview): \"Diverse foundation model capabilities make evaluation challenging It is challenging to make comprehensive and fair evaluations on diverse foundation model\".",
-      "module": "Chapter 5: AI Business Process & Prompt Engineering",
-      "difficulty": "moderate",
-      "is_real_recall": false,
-      "verified_against_official_slides": true,
-      "audit_status": "VERIFIED_OFFICIAL",
-      "official_source_reference": "Chapter 5: AI Business Process Overview, Slide 424 - 'Challenges in Large Model Evaluation (1)'",
       "source_set": "Mock Exam 1 (Comprehensive Final)"
     },
     {
@@ -19189,6 +19069,64 @@
       ],
       "official_source_reference": "Chapter 4: AI Development Framework — Slide 357 (MNIST Preprocessing)",
       "explanation": "transforms.ToTensor() permutes HWC -> CHW and scales pixel intensities to [0.0, 1.0]."
+    },
+    {
+      "id": "FIB_SOFTMAX_01",
+      "module": "Chapter 3: Deep Learning & Foundation Models",
+      "source_set": "CNN & Softmax Mastery",
+      "type": "Fill-in-the-Blank Question",
+      "difficulty": "moderate",
+      "is_real_recall": false,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL_SLIDE",
+      "question": "Fill in the blank: In multi-class classification, the activation function that maps a raw logit vector z into a probability distribution summing to 1 via exp(z_i) / sum(exp(z_j)) is called ______.",
+      "options": [],
+      "answer": "Softmax",
+      "accepted_answers": [
+        "Softmax",
+        "softmax"
+      ],
+      "official_source_reference": "Chapter 3: Deep Learning & Foundation Models, Slide 14 (PDF Page 205) | 'Softmax maps a K-dimensional real vector into a probability distribution over K classes whose outputs lie in (0, 1) and sum to 1.'",
+      "explanation": "Softmax converts raw multi-class logits into normalized class probabilities in (0, 1) that sum to 1.0."
+    },
+    {
+      "id": "FIB_SOFTMAX_02",
+      "module": "Chapter 4: AI Development Framework (PyTorch)",
+      "source_set": "CNN & Softmax Mastery",
+      "type": "Fill-in-the-Blank Question",
+      "difficulty": "tricky",
+      "is_real_recall": false,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL_SLIDE",
+      "question": "Fill in the blank: In PyTorch, to convert a 2D batch of class logits with shape (N, C) into row-wise class probabilities, call F.softmax(logits, dim=___).",
+      "options": [],
+      "answer": "1",
+      "accepted_answers": [
+        "1",
+        "-1"
+      ],
+      "official_source_reference": "Chapter 4: AI Development Framework (PyTorch), Slide 45 (PDF Page 349) | 'For a 2D tensor [N, C], dim=1 (or -1) applies Softmax across the C class scores of each sample.'",
+      "explanation": "For a batched 2D tensor [N, C], dim=1 (or -1) normalizes across the C class scores per sample, whereas dim=0 would incorrectly normalize across the batch dimension."
+    },
+    {
+      "id": "FIB_SOFTMAX_03",
+      "module": "Chapter 4: AI Development Framework (PyTorch)",
+      "source_set": "CNN & Softmax Mastery",
+      "type": "Fill-in-the-Blank Question",
+      "difficulty": "tricky",
+      "is_real_recall": false,
+      "verified_against_official_slides": true,
+      "audit_status": "VERIFIED_OFFICIAL_SLIDE",
+      "question": "Fill in the blank: In PyTorch multi-class classification, nn.______Loss() internally combines LogSoftmax and NLLLoss, so raw logits are passed directly without an explicit Softmax layer.",
+      "options": [],
+      "answer": "CrossEntropy",
+      "accepted_answers": [
+        "CrossEntropy",
+        "CrossEntropyLoss",
+        "nn.CrossEntropyLoss"
+      ],
+      "official_source_reference": "Chapter 4: AI Development Framework (PyTorch), Slide 49 & Slide 54 (PDF Pages 353 & 358) | 'criterion = nn.CrossEntropyLoss() combines nn.LogSoftmax() and nn.NLLLoss() in a single class.'",
+      "explanation": "nn.CrossEntropyLoss() applies LogSoftmax internally; passing probabilities after Softmax would apply Softmax twice and degrade training."
     }
   ]
 }

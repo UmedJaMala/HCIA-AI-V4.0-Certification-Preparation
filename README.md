@@ -6,7 +6,7 @@
   <a href="#author"><img src="https://img.shields.io/badge/Author-HCIA--AI_Certified_(2026--2029)-10B981?style=flat&logo=huawei&logoColor=white" alt="Author: Huawei HCIA-AI Certified" /></a>
   <a href="https://e.huawei.com/en/talent/"><img src="https://img.shields.io/badge/Exam_Code-H13--311_V4.0-1F2937?style=flat&logo=target&logoColor=38BDF8" alt="Exam Code: H13-311_V4.0" /></a>
   <a href="#recalls"><img src="https://img.shields.io/badge/Verified_Recalls-63Q_&_Slide_Proofs-1F2937?style=flat&logo=gitbook&logoColor=F59E0B" alt="Verified Recalls: 63Q" /></a>
-  <a href="#simulator"><img src="https://img.shields.io/badge/CBT_Simulator-903_Verified_Items-1F2937?style=flat&logo=python&logoColor=10B981" alt="CBT Simulator: 903 Items" /></a>
+  <a href="#simulator"><img src="https://img.shields.io/badge/CBT_Simulator-900_Verified_Items-1F2937?style=flat&logo=python&logoColor=10B981" alt="CBT Simulator: 900 Items" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-1F2937?style=flat&logo=opensourceinitiative&logoColor=94A3B8" alt="License: MIT" /></a>
 </p>
 
@@ -19,7 +19,7 @@
 
 This repository is a structured, slide-verified academic preparation suite for the **Huawei HCIA-AI V4.0 Certification Exam (`H13-311_V4.0`)**.
 
-Compiled and used to pass the official `H13-311_V4.0` examination by **Umed Jamal Nouri** (**Huawei Certified ICT Associate – AI**, Valid `2026–2029` · Senior B.Sc. Electrical Engineering student at Salahaddin University – Erbil), this suite integrates the official 473-slide curriculum, **63 verified Pearson VUE recalls** with verbatim slide proofs, a 5-mode interactive terminal CBT simulator backed by **903 verified V4.0 items**, a CNN-focused code & math mastery guide, and runnable Scikit-Learn / PyTorch laboratory implementations.
+Compiled and used to pass the official `H13-311_V4.0` examination by **Umed Jamal Nouri** (**Huawei Certified ICT Associate – AI**, Valid `2026–2029` · Senior B.Sc. Electrical Engineering student at Salahaddin University – Erbil), this suite integrates the official 473-slide curriculum, **63 verified Pearson VUE recalls** with verbatim slide proofs, a 5-mode interactive terminal CBT simulator backed by **900 verified V4.0 items**, a CNN & Softmax code mastery guide, and runnable Scikit-Learn / PyTorch laboratory implementations. Validated by multiple passing HCIA-AI V4.0 candidates across undergraduate Computer Science and Electrical Engineering cohorts.
 
 > [!TIP]
 > **Official Exam Specification (`H13-311_V4.0`):** 60 examination items (Single Choice, Multiple Choice, True/False) · 90-minute duration · Passing threshold: **600 / 1000 points** (60%).
@@ -46,7 +46,7 @@ HCIA-AI-V4.0-Certification-Preparation/
 │
 ├── 03_Interactive_Exam_Simulator/                               <- Phase 3: 5-Mode Pearson VUE CBT Terminal Engine
 │   ├── take_exam.py                                             (Interactive CBT simulator with [S] inline slide citations)
-│   └── exam_database.json                                       (Deduplicated 903-item V4.0 bank: 825 CBT + 78 Fill-in)
+│   └── exam_database.json                                       (Deduplicated 900-item V4.0 bank: 819 CBT + 81 Fill-in)
 │
 ├── 04_Question_Banks_and_Study_Guides/                          <- Phase 4: Master Question Banks, CNN Code Drills & Rapid Guides
 │   ├── HCIA-AI_V4.0_Master_Question_Bank_Questions_Only_900Q.pdf (Self-test edition with end-of-module answer matrices)
@@ -107,7 +107,7 @@ Consolidates **63 authentic Pearson VUE candidate recalls (`Q01–Q63`)** into t
 <a id="simulator"></a>
 ## 03. Interactive Pearson VUE Exam Simulator (`03_Interactive_Exam_Simulator/`)
 
-A terminal-based computer-based testing (CBT) engine backed by **903 deduplicated, slide-verified V4.0 questions** (`825` CBT objective items + `78` CNN math, PyTorch code & active-recall fill-in-the-blank items), replicating Pearson VUE's countdown timer, question interleaving, flagging grid, and 6-chapter diagnostic scoring:
+A terminal-based computer-based testing (CBT) engine backed by **900 deduplicated, slide-verified V4.0 questions** (`819` CBT objective items + `81` CNN math, Softmax, PyTorch code & active-recall fill-in-the-blank items), replicating Pearson VUE's countdown timer, question interleaving, flagging grid, and 6-chapter diagnostic scoring:
 
 ```bash
 python take_exam.py
@@ -118,7 +118,7 @@ python take_exam.py
 1. **Mode 1 — Official Real Exam Simulation (`60Q · 90 Min · 1000 Pts`):** Full timed examination sampling 60 questions from the 63 authentic Pearson VUE recalls (`Pass: 600 / 1000`).
 2. **Mode 2 — Official Syllabus-Weighted Mock Exam (`60Q · 90 Min · 1000 Pts`):** Draws 60 objective CBT items strictly matching official `H13-311_V4.0` weights (`Ch1: 6Q · Ch2: 12Q · Ch3: 18Q · Ch4: 12Q · Ch5: 9Q · Ch6: 3Q`).
 3. **Mode 3 — Hard & Tricky Exam Traps Sprint (`20Q · 25 Min · 300 Pts`):** Focused drill on subtle `FALSE` traps and multi-select distractors.
-4. **Mode 4 — CNN Math, PyTorch Code & Terminology Fill-in-the-Blank Drill (`20Q · 25 Min · 300 Pts`):** Prioritizes CNN output shapes, parameter counts, `LeNet-5`/`ResNet-50` code, and PyTorch/Scikit-Learn APIs.
+4. **Mode 4 — CNN, Softmax & PyTorch Code Fill-in-the-Blank Drill (`20Q · 25 Min · 300 Pts`):** Prioritizes CNN output shapes, parameter counts, `Softmax`/`CrossEntropyLoss`, `LeNet-5`/`ResNet-50` code, and PyTorch/Scikit-Learn APIs.
 5. **Mode 5 — Chapter-Focused Practice (`20Q · 25 Min · 300 Pts`):** Targeted 20-question drill on any chosen syllabus chapter (`Chapter 01`–`06`).
 - **`[S]` Instant Slide Citation Toggle:** View the exact Huawei chapter, slide number, and verbatim courseware quote inline at any point.
 - **Pearson VUE Review Grid & Exportable Reports:** Flag items (`F`), jump to unanswered (`U`) or flagged (`F`) questions on the review screen (`R`), and export timestamped `.txt` diagnostic scorecards.
@@ -139,7 +139,7 @@ Comprehensive practice volumes, high-frequency CNN numerical & code drills, prin
 ### CNN Math & Code Mastery Guide (`Code_Mastery_Guide/`)
 | Document | Description | Direct Download (PDF) | Repository View |
 | :--- | :--- | :---: | :---: |
-| **CNN Math & Code Mastery Guide** | **50% Dedicated CNN Focus (`Q01–Q25`):** Spatial output math $\lfloor(H+2P-K)/S\rfloor+1$, odd-size pooling traps, `Conv2d`/`BatchNorm2d` parameter counts, official `LeNet-5` & `ResNet-50 BottleNeck` code, multi-stage `Flatten -> Linear` dimensions + `Q26–Q50` PyTorch, `RNN`/Attention, `LoRA`, Scikit-Learn & NumPy. | <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/04_Question_Banks_and_Study_Guides/Code_Mastery_Guide/HCIA-AI_V4.0_Code_Writing_Fill_in_the_Blank_Mastery_Guide.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> | <a href="./04_Question_Banks_and_Study_Guides/Code_Mastery_Guide/HCIA-AI_V4.0_Code_Writing_Fill_in_the_Blank_Mastery_Guide.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a> |
+| **CNN Math & Code Mastery Guide** | **12-Page Dedicated CNN & Softmax Guide:** Starts with a standalone **Page-1 CNN & Softmax PyTorch Function Sheet** (`Conv2d`, `MaxPool2d`, `BatchNorm2d`, `flatten`, `F.softmax`, `CrossEntropyLoss`), followed by 50 drills (`Q01–Q25` CNN spatial/parameter math, `LeNet-5` & `ResNet-50`; `Q26–Q50` PyTorch, `RNN`/Attention, `LoRA`, Scikit-Learn & NumPy). | <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/04_Question_Banks_and_Study_Guides/Code_Mastery_Guide/HCIA-AI_V4.0_Code_Writing_Fill_in_the_Blank_Mastery_Guide.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> | <a href="./04_Question_Banks_and_Study_Guides/Code_Mastery_Guide/HCIA-AI_V4.0_Code_Writing_Fill_in_the_Blank_Mastery_Guide.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a> |
 | **Student Answer Sheets (Printable)** | 10-page printable OMR bubble answer sheets for all 9 practice modules with self-grading checkboxes. | <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/04_Question_Banks_and_Study_Guides/Code_Mastery_Guide/HCIA-AI_V4.0_Student_Answer_Sheets_Printable.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> | <a href="./04_Question_Banks_and_Study_Guides/Code_Mastery_Guide/HCIA-AI_V4.0_Student_Answer_Sheets_Printable.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a> |
 
 ### Study Guides & Rapid HTML Review Suite (`Study_Guides_and_Summaries/`)
@@ -212,6 +212,13 @@ python app.py              # Launches GullNas Vision Web UI at http://127.0.0.1:
    Master CNN spatial dimensions, parameter calculations, and PyTorch syntax with [Code_Writing_Fill_in_the_Blank_Mastery_Guide.pdf](./04_Question_Banks_and_Study_Guides/Code_Mastery_Guide/HCIA-AI_V4.0_Code_Writing_Fill_in_the_Blank_Mastery_Guide.pdf) (and Simulator **Mode 4**), then run the notebooks in [05_Hands_on_Labs/](./05_Hands_on_Labs/).
 5. **Phase 5 — Final 24-Hour Rapid Review (`Study_Guides_and_Summaries/`):**  
    Review [Comprehensive_Exam_Focus_Study_Guide.pdf](./04_Question_Banks_and_Study_Guides/Study_Guides_and_Summaries/HCIA-AI_V4.0_Comprehensive_Exam_Focus_Study_Guide.pdf), [Onsite_Masterclass.pdf](./04_Question_Banks_and_Study_Guides/Study_Guides_and_Summaries/HCIA-AI_V4.0_Onsite_Masterclass_Core_Concepts_and_Exam_Tips.pdf), and the 5 rapid HTML review sheets 24 hours prior to your exam.
+
+> [!NOTE]
+> **Fast-Track Exam Week (Core 4):** If you already have foundational course knowledge and are preparing in your final week, passing candidates consistently highlight four highest-yield resources: (1) both PDFs in [`02_Verified_Exam_Recalls/`](./02_Verified_Exam_Recalls/), (2) both PDFs in [`Code_Mastery_Guide/`](./04_Question_Banks_and_Study_Guides/Code_Mastery_Guide/), (3) [`Exam_Traps_and_Multiple_Choice_Lists.html`](./04_Question_Banks_and_Study_Guides/Study_Guides_and_Summaries/HCIA-AI_V4.0_Exam_Traps_and_Multiple_Choice_Lists.html), and (4) [`Onsite_Masterclass_Core_Concepts_and_Exam_Tips.pdf`](./04_Question_Banks_and_Study_Guides/Study_Guides_and_Summaries/HCIA-AI_V4.0_Onsite_Masterclass_Core_Concepts_and_Exam_Tips.pdf).
+
+> [!TIP]
+> **AI-Assisted Study Workflow:** For deeper concept mastery, upload [`HCIA-AI_V4.0_Training_Material.pdf`](./01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf) together with the Verified Recalls and Code Mastery Guide into Claude, ChatGPT, or NotebookLM and use:  
+> *"Act as an HCIA-AI V4.0 tutor grounded strictly in the uploaded 473-slide courseware. Quiz me on CNN output shapes, Softmax/CrossEntropyLoss, and subtle TRUE/FALSE traps, citing the exact slide number after each answer."*
 
 ---
 
