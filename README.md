@@ -217,8 +217,12 @@ python app.py              # Launches GullNas Vision Web UI at http://127.0.0.1:
 > **Fast-Track Exam Week (Core 4):** If you already have foundational course knowledge and are preparing in your final week, passing candidates consistently highlight four highest-yield resources: (1) both PDFs in [`02_Verified_Exam_Recalls/`](./02_Verified_Exam_Recalls/), (2) both PDFs in [`Code_Mastery_Guide/`](./04_Question_Banks_and_Study_Guides/Code_Mastery_Guide/), (3) [`Exam_Traps_and_Multiple_Choice_Lists.html`](./04_Question_Banks_and_Study_Guides/Study_Guides_and_Summaries/HCIA-AI_V4.0_Exam_Traps_and_Multiple_Choice_Lists.html), and (4) [`Onsite_Masterclass_Core_Concepts_and_Exam_Tips.pdf`](./04_Question_Banks_and_Study_Guides/Study_Guides_and_Summaries/HCIA-AI_V4.0_Onsite_Masterclass_Core_Concepts_and_Exam_Tips.pdf).
 
 > [!TIP]
-> **AI-Assisted Study Workflow:** For deeper concept mastery, upload [`HCIA-AI_V4.0_Training_Material.pdf`](./01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf) together with the Verified Recalls and Code Mastery Guide into Claude, ChatGPT, or NotebookLM and use:  
-> *"Act as an HCIA-AI V4.0 tutor grounded strictly in the uploaded 473-slide courseware. Quiz me on CNN output shapes, Softmax/CrossEntropyLoss, and subtle TRUE/FALSE traps, citing the exact slide number after each answer."*
+> **AI-Assisted Study Workflow:** For deeper concept mastery, connect or share **this entire GitHub repository** together with [`HCIA-AI_V4.0_Training_Material.pdf`](./01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf) (473 slides) in Claude, ChatGPT, or NotebookLM and use:  
+> *"Act as an HCIA-AI V4.0 tutor grounded strictly in the uploaded 473-slide courseware and this repository. Quiz me on CNN output shapes, Softmax/CrossEntropyLoss, and subtle TRUE/FALSE traps, citing the exact slide number after each answer."*
+
+### Candidate Feedback
+> *"With foundational course knowledge, studying the official 473-slide material alongside this repository—especially the Verified Exam Recalls, Code Mastery Guide (CNN & Softmax), Exam Traps, and Onsite Masterclass—provides a clear, practical path to passing HCIA-AI V4.0."*  
+> — **2nd-Year Computer Science Undergraduate · Passed `H13-311_V4.0`**
 
 ---
 
