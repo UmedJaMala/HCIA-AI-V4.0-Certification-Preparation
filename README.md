@@ -1,15 +1,12 @@
 # Huawei Certified ICT Associate — Artificial Intelligence (HCIA-AI V4.0)
-### Complete `H13-311_V4.0` Preparation Suite · Official 473-Slide Courseware · Verified 60Q Recalls · 5-Mode Pearson VUE CBT Simulator · CNN & PyTorch Labs
+### Complete `H13-311_V4.0` Preparation Suite · Official 473-Slide Courseware · 63Q Verified Recalls · 5-Mode CBT Simulator · PyTorch Labs
 
 <p align="left">
   <a href="https://e.huawei.com/en/talent/#/cert/product-details?target=qualification&badgeId=0&qualificationId=399"><img src="https://img.shields.io/badge/Certification-Huawei_HCIA--AI_V4.0-1F2937?style=flat&logo=huawei&logoColor=EF4444" alt="Certification: Huawei HCIA-AI V4.0" /></a>
-  <a href="#author"><img src="https://img.shields.io/badge/Verified_Author-HCIA--AI_Certified_(2026--2029)-10B981?style=flat&logo=huawei&logoColor=white" alt="Author: Huawei HCIA-AI Certified" /></a>
+  <a href="#author"><img src="https://img.shields.io/badge/Author-HCIA--AI_Certified_(2026--2029)-10B981?style=flat&logo=huawei&logoColor=white" alt="Author: Huawei HCIA-AI Certified" /></a>
   <a href="https://e.huawei.com/en/talent/"><img src="https://img.shields.io/badge/Exam_Code-H13--311_V4.0-1F2937?style=flat&logo=target&logoColor=38BDF8" alt="Exam Code: H13-311_V4.0" /></a>
-  <a href="#official"><img src="https://img.shields.io/badge/Courseware-473_Official_Slides-1F2937?style=flat&logo=bookstack&logoColor=10B981" alt="Official Slides: 473" /></a>
-  <a href="#recalls"><img src="https://img.shields.io/badge/Verified_Recalls-60Q_&_Slide_Proofs-1F2937?style=flat&logo=gitbook&logoColor=F59E0B" alt="Verified Recalls: 60Q" /></a>
-  <a href="#simulator"><img src="https://img.shields.io/badge/CBT_Simulator-900_Verified_Items-1F2937?style=flat&logo=python&logoColor=10B981" alt="CBT Simulator: 900 Items" /></a>
-  <a href="#labs"><img src="https://img.shields.io/badge/Vision_Lab-PyTorch_ResNet--50-1F2937?style=flat&logo=pytorch&logoColor=EE4C2C" alt="PyTorch ResNet-50" /></a>
-  <a href="https://github.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/releases"><img src="https://img.shields.io/badge/Release-v2.1_(Dec_2026)-1F2937?style=flat&logo=git&logoColor=A855F7" alt="Release: v2.1" /></a>
+  <a href="#recalls"><img src="https://img.shields.io/badge/Verified_Recalls-63Q_&_Slide_Proofs-1F2937?style=flat&logo=gitbook&logoColor=F59E0B" alt="Verified Recalls: 63Q" /></a>
+  <a href="#simulator"><img src="https://img.shields.io/badge/CBT_Simulator-903_Verified_Items-1F2937?style=flat&logo=python&logoColor=10B981" alt="CBT Simulator: 903 Items" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-1F2937?style=flat&logo=opensourceinitiative&logoColor=94A3B8" alt="License: MIT" /></a>
 </p>
 
@@ -20,9 +17,9 @@
 <a id="overview"></a>
 ## Overview
 
-This repository is a battle-tested, verified, and student-focused preparation suite for the **Huawei HCIA-AI V4.0 Certification Exam (`H13-311_V4.0`)**.
+This repository is a structured, slide-verified academic preparation suite for the **Huawei HCIA-AI V4.0 Certification Exam (`H13-311_V4.0`)**.
 
-Built and personally used to pass the official `H13-311_V4.0` examination by **Umed Jamal Nouri** (**Huawei Certified ICT Associate – AI**, Valid `2026–2029` · Senior B.Sc. Electrical Engineering student at Salahaddin University – Erbil), this suite integrates the official 473-slide curriculum, verified Pearson VUE candidate recalls with verbatim slide proofs, a 5-mode interactive terminal CBT simulator backed by **900 verified V4.0 items**, a CNN-intensive code & math mastery guide, and runnable Scikit-Learn / PyTorch laboratory implementations.
+Compiled and used to pass the official `H13-311_V4.0` examination by **Umed Jamal Nouri** (**Huawei Certified ICT Associate – AI**, Valid `2026–2029` · Senior B.Sc. Electrical Engineering student at Salahaddin University – Erbil), this suite integrates the official 473-slide curriculum, **63 verified Pearson VUE recalls** with verbatim slide proofs, a 5-mode interactive terminal CBT simulator backed by **903 verified V4.0 items**, a CNN-focused code & math mastery guide, and runnable Scikit-Learn / PyTorch laboratory implementations.
 
 > [!TIP]
 > **Official Exam Specification (`H13-311_V4.0`):** 60 examination items (Single Choice, Multiple Choice, True/False) · 90-minute duration · Passing threshold: **600 / 1000 points** (60%).
@@ -44,12 +41,12 @@ HCIA-AI-V4.0-Certification-Preparation/
 │   └── HCIA-AI_V4.0_Official_Mock_Exam_66_Questions_and_Answers.pdf (66Q mock assessment & verified key)
 │
 ├── 02_Verified_Exam_Recalls/                                    <- Phase 2: Authentic Recalls & Slide Proofs
-│   ├── HCIA-AI_V4.0_Real_Exam_Recalled_Questions_and_Verified_Answers_60Q.pdf (60Q exam paper + answer key; Q01–Q41 core recalls)
-│   └── HCIA-AI_V4.0_Official_Slide_Solutions_and_Traps_60Q.pdf  (16-page verbatim slide citations, derivations & VUE traps)
+│   ├── HCIA-AI_V4.0_Real_Exam_Recalled_Questions_and_Verified_Answers_63Q.pdf (19-page exam paper + verified answer key)
+│   └── HCIA-AI_V4.0_Official_Slide_Solutions_and_Traps_63Q.pdf  (17-page verbatim slide citations, derivations & VUE traps)
 │
 ├── 03_Interactive_Exam_Simulator/                               <- Phase 3: 5-Mode Pearson VUE CBT Terminal Engine
 │   ├── take_exam.py                                             (Interactive CBT simulator with [S] inline slide citations)
-│   └── exam_database.json                                       (Deduplicated 900-item V4.0 bank: 825 CBT + 75 CNN/Code Fill-in)
+│   └── exam_database.json                                       (Deduplicated 903-item V4.0 bank: 825 CBT + 78 Fill-in)
 │
 ├── 04_Question_Banks_and_Study_Guides/                          <- Phase 4: Master Question Banks, CNN Code Drills & Rapid Guides
 │   ├── HCIA-AI_V4.0_Master_Question_Bank_Questions_Only_900Q.pdf (Self-test edition with end-of-module answer matrices)
@@ -98,19 +95,19 @@ Primary Huawei `H13-311_V4.0` curriculum materials alongside the formatted 66-qu
 <a id="recalls"></a>
 ## 02. Verified Exam Recalls & Slide Solutions (`02_Verified_Exam_Recalls/`)
 
-Consolidates authentic Pearson VUE candidate recalls (`Q01–Q41` high-frequency core recalls + `Q42–Q60` extended exam scenarios) into two complementary, non-redundant volumes:
+Consolidates **63 authentic Pearson VUE candidate recalls (`Q01–Q63`)** into two complementary, non-redundant volumes:
 
 | Document | Description | Direct Download (PDF) | Repository View |
 | :--- | :--- | :---: | :---: |
-| **Real_Exam_Recalled_Questions_60Q** | Complete 60-question, 1000-point Pearson VUE simulation paper (unsolved exam section first, verified key & explanations at the back). | <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/02_Verified_Exam_Recalls/HCIA-AI_V4.0_Real_Exam_Recalled_Questions_and_Verified_Answers_60Q.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> | <a href="./02_Verified_Exam_Recalls/HCIA-AI_V4.0_Real_Exam_Recalled_Questions_and_Verified_Answers_60Q.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a> |
-| **Official_Slide_Solutions_and_Traps_60Q** | Printable 16-page master solutions guide featuring verbatim slide quotes, math derivations, and Pearson VUE wording trap breakdowns for all 60 items. | <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/02_Verified_Exam_Recalls/HCIA-AI_V4.0_Official_Slide_Solutions_and_Traps_60Q.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> | <a href="./02_Verified_Exam_Recalls/HCIA-AI_V4.0_Official_Slide_Solutions_and_Traps_60Q.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a> |
+| **Real_Exam_Recalled_Questions_63Q** | Complete 63-question Pearson VUE practice paper (19 pages: unsolved exam section first with pinned page-bottom keys, full explanations at the back). | <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/02_Verified_Exam_Recalls/HCIA-AI_V4.0_Real_Exam_Recalled_Questions_and_Verified_Answers_63Q.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> | <a href="./02_Verified_Exam_Recalls/HCIA-AI_V4.0_Real_Exam_Recalled_Questions_and_Verified_Answers_63Q.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a> |
+| **Official_Slide_Solutions_and_Traps_63Q** | Printable 17-page master solutions guide featuring verbatim slide quotes, math derivations, and Pearson VUE wording trap breakdowns for all 63 items. | <a href="https://raw.githubusercontent.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/main/02_Verified_Exam_Recalls/HCIA-AI_V4.0_Official_Slide_Solutions_and_Traps_63Q.pdf"><img src="https://img.shields.io/badge/Download_PDF-0284C7?style=flat" alt="Download PDF" /></a> | <a href="./02_Verified_Exam_Recalls/HCIA-AI_V4.0_Official_Slide_Solutions_and_Traps_63Q.pdf"><img src="https://img.shields.io/badge/View_in_Repo-181717?style=flat&logo=github&logoColor=white" alt="View in Repo" /></a> |
 
 ---
 
 <a id="simulator"></a>
 ## 03. Interactive Pearson VUE Exam Simulator (`03_Interactive_Exam_Simulator/`)
 
-A terminal-based computer-based testing (CBT) engine backed by **900 deduplicated, slide-verified V4.0 questions** (`825` CBT objective items + `75` CNN math, PyTorch code & active-recall fill-in-the-blank items), replicating Pearson VUE's countdown timer, question interleaving, flagging grid, and 6-chapter diagnostic scoring:
+A terminal-based computer-based testing (CBT) engine backed by **903 deduplicated, slide-verified V4.0 questions** (`825` CBT objective items + `78` CNN math, PyTorch code & active-recall fill-in-the-blank items), replicating Pearson VUE's countdown timer, question interleaving, flagging grid, and 6-chapter diagnostic scoring:
 
 ```bash
 python take_exam.py
@@ -118,7 +115,7 @@ python take_exam.py
 *(or `python 03_Interactive_Exam_Simulator/take_exam.py`)*
 
 ### Simulator Modes & Features
-1. **Mode 1 — Official Real Exam Simulation (`60Q · 90 Min · 1000 Pts`):** Full timed examination on the 60 authentic Pearson VUE recalled questions (`Pass: 600 / 1000`).
+1. **Mode 1 — Official Real Exam Simulation (`60Q · 90 Min · 1000 Pts`):** Full timed examination sampling 60 questions from the 63 authentic Pearson VUE recalls (`Pass: 600 / 1000`).
 2. **Mode 2 — Official Syllabus-Weighted Mock Exam (`60Q · 90 Min · 1000 Pts`):** Draws 60 objective CBT items strictly matching official `H13-311_V4.0` weights (`Ch1: 6Q · Ch2: 12Q · Ch3: 18Q · Ch4: 12Q · Ch5: 9Q · Ch6: 3Q`).
 3. **Mode 3 — Hard & Tricky Exam Traps Sprint (`20Q · 25 Min · 300 Pts`):** Focused drill on subtle `FALSE` traps and multi-select distractors.
 4. **Mode 4 — CNN Math, PyTorch Code & Terminology Fill-in-the-Blank Drill (`20Q · 25 Min · 300 Pts`):** Prioritizes CNN output shapes, parameter counts, `LeNet-5`/`ResNet-50` code, and PyTorch/Scikit-Learn APIs.
@@ -164,7 +161,7 @@ Comprehensive practice volumes, high-frequency CNN numerical & code drills, prin
 <a id="labs"></a>
 ## 05. Hands-on Laboratory Experiments (`05_Hands_on_Labs/`)
 
-Runnable, self-contained implementations of all official Machine Learning, Deep Learning from Scratch, and PyTorch Computer Vision experiments:
+Runnable, self-contained implementations of all official Machine Learning, Deep Learning from Scratch, and PyTorch Computer Vision experiments *(see [labs guide](./05_Hands_on_Labs/README.md))*:
 
 ### Machine Learning & Scratch Deep Learning Labs
 - **[01_Linear_Regression.ipynb](./05_Hands_on_Labs/01_Linear_Regression.ipynb)** & **[02_Linear_Regression_Expansion_Experiment.ipynb](./05_Hands_on_Labs/02_Linear_Regression_Expansion_Experiment.ipynb)** — Scikit-Learn linear regression and vectorized NumPy batch gradient descent on `./data/lr2_data.txt`.
@@ -208,7 +205,7 @@ python app.py              # Launches GullNas Vision Web UI at http://127.0.0.1:
 1. **Phase 1 — Official Courseware & Baseline Mock (`01_Official_Huawei_Materials/`):**  
    Study [HCIA-AI_V4.0_Training_Material.pdf](./01_Official_Huawei_Materials/HCIA-AI_V4.0_Training_Material.pdf) (473 slides) alongside [HCIA-AI_V4.0_Exam_Outline.pdf](./01_Official_Huawei_Materials/HCIA-AI_V4.0_Exam_Outline.pdf), then gauge baseline readiness with [Official_Mock_Exam_66Q.pdf](./01_Official_Huawei_Materials/HCIA-AI_V4.0_Official_Mock_Exam_66_Questions_and_Answers.pdf).
 2. **Phase 2 — Authentic Recalls & Verbatim Slide Proofs (`02_Verified_Exam_Recalls/`):**  
-   Solve [Real_Exam_Recalled_Questions_60Q.pdf](./02_Verified_Exam_Recalls/HCIA-AI_V4.0_Real_Exam_Recalled_Questions_and_Verified_Answers_60Q.pdf) under timed conditions and master every slide citation and wording trap in [Official_Slide_Solutions_and_Traps_60Q.pdf](./02_Verified_Exam_Recalls/HCIA-AI_V4.0_Official_Slide_Solutions_and_Traps_60Q.pdf).
+   Solve [Real_Exam_Recalled_Questions_63Q.pdf](./02_Verified_Exam_Recalls/HCIA-AI_V4.0_Real_Exam_Recalled_Questions_and_Verified_Answers_63Q.pdf) under timed conditions and master every slide citation and wording trap in [Official_Slide_Solutions_and_Traps_63Q.pdf](./02_Verified_Exam_Recalls/HCIA-AI_V4.0_Official_Slide_Solutions_and_Traps_63Q.pdf).
 3. **Phase 3 — Interactive Pearson VUE CBT Simulations (`03_Interactive_Exam_Simulator/`):**  
    Run `python take_exam.py` and practice **Mode 1** (60Q Real Recalls), **Mode 2** (60Q Syllabus-Weighted Mock), and **Mode 3** (Tricky Traps Sprint), using `[S]` to inspect official slide proofs.
 4. **Phase 4 — CNN Math, Code Drills & Hands-on Labs (`04` & `05`):**  
@@ -221,7 +218,7 @@ python app.py              # Launches GullNas Vision Web UI at http://127.0.0.1:
 ## Disclaimer & Academic Honesty
 
 - **Educational Purpose:** Independent academic study suite compiled to assist students and engineers in mastering AI fundamentals and preparing for `H13-311_V4.0`.
-- **Huawei Trademarks:** Huawei, HCIA, Ascend, MindSpore, and ModelArts are registered trademarks of Huawei Technologies Co., Ltd. This repository is not officially affiliated with or endorsed by Huawei. For official exam registration, visit the [Huawei Talent Portal](https://e.huawei.com/en/talent/).
+- **Huawei Trademarks:** Huawei and HCIA are registered trademarks of Huawei Technologies Co., Ltd. This repository is not officially affiliated with or endorsed by Huawei. For official exam registration, visit the [Huawei Talent Portal](https://e.huawei.com/en/talent/).
 
 ---
 

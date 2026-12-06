@@ -689,6 +689,7 @@ def main():
     db = load_database()
     all_qs = db.get('questions', [])
     total_bank = len(all_qs)
+    recall_count = sum(1 for q in all_qs if q.get('is_real_recall'))
 
     while True:
         clear_screen()
@@ -701,7 +702,7 @@ def main():
         cprint("Select Examination Mode:", Colors.BOLD)
         print()
         cprint("  [1] Official Real Exam Simulation (60Q Pearson VUE Recalls · 90 Min · 1000 Pts)", Colors.GREEN, bold=True)
-        print("      • 60 authentic candidate-recalled questions with 6-chapter diagnostic scoring")
+        print(f"      • 60Q sampled from {recall_count} authentic candidate-recalled questions with 6-chapter diagnostics")
         print()
         cprint("  [2] Official Syllabus-Weighted Mock Exam (60Q Blueprint · 90 Min · 1000 Pts) ⭐ RECOMMENDED", Colors.YELLOW, bold=True)
         print("      • Exact H13-311_V4.0 module distribution: Ch1 10% · Ch2 20% · Ch3 30% · Ch4 20% · Ch5 15% · Ch6 5%")
